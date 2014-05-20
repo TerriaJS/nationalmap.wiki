@@ -9,8 +9,8 @@ AusGlobe is a web based geo-browser that allows visualization of Geospatial
 
 Please click on the links below for more information about AusGlobe.
 
-* [Australian GeoData Viewers](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/Australian-GeoData-Viewers)
-* [Google Earth Feature Comparison](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/Feature-Comparison)
-* [Running an AusGlobe Server](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/AusGlobe-Server)
+* [Australian GeoData Viewers](https://github.com/NICTA/ausglobe/wiki/Australian-GeoData-Viewers)
+* [Google Earth Feature Comparison](https://github.com/NICTA/ausglobe/wiki/Feature-Comparison)
+* [Running an AusGlobe Server](https://github.com/NICTA/ausglobe/wiki/AusGlobe-Server)
 * [Check out AusGlobe](http://geospace.research.nicta.com.au)
-* [CKAN Previewer](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/CKAN-Previewer)
+* [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
