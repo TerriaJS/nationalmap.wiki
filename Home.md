@@ -12,5 +12,5 @@ Please click on the links below for more information about AusGlobe.
 * [Australian GeoData Viewers](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/Australian-GeoData-Viewers)
 * [Google Earth Feature Comparison](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/Feature-Comparison)
 * [Running an AusGlobe Server](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/AusGlobe-Server)
-* [Check out AusGlobe](http://geospace.research.nicta.com.au/ausglobe/AusGlobe.html)
+* [Check out AusGlobe](http://geospace.research.nicta.com.au)
 * [CKAN Previewer](https://github.inside.nicta.com.au/kgrochow/ausglobe/wiki/CKAN-Previewer)
