@@ -34,6 +34,18 @@ Then go to the proxy folder in ausglobe and run the install program
 cd proxy
 ./run_install.sh
 cd ..
+```
+
+and 
+
+```
+npm start
+```
+
+or to just keep it running
+
+```
+sudo npm install forever -g
 ./run_server.sh
 ```
 
