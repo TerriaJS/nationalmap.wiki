@@ -1,6 +1,6 @@
 A previewer that plugs into CKAN is also included in this project in the cesiumpreview folder.
 
-###To install CKAN
+###To creat a CKAN installation
 
 Install a local instance of CKAN per http://docs.ckan.org/en/ckan-2.0/install-from-source.html
 Follow all the steps :
@@ -8,7 +8,7 @@ Follow all the steps :
 * in step 2c use requirements.txt instead of pip-requirements.txt
 * In step 3 making 'pass' your password will makes things simpler
 * Set up the optional Solr install as per step 5 (Single Solr instance)
-* Set up the optional DataStore install as per step 7 
+* You do no need to set up the optional DataStore install as per step 7 
 
 To add local storage of files
 
