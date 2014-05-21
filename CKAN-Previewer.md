@@ -1,6 +1,6 @@
 A previewer that plugs into CKAN is also included in this project in the cesiumpreview folder.
 
-###To creat a CKAN installation
+###To create a CKAN installation
 
 Install a local instance of CKAN per http://docs.ckan.org/en/ckan-2.0/install-from-source.html
 Follow all the steps :
