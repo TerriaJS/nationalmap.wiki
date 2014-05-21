@@ -29,6 +29,11 @@ And to run the server
 
 To install spatial extension for spatial queries and previewers, see http://docs.ckan.org/projects/ckanext-spatial/en/latest/install.html
 
+
+###To make sysadmin account
+
+    paster sysadmin add admin -c /etc/ckan/default/development.ini
+
 ###To add Cesium Previewer
 
 Make a virtual link to the viewer in CKAN to the cesiumviewer.
