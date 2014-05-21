@@ -19,8 +19,23 @@ Now you can run the server and should be able to start the server
 npm start
 ```
 
-Then open google-chrome or firefox and browse to [localhost:3000/AusGlobe.html](http://localhost:3000/AusGlobe.html)
+Then open google-chrome or firefox and browse to [localhost:3001](http://localhost:3001)
 You should now see the website being served locally.
+
+## Setting up varnish as a proxy server
+
+To serve on port 80 a proxy needs to go in front of the node server on 3001 as well as other data sources that are not [CORS](http://enable-cors.org/).  First install varnish
+```
+sudo apt-get install varnish
+```
+
+Then go to the proxy folder in ausglobe and run the install program
+```
+cd proxy
+./run_install.sh
+cd ..
+./run_server.sh
+```
 
 ## To rebuild the ausglobe.js source
 
