@@ -8,6 +8,7 @@ Follow all the steps :
 * in step 2c use requirements.txt instead of pip-requirements.txt
 * In step 3 making 'pass' your password will makes things simpler
 * Set up the optional Solr install as per step 5 (Single Solr instance)
+* Step 6 can take a long time.  If it does fail drop the ckan_default database and redo step 3 and try again
 * You do no need to set up the optional DataStore install as per step 7 
 
 To add local storage of files
