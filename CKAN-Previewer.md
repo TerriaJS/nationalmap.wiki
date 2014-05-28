@@ -38,7 +38,7 @@ To install spatial extension for spatial queries and previewers, see http://docs
 
 Make a virtual link to the viewer in CKAN to the cesiumviewer.
 
-    ln -s ~/dev/ausglobe/cesiumpreview ~/dev/ckan/lib/default/src/ckan/ckanext/cesiumpreview
+    ln -s ~/ausglobe/cesiumpreview ~/ckan/lib/default/src/ckan/ckanext/cesiumpreview
 
 in development.ini under storage settings add the plugin
 
@@ -47,7 +47,7 @@ in development.ini under storage settings add the plugin
 
 And add the entry point in the CKAN files
 
-    nano ~/dev/ckan/lib/default/src/ckan/setup.py
+    nano ~/ckan/lib/default/src/ckan/setup.py
 
 And add the following line under the recline_preview plugin entry (line ~76)
 
@@ -55,7 +55,7 @@ And add the following line under the recline_preview plugin entry (line ~76)
 
 Then
 
-      gedit ~/dev/ckan/lib/default/src/ckan/ckan.egg-info/entry_points.txt
+      nano ~/ckan/lib/default/src/ckan/ckan.egg-info/entry_points.txt
 
 And add the following line under the recline_preview plugin entry (line ~76)
 
