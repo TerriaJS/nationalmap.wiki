@@ -38,7 +38,7 @@ To install spatial extension for spatial queries and previewers, see http://docs
 
 Make a virtual link to the viewer in CKAN to the cesiumviewer.
 
-    ln -s ~/ausglobe/cesiumpreview ~/ckan/lib/default/src/ckan/ckanext/cesiumpreview
+    ln -s ~/ausglobe/ckanext-cesiumpreview/ckanext/cesiumpreview ~/ckan/lib/default/src/ckan/ckanext/cesiumpreview
 
 In the CKAN development.ini under storage settings add the plugin
 
