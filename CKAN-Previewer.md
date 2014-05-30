@@ -40,12 +40,12 @@ Make a virtual link to the viewer in CKAN to the cesiumviewer.
 
     ln -s ~/ausglobe/cesiumpreview ~/ckan/lib/default/src/ckan/ckanext/cesiumpreview
 
-in development.ini under storage settings add the plugin
+In the CKAN development.ini under storage settings add the plugin
 
     nano /etc/ckan/default/development.ini
     ckan.plugins = cesium_viewer ...
 
-And add the entry point in the CKAN files
+There may be a more automatic way to do this, but I'm just patching files in CKAN to handle the cesium previewer in the same way as the recline previewer.  So first open setup.py for editing.  
 
     nano ~/ckan/lib/default/src/ckan/setup.py
 
@@ -53,7 +53,7 @@ And add the following line under the recline_preview plugin entry (line ~76)
 
      'cesium_preview = ckanext.reclinepreview.plugin:CesiumPreview',
 
-Then
+Then patch entry_points.txt
 
       nano ~/ckan/lib/default/src/ckan/ckan.egg-info/entry_points.txt
 
@@ -61,7 +61,7 @@ And add the following line under the recline_preview plugin entry (line ~76)
 
       cesium_preview = ckanext.cesiumpreview.plugin:CesiumPreview   
 
-And finally update the cesium_previewer path to where ever the cesium based viewer is
+That should be it.  The cesium previewer is pointing to the instance at nationalmap.research.nicta.com.au.  If you need to update the cesium_previewer path to a different location then edit the vis_server variable in preview_cesium.js
 
       nano ~/ausglobe/cesiumpreview/theme/public/preview_cesium.js
 
