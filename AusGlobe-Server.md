@@ -12,6 +12,12 @@ Now that you have node and required libraries, you can get the rest of the depen
 ```
 cd ausglobe
 npm install
+git submodule init
+git submodule update
+gulp build-cesium
+gulp
+(wait until gulp finishes the default task, then ctrl-c or switch to another window)
+npm start
 ```
 
 Now you can run the server and should be able to start the server
@@ -51,24 +57,14 @@ sudo npm install forever -g
 
 ## To rebuild the ausglobe.js source
 
-The ausglobe.js plugin is generated from the src folder using a grunt script.  This will also generate docs from comments in the code and can be used to run tests (not yet working).
+The ausglobe.js plugin is generated from the src folder using a gulp script.  This will also generate docs from comments in the code and can be used to run tests (not yet working).
 ```
-grunt
+gulp
+(wait until gulp finishes the default task, then ctrl-c or switch to another window)
+
 ```
 
-If you need to install grunt.
+If you need to install gulp.
 ```
-sudo npm install -g grunt-cli
+sudo npm install -g gulp
 ```
-
-## To build cesium
-
-The project comes with the current build of cesium.  If you want to make changes to cesium you can either clone or fork the cesium project at github.com.  If you want to contribute back you should fork the repository.
-
-From the AusGlobe project folder call:
-```
-git clone https://github.com/your_name/cesium.git
-```
-
-NOTE: To host on public server see varnish files in the proxy folder.  This provides
-access via port 80 as well as reverse proxy for WFS/WMS services
