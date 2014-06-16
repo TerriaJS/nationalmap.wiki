@@ -2,7 +2,7 @@
 
 ## Building
 
-To build National Map, first pull it from GitHub, if you haven't already:
+To build National Map, first pull it from GitHub, if you haven't already.  These steps only need to be done once, while the rest of the steps in this section can be repeated every time you pull.
 
 ```
 git clone https://github.com/NICTA/ausglobe.git
@@ -10,7 +10,7 @@ cd ausglobe
 git submodule init
 ```
 
-When you pull updates in the future, don't forget to update the Cesium submodule as well:
+Update the Cesium submodule:
 
 ```
 git submodule update
