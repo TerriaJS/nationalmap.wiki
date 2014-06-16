@@ -9,6 +9,7 @@ AusGlobe is a web based geo-browser that allows visualization of Geospatial
 
 Please click on the links below for more information about AusGlobe.
 
+* [Developers' Handbook]
 * [Australian GeoData Viewers](https://github.com/NICTA/ausglobe/wiki/Australian-GeoData-Viewers)
 * [Google Earth Feature Comparison](https://github.com/NICTA/ausglobe/wiki/Feature-Comparison)
 * [Running an AusGlobe Server](https://github.com/NICTA/ausglobe/wiki/AusGlobe-Server)
