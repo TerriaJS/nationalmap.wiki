@@ -35,3 +35,10 @@ And finally, build National Map itself:
 gulp
 ```
 
+And start the National Map node.js server:
+
+```
+npm start
+```
+
+You can then connect to National Map at [[http://localhost:3001]].
