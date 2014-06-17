@@ -47,10 +47,11 @@ You can then connect to National Map at [[http://localhost:3001]].
 
 All code modifications should be made via GitHub pull requests.  Please do not commit code directly to `master`.  Pull requests may be merged by anyone with commit access to the repo and who feels qualified to review the changes.  Developers should not merge their own pull requests.
 
-Before merging a pull request, verify:
-* The code builds successfully (`gulp build-cesium` and `gulp`).
-* There are no jshint warnings (`gulp lint`).
-* Basic functionality of the map, such as enabling data sources in both 2D and 3D, is working as expected.
+Before merging a pull request:
+* Verify the code builds successfully (`gulp build-cesium` and `gulp`).
+* Verify there are no jshint warnings (`gulp lint`).
+* Check basic functionality of the map, such as enabling data sources in both 2D and 3D.
+* Review the code itself for quality of implementation and consistency with coding conventions.  Until we have our own coding conventions, we can [use Cesium's](https://github.com/AnalyticalGraphicsInc/cesium/wiki/JavaScript-Coding-Conventions).
 
 ## Gulp Tasks
 
