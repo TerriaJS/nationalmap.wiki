@@ -23,7 +23,7 @@ npm install
 npm install -g gulp
 ```
 
-Next, build Cesium:
+Next, build [Cesium](http://cesiumjs.org):
 
 ```
 gulp build-cesium
