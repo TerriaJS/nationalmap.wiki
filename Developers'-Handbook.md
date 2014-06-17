@@ -42,3 +42,13 @@ npm start
 ```
 
 You can then connect to National Map at [[http://localhost:3001]].
+
+## Gulp Tasks
+
+* default - Invoked by running gulp without any arguments, this task invokes the `build` and `docs` tasks.
+* `build` - Combines `src/viewer/main.js` and all of its dependencies into `public/build/ausglobe.js` and * `public/build/ausglobe.min.js`.  You should run this after modifying any files in the `src` folder.
+* `build-cesium` - Builds and combines [Cesium](http://cesiumjs.org).  You will need a working Java environment to run this task.
+* `lint` - Runs jshint on the files in the `src` folder and reports any problems.  Our [.jshintrc](https://github.com/NICTA/ausglobe/blob/master/src/.jshintrc) file is mostly just copied from Cesium at the moment, so suggested changes are welcome.
+* `watch` - Watches for changes to files in the `src` and `public/cesium` folders, and automatically invokes `build` or `build-cesium`, respectively, when changes are detected.
+* `docs` - Generates reference documentation for the files in the `src` folder.
+* `test` - Invokes jasmine on the specs in the `public/specs` folder.
