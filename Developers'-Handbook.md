@@ -53,6 +53,8 @@ Before merging a pull request:
 * Check basic functionality of the map, such as enabling data sources in both 2D and 3D.
 * Review the code itself for quality of implementation and consistency with coding conventions.  Until we have our own coding conventions, we can [use Cesium's](https://github.com/AnalyticalGraphicsInc/cesium/wiki/JavaScript-Coding-Conventions).
 
+Reviewers are welcome to make minor edits to a pull request (e.g. fixing typos) before merging it.  If a reviewer makes larger changes, someone else - maybe the original author of the pull request - should take a look at the changes before the entire pull request is merged.
+
 ## Gulp Tasks
 
 * default - Invoked by running gulp without any arguments, this task invokes the `build` and `docs` tasks.
