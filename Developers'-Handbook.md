@@ -55,6 +55,8 @@ Before merging a pull request:
 
 Reviewers are welcome to make minor edits to a pull request (e.g. fixing typos) before merging it.  If a reviewer makes larger changes, someone else - maybe the original author of the pull request - should take a look at the changes before the entire pull request is merged.
 
+After you merge a pull request, delete the associated branch if you can.  You will see an option for this in the GitHub UI.
+
 ## Gulp Tasks
 
 * default - Invoked by running gulp without any arguments, this task invokes the `build` and `docs` tasks.
