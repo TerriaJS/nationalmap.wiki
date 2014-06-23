@@ -16,7 +16,6 @@ git submodule init
 git submodule update
 gulp build-cesium
 gulp
-(wait until gulp finishes the default task, then ctrl-c or switch to another window)
 npm start
 ```
 
