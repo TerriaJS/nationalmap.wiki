@@ -15,3 +15,4 @@ Please click on the links below for more information about AusGlobe.
 * [Running an AusGlobe Server](https://github.com/NICTA/ausglobe/wiki/AusGlobe-Server)
 * [Check out AusGlobe](http://geospace.research.nicta.com.au)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
+* [GUI Component IxD and Style Guide](http://nw8f6t.axshare.com/) - Password is `mappy`.
