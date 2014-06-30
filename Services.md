@@ -30,12 +30,20 @@ The service interface is very simple.  NM makes a request to the service and get
 ###POST
 The service receives a form object at the url it provided.  The form contains:
 
+* layers: an array of layers currently shown in NM.  Layers are define below
+* version: version of API
+* camera: camera extent the user is currently viewing
+* image: a jpeg image of what the user is viewing
 
-The service responds with an object containing:
+The service then responds with a json object containing:
 * displayHtml: Simple html that will be shown in a dialog.  This should be concise and simple.  hrefs are allowed.  Any kind of scripting will be removed for security reasons.
 * layer: a new layer that the user can add to their instance of National Map.
 
-A layer
+A layer consists of:
+* name: text
+* type: DATA|WMS|WFS
+* proxy: whether the site needs a proxy or not
+* url: url to display in NM
 
 If the service fails in some way (e.g. 404, etc) that will be displayed by NM.
 
