@@ -27,7 +27,7 @@ Once a user selects a service a json object is sent to the service via the reque
 
 The service interface is very simple.  NM makes a request to the service and gets a response back.  NM has no other interaction with the service at this point.
 
-###POST
+###POST request
 The service receives a form object at the url it provided.  The form contains:
 
 * layers: an array of layers currently shown in NM.  Layers are define below
@@ -47,3 +47,5 @@ A layer consists of:
 
 If the service fails in some way (e.g. 404, etc) that will be displayed by NM.
 
+###GET request
+Works the same as above except the request is passed as a urlencoded string appended to the service url.
