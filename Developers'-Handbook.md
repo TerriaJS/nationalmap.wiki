@@ -5,8 +5,8 @@
 To build National Map, first pull it from GitHub, if you haven't already.  These steps only need to be done once, while the rest of the steps in this section can be repeated every time you pull.
 
 ```
-git clone https://github.com/NICTA/ausglobe.git
-cd ausglobe
+git clone https://github.com/NICTA/nationalmap.git
+cd nationalmap
 git submodule init
 ```
 
