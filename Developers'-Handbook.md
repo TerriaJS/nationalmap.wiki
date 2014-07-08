@@ -16,7 +16,7 @@ Update the Cesium submodule:
 git submodule update
 ```
 
-Install the dependencies using `npm`.  Note: on Windows 8+, this must be done as an administrator, for reasons that are not entirely clear to me.
+Install the dependencies using `npm`.  Note: on Windows 8+, this must be done as an administrator, for reasons that are not entirely clear to me.  Instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/UbuntuSetup).
 
 ```
 npm install
