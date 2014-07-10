@@ -29,16 +29,16 @@ You should now see the website being served locally.
 
 ## Setting up varnish as a proxy server
 
-To serve on port 80 a proxy needs to go in front of the node server on 3001 as well as other data sources that are not [CORS](http://enable-cors.org/).  First install varnish
+To serve on port 80 a proxy needs to go in front of the node server on 3001.  First install varnish
 ```
 sudo apt-get install varnish
 ```
 
-Then go to the proxy folder in ausglobe and run the install program
+We do all of proxy needs inside server.js, so there is little to set up in the proxy.  Just update backend default {.port= "3001" } in /etc/varnish/default.vcl.  You should also tune parameters based on the server in /etc/default/varnish.
 ```
-cd proxy
-./run_install.sh
-cd ..
+sudo /etc/init.d/varnish stop
+sudo nano /etc/varnish/default.vcl
+sudo /etc/init.d/varnish start
 ```
 
 and 
