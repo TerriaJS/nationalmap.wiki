@@ -66,7 +66,3 @@ That should be it.  The cesium previewer is pointing to the instance at national
       nano ~/ausglobe/cesiumpreview/theme/public/preview_cesium.js
 
 If all went correctly you should be able to start the CKAN server in virtualenv and access the server at http://127.0.0.1:5000/
-
-### To test the Cesium Previewer
-
-...
