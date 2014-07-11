@@ -1,5 +1,6 @@
 # Ways to use National Map at govhack2014
 There are lots of ways...
+
 1. Use [National Map](http://nationalmap.nicta.com.au) to see and get available data sets and services (if you can see a data set/service in NM, you should be able to get the data itself)
 1. Search [data.gov.au] to find data and preview it from there in National Map.
 1. Create your own data services (eg WMS or WFS data services) for viewing in NM
