@@ -45,7 +45,11 @@ You can then connect to National Map at [[http://localhost:3001]].
 
 ## Documentation
 
-Documenation is automatically generated from the source via jdocs.  It will be place in the public/doc folder.  You can click [here](http://nationalmap.nicta.com.au/doc/) to reference the documentation on the National Map site.
+Documenation is automatically generated from the source via jdocs.  It will be place in the public/doc folder.  
+
+It is still very early stages, so the documentation is rather minimal and referencing the source code is probably a better way to determine the best way to use the existing functionality.
+
+You can click [here](http://nationalmap.nicta.com.au/doc/) to reference the documentation on the National Map site.
 
 ## Contributing
 
