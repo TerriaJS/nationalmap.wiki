@@ -10,8 +10,7 @@ AusGlobe is a web based geo-browser that allows visualization of Geospatial
 Please click on the links below for more information about AusGlobe.
 
 * [[Developers' Handbook]]
-* [Australian GeoData Viewers](https://github.com/NICTA/ausglobe/wiki/Australian-GeoData-Viewers)
-* [Running an AusGlobe Server](https://github.com/NICTA/ausglobe/wiki/AusGlobe-Server)
-* [Check out AusGlobe](http://geospace.research.nicta.com.au)
+* [Running a National Map Server](https://github.com/NICTA/ausglobe/wiki/AusGlobe-Server)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
+* [Check out National Map](http://nationalmap.nicta.com.au)
 * [GUI Component IxD and Style Guide](http://nw8f6t.axshare.com/) - Password is `mappy`.
