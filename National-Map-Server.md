@@ -1,4 +1,4 @@
-AusGlobe is generally designed to be run within another server via a symbolic link to the public folder, but it may be run on its own in a simple node.js server.  To do this first you will need to install node.js and the the node package manager (npm).  Ubuntu install steps are listed below.  You can find installation methods for other operating systems on the web.
+National Map is generally designed to be run within another server via a symbolic link to the public folder, but it may be run on its own in a simple node.js server.  To do this first you will need to install node.js and the the node package manager (npm).  Ubuntu install steps are listed below.  You can find installation methods for other operating systems on the web.
 
 ```
 sudo apt-get update
@@ -10,7 +10,7 @@ sudo apt-get install nodejs
 
 Now that you have node and required libraries, you can get the rest of the dependencies via the node package manager.
 ```
-cd ausglobe
+cd nationalmap
 npm install
 git submodule init
 git submodule update
