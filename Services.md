@@ -1,4 +1,4 @@
-A start to describing how NM services work.  The general goal is to provide a lightweight, flexible API that allows additional services to be provided in NM based on what the user has chosen to view.
+A start to describing how National Map (NM) services work.  The general goal is to provide a lightweight, flexible API that allows additional services to be provided in NM based on what the user has chosen to view.
 
 ## Services Collection
 
