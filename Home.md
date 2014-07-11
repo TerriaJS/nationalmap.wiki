@@ -8,7 +8,6 @@ Please click on the links below for more information about National Map.
 
 * [[Govhack2014 guide]]
 * [[Developers' Handbook]]
-* [Running a National Map Server](National-Map-Server)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
 * The Australian National Map (an initiative of the Department of Communications and developed by NICTA working with Geoscience Australia)
   * [Check out the National Map](http://nationalmap.nicta.com.au)
