@@ -13,4 +13,3 @@ Please click on the links below for more information about AusGlobe.
 * [Running a National Map Server](https://github.com/NICTA/ausglobe/wiki/AusGlobe-Server)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
 * [Check out National Map](http://nationalmap.nicta.com.au)
-* [GUI Component IxD and Style Guide](http://nw8f6t.axshare.com/) - Password is `mappy`.
