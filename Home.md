@@ -9,5 +9,9 @@ Please click on the links below for more information about National Map.
 * [[Developers' Handbook]]
 * [Running a National Map Server](National-Map-Server)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
-* [Check out National Map](http://nationalmap.nicta.com.au)
-* [Natonal Map Services - experimental](https://github.com/NICTA/ausglobe/wiki/Services)
+* The Australian National Map (an initiative of the Department of Communications and developed by NICTA working with Geoscience Australia)
+** [Check out the National Map](http://nationalmap.nicta.com.au)
+** [About the Australian National Map](http://nicta.github.io/nationalmap/public/info.html)
+** [FAQ for the Australian National Map](http://nicta.github.io/nationalmap/public/faq.html)
+** [Data.gov.au](http://data.gov.au)(which uses the National Map CKAN Previewer for spatial data)  
+* [National Map Services - experimental](https://github.com/NICTA/ausglobe/wiki/Services)
