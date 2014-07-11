@@ -10,3 +10,4 @@ There are lots of ways...
 1. Build a value-add front-end service (no coding needed - this isn't ready yet but talk to us to find out more)
 1. Fork the code and do something else.
  
+Talk to us!  Look for the NationalMap T-shirts or tweet with "@NICTA" "#nationalmap"
