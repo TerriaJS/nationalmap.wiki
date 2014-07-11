@@ -38,7 +38,7 @@ To install spatial extension for spatial queries and previewers, see http://docs
 
 Make a virtual link to the viewer in CKAN to the cesiumviewer.
 
-    ln -s ~/ausglobe/ckanext-cesiumpreview/ckanext/cesiumpreview ~/ckan/lib/default/src/ckan/ckanext/cesiumpreview
+    ln -s ~/nationalmap/ckanext-cesiumpreview/ckanext/cesiumpreview ~/ckan/lib/default/src/ckan/ckanext/cesiumpreview
 
 In the CKAN development.ini under storage settings add the plugin
 
@@ -63,6 +63,6 @@ And add the following line under the recline_preview plugin entry (line ~76)
 
 That should be it.  The cesium previewer is pointing to the instance at nationalmap.research.nicta.com.au.  If you need to update the cesium_previewer path to a different location then edit the vis_server variable in preview_cesium.js
 
-      nano ~/ausglobe/cesiumpreview/theme/public/preview_cesium.js
+      nano ~/nationalmap/cesiumpreview/theme/public/preview_cesium.js
 
 If all went correctly you should be able to start the CKAN server in virtualenv and access the server at http://127.0.0.1:5000/
