@@ -43,6 +43,10 @@ npm start
 
 You can then connect to National Map at [[http://localhost:3001]].
 
+## Documentation
+
+Documenation is automatically generated from the source via jdocs.  It will be place in the public/doc folder.  You can click [here](http://nationalmap.nicta.com.au/doc/) to reference the documentation on the National Map site.
+
 ## Contributing
 
 All code modifications should be made via GitHub pull requests.  Please do not commit code directly to `master`.  Pull requests may be merged by anyone with commit access to the repo and who feels qualified to review the changes.  Developers should not merge their own pull requests.
