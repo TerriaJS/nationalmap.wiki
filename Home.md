@@ -6,7 +6,7 @@ National Map is a web based geo-browser that allows visualization of Geospatial
  
 Please click on the links below for more information about National Map.
 
-* [[Govhack 2014 Developers Overview]]
+* [[Govhack2014 guide]]
 * [[Developers' Handbook]]
 * [Running a National Map Server](National-Map-Server)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
