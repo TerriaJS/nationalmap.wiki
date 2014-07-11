@@ -8,6 +8,6 @@ Please click on the links below for more information about National Map.
 
 * [[Developers' Handbook]]
 * [Running a National Map Server](National-Map-Server)
-* [Natonal Map Services - experimental](https://github.com/NICTA/ausglobe/wiki/Services)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
 * [Check out National Map](http://nationalmap.nicta.com.au)
+* [Natonal Map Services - experimental](https://github.com/NICTA/ausglobe/wiki/Services)
