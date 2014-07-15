@@ -43,6 +43,15 @@ npm start
 
 You can then connect to National Map at [[http://localhost:3001]].
 
+The commands usefully grouped together:
+
+```
+npm install
+git submodule update
+gulp build-cesium
+gulp
+```
+
 ## Documentation
 
 Documenation is automatically generated from the source via jdocs.  It will be place in the public/doc folder.  
