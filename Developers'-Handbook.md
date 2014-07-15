@@ -53,6 +53,18 @@ gulp
 npm start
 ```
 
+
+## Release Build
+
+If you want to make a minified release build use the commands:
+
+```
+gulp release-cesium
+gulp release
+npm start
+```
+
+
 ## Documentation
 
 Documenation is automatically generated from the source via jdocs.  It will be place in the public/doc folder.  
