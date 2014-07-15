@@ -59,6 +59,8 @@ npm start
 If you want to make a minified release build use the commands:
 
 ```
+npm install
+git submodule update
 gulp release-cesium
 gulp release
 npm start
