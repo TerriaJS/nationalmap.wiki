@@ -23,19 +23,19 @@ npm install
 npm install -g gulp
 ```
 
-Next, build [Cesium](http://cesiumjs.org):
-
-```
-gulp build-cesium
-```
-
 And finally, build National Map itself:
 
 ```
 gulp
 ```
 
-And start the National Map node.js server:
+If you want to have the build automatically run as you update source files, run the following command in a terminal.  You can monitor the runtime output for errors in the build based on your changes.
+
+```
+gulp watch
+```
+
+And to start the National Map node.js server:
 
 ```
 npm start
@@ -43,12 +43,11 @@ npm start
 
 You can then connect to National Map at [[http://localhost:3001]].
 
-The recurring commands usefully grouped together:
+The following commands are what you would normally run after updating from a branch:
 
 ```
 npm install
 git submodule update
-gulp build-cesium
 gulp
 npm start
 ```
@@ -61,7 +60,6 @@ If you want to make a minified release build use the commands:
 ```
 npm install
 git submodule update
-gulp release-cesium
 gulp release
 npm start
 ```
@@ -69,7 +67,7 @@ npm start
 
 ## Documentation
 
-Documenation is automatically generated from the source via jdocs.  It will be place in the public/doc folder.  
+Documentation is automatically generated from the source via jdocs.  It will be place in the public/doc folder.  
 
 It is still very early stages, so the documentation is rather minimal and referencing the source code is probably a better way to determine the best way to use the existing functionality.
 
