@@ -84,6 +84,7 @@ All code modifications should be made via GitHub pull requests.  Please do not c
 Before merging a pull request:
 * Verify the code builds successfully and there are no jshint warnings (run `gulp`).
 * Check basic functionality of the map, such as enabling data sources in both 2D and 3D.
+* Verify that all specs pass.  If anything you did might be browser-dependent, you should run the specs in all the major supported browsers.
 * Review the code itself for quality of implementation and consistency with coding conventions.  Until we have our own coding conventions, we can [use Cesium's](https://github.com/AnalyticalGraphicsInc/cesium/wiki/JavaScript-Coding-Conventions).
 
 Reviewers are welcome to make minor edits to a pull request (e.g. fixing typos) before merging it.  If a reviewer makes larger changes, someone else - maybe the original author of the pull request - should take a look at the changes before the entire pull request is merged.
@@ -92,12 +93,15 @@ After you merge a pull request, delete the associated branch if you can.  You wi
 
 ## Gulp Tasks
 
-* `build` 
-
 * default - Invoked by running gulp without any arguments, this task invokes the `build` and `lint` tasks.
-* `build` - Builds Combines `src/viewer/main.js` and all of its dependencies into `public/build/ausglobe.js` and * `public/build/ausglobe.min.js`.  You should run this after modifying any files in the `src` folder.
-* `build-cesium` - Builds and combines [Cesium](http://cesiumjs.org).  You will need a working Java environment to run this task.
+* `build` - Builds a non-minified version of National Map AND Cesium, together in one JS file (called `public/build/ausglobe.js`). Only the parts of Cesium that we use (directly or indirectly) are pulled in. This task builds both the application and the specs.  This task may take 10 seconds or more, which is the main reason for the next task.
+* `watch` - Starts the same as `build` but then it stays running and watches for changes to any National Map, spec, or Cesium source file that was pulled in to `ausglobe.js`. When a change to any of these files is detected, a fast incremental build is automatically kicked off.  The incremental build is much faster than the full rebuild because dependencies between source files are cached.
+* `release` - The same as `build` except that it also minifies `ausglobe.js`.  This task should be used when building for production.
+* `build-app` - The same as `build`, except it builds just the app, not the specs.
+* `build-specs` - The same as `build`, except it builds just the specs, not the app.  Note that the specs do not actually depending on the app, so there is no need to `build-app` if you're just iterating on the specs, even if you change app source files.
+* `watch-app` - Watches just the app for changes.
+* `watch-specs` - Watches just the specs for changes.
+* `release-app` - Does a release build of just the app.
+* `release-specs` - Does a release build of just the specs.
 * `lint` - Runs jshint on the files in the `src` folder and reports any problems.  Our [.jshintrc](https://github.com/NICTA/ausglobe/blob/master/src/.jshintrc) file is mostly just copied from Cesium at the moment, so suggested changes are welcome.
-* `watch` - Watches for changes to files in the `src` and `public/cesium` folders, and automatically invokes `build` or `build-cesium`, respectively, when changes are detected.
 * `docs` - Generates reference documentation for the files in the `src` folder.
-* `test` - Invokes jasmine on the specs in the `public/specs` folder.
