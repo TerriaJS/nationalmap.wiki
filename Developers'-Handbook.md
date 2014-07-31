@@ -73,13 +73,16 @@ It is still very early stages, so the documentation is rather minimal and refere
 
 You can click [here](http://nationalmap.nicta.com.au/doc/) to reference the documentation on the National Map site.
 
+## Tests / Specs
+
+The test suite is run by opening a web browser on [http://localhost:3001/SpecRunner.html](http://localhost:3001/SpecRunner.html).  The specs themselves are found in the `spec/` directory.
+
 ## Contributing
 
 All code modifications should be made via GitHub pull requests.  Please do not commit code directly to `master`, even if GitHub allows you to do so.  Pull requests may be merged by anyone with commit access to the repo and who feels qualified to review the changes.  Developers should not merge their own pull requests.
 
 Before merging a pull request:
-* Verify the code builds successfully (`gulp build-cesium` and `gulp`).
-* Verify there are no jshint warnings (`gulp lint`).
+* Verify the code builds successfully and there are no jshint warnings (run `gulp`).
 * Check basic functionality of the map, such as enabling data sources in both 2D and 3D.
 * Review the code itself for quality of implementation and consistency with coding conventions.  Until we have our own coding conventions, we can [use Cesium's](https://github.com/AnalyticalGraphicsInc/cesium/wiki/JavaScript-Coding-Conventions).
 
@@ -89,8 +92,10 @@ After you merge a pull request, delete the associated branch if you can.  You wi
 
 ## Gulp Tasks
 
-* default - Invoked by running gulp without any arguments, this task invokes the `build` and `docs` tasks.
-* `build` - Combines `src/viewer/main.js` and all of its dependencies into `public/build/ausglobe.js` and * `public/build/ausglobe.min.js`.  You should run this after modifying any files in the `src` folder.
+* `build` 
+
+* default - Invoked by running gulp without any arguments, this task invokes the `build` and `lint` tasks.
+* `build` - Builds Combines `src/viewer/main.js` and all of its dependencies into `public/build/ausglobe.js` and * `public/build/ausglobe.min.js`.  You should run this after modifying any files in the `src` folder.
 * `build-cesium` - Builds and combines [Cesium](http://cesiumjs.org).  You will need a working Java environment to run this task.
 * `lint` - Runs jshint on the files in the `src` folder and reports any problems.  Our [.jshintrc](https://github.com/NICTA/ausglobe/blob/master/src/.jshintrc) file is mostly just copied from Cesium at the moment, so suggested changes are welcome.
 * `watch` - Watches for changes to files in the `src` and `public/cesium` folders, and automatically invokes `build` or `build-cesium`, respectively, when changes are detected.
