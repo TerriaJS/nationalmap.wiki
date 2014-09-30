@@ -64,6 +64,7 @@ gulp release
 npm start
 ```
 
+If you have problems running `gulp release`, you may be running into #359.
 
 ## Documentation
 
