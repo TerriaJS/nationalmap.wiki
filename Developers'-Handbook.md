@@ -64,7 +64,7 @@ gulp release
 npm start
 ```
 
-If you have problems running `gulp release`, you may be running into #359.
+If you have problems running `gulp release`, you may be running into [Issue #359](https://github.com/NICTA/nationalmap/issues/359).
 
 ## Documentation
 
