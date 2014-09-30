@@ -32,7 +32,9 @@ sudo nano /etc/varnish/default.vcl
 sudo /etc/init.d/varnish start
 ```
 
-and 
+The `/etc/default/varnish` file in the source tree caches in `/mnt/cache/varnish`, so you'll need to make sure `/mnt/cache` exists and is writable by varnish.  On the AWS production server, an EBS volume is mounted by default in `/mnt` so we only need to create a `cache` subdirectory in there and set its permissions.
+
+And finally, to start node:
 
 ```
 npm start
