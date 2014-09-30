@@ -9,7 +9,13 @@ sudo apt-get update
 sudo apt-get install nodejs
 ```
 
-Now that you have node and required libraries, you can get the rest of the dependencies and via the node package manager.  Instructions for installing node.js packages, building National Map, and starting the node.js server are found in the [Developers' Handbook](https://github.com/NICTA/nationalmap/wiki/Developers'-Handbook).
+Part of the National Map build process (the Cesium part) also requires Java.  Install it like so:
+
+```
+sudo apt-get install default-jre
+```
+
+Now that you have node, Java, and required libraries, you can get the rest of the dependencies and via the node package manager.  Instructions for installing node.js packages, building National Map, and starting the node.js server are found in the [Developers' Handbook](https://github.com/NICTA/nationalmap/wiki/Developers'-Handbook).
 
 ## Setting up varnish as a proxy server
 
