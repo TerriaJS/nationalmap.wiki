@@ -24,7 +24,8 @@ To serve on port 80 a proxy needs to go in front of the node server on 3001.  Fi
 sudo apt-get install varnish
 ```
 
-We do all of proxy needs inside server.js, so there is little to set up in the proxy.  Just update backend default {.port= "3001" } in /etc/varnish/default.vcl.  You should also tune parameters based on the server in /etc/default/varnish.
+We do all of proxy needs inside server.js, so there is little to set up in the proxy.  Just update backend default {.port= "3001" } in /etc/varnish/default.vcl.  You should also tune parameters based on the server in /etc/default/varnish.  The current one used on the production server is found in the `varnish` file at the root of the source tree.
+
 ```
 sudo /etc/init.d/varnish stop
 sudo nano /etc/varnish/default.vcl
