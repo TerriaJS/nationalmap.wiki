@@ -1,4 +1,4 @@
-This page describes how to do some things that commonly need doing when building an application on top of National Map.
+This page describes how to do some things that commonly need to be done when building an application on top of National Map.
 
 # Add a data source to the initial catalog that is loaded at startup
 
