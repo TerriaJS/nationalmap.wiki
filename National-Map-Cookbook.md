@@ -6,3 +6,7 @@ The initial catalog is loaded at startup from [init_nm.json](https://github.com/
 
 # Programmatically add a data source to the catalog
 
+To programmatically add an item to the catalog, first, find the group you want to add it to:
+
+    var catalog = ...; // catalog is an instance of GeoDataCatalogViewModel
+
