@@ -15,3 +15,4 @@ Please click on the links below for more information about National Map.
   * [FAQ for the Australian National Map](http://nicta.github.io/nationalmap/public/faq.html)
   * [Data.gov.au](http://data.gov.au)(which uses the National Map CKAN Previewer for spatial data)  
 * [National Map Services - experimental](https://github.com/NICTA/ausglobe/wiki/Services)
+* [[National Map Cookbook]]
