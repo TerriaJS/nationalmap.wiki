@@ -7,6 +7,7 @@ sudo apt-get update
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
 sudo apt-get install nodejs
+sudo npm install forever -g
 ```
 
 Part of the National Map build process (the Cesium part) also requires Java.  Install it like so:
@@ -17,32 +18,22 @@ sudo apt-get install default-jre
 
 Now that you have node, Java, and required libraries, you can get the rest of the dependencies and via the node package manager.  Instructions for installing node.js packages, building National Map, and starting the node.js server are found in the [Developers' Handbook](https://github.com/NICTA/nationalmap/wiki/Developers'-Handbook).
 
-## Setting up varnish as a proxy server
+## Setting up varnish as a caching proxy server
 
-To serve on port 80 a proxy needs to go in front of the node server on 3001.  First install varnish
+We use varnish to present the node server on port 80 and to cache proxied requests for data source tiles and metdata.
+
+First install varnish:
+
 ```
 sudo apt-get install varnish
 ```
 
-We do all of proxy needs inside server.js, so there is little to set up in the proxy.  Just update backend default {.port= "3001" } in /etc/varnish/default.vcl.  You should also tune parameters based on the server in /etc/default/varnish.  The current one used on the production server is found in the `varnish` file at the root of the source tree.
+Example varnish config files are found in the [varnish directory](https://github.com/NICTA/nationalmap/tree/master/varnish) of the source tree.  Comments at the top of each file describe where the file is typically found.
+
+If you use the default varnish config files, you'll need make sure that `/mnt/cache` exists and is writable by varnish.  On the AWS production server, an EBS volume is mounted by default in `/mnt` so we only need to create a `cache` subdirectory in there and set its permissions.
+
+You can then start varnish and node by running:
 
 ```
-sudo /etc/init.d/varnish stop
-sudo nano /etc/varnish/default.vcl
-sudo /etc/init.d/varnish start
-```
-
-The `/etc/default/varnish` file in the source tree caches in `/mnt/cache/varnish`, so you'll need to make sure `/mnt/cache` exists and is writable by varnish.  On the AWS production server, an EBS volume is mounted by default in `/mnt` so we only need to create a `cache` subdirectory in there and set its permissions.
-
-And finally, to start node:
-
-```
-npm start
-```
-
-or to just keep it running
-
-```
-sudo npm install forever -g
 ./run_server.sh
 ```
