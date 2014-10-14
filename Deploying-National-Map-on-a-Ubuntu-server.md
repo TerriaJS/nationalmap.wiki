@@ -20,7 +20,7 @@ Now that you have node, Java, and required libraries, you can get the rest of th
 
 ## Setting up varnish as a caching proxy server
 
-We use varnish to present the node server on port 80 and to cache proxied requests for data source tiles and metdata.
+We use varnish to present the node server on port 80 and to cache proxied requests for data source tiles and metadata.
 
 First install varnish:
 
