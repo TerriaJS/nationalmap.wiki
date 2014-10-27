@@ -35,7 +35,13 @@ If you want to have the build automatically run as you update source files, run 
 gulp watch
 ```
 
-And to start the National Map node.js server:
+If you get an `EMFILE` error while running gulp, you may need to increase the number of files that your system allows to be open simultaneously:
+
+```
+ulimit -n 2048
+```
+
+To start the National Map node.js server, run:
 
 ```
 npm start
