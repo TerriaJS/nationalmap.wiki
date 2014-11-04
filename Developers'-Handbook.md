@@ -16,7 +16,14 @@ Update the Cesium submodule:
 git submodule update
 ```
 
-Install the dependencies using `npm`.  Note: on Windows 8+, this must be done as an administrator, or using sudo on ubuntu for the install -g command.  Instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).
+Install the system dependencies - gdal and mongodb.  On ubuntu this is:
+
+```
+sudo apt-get install gdal-bin
+sudo apt-get install mongodb
+```
+
+Install the node dependencies using `npm`.  Note: on Windows 8+, this must be done as an administrator, or using sudo on ubuntu for the install -g command.  Instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).
 
 ```
 npm install
