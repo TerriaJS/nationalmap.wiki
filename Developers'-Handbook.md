@@ -56,9 +56,13 @@ npm start
 
 You can then connect to National Map at [[http://localhost:3001]].
 
-The following commands are what you would normally run after updating from a branch:
+## Updating Build
+
+The following commands are what you would normally run after updating from a branch, in this case master:
 
 ```
+git pull origin master
+git submodule update
 npm install
 git submodule update
 gulp
