@@ -1,8 +1,8 @@
 This page describes how to do some things that commonly need to be done when building an application on top of National Map.
 
-# Add a data source to the initial catalog that is loaded at startup
+# Add a catalog item to the initial catalog that is loaded at startup
 
-The initial catalog is loaded at startup from [init_nm.json](https://github.com/NICTA/nationalmap/blob/master/public/init_nm.json).  The easiest thing to do is to find a similar data source in the list, and mirror yours after that.  You can also find the complete list of data item "types" in [registerCatalogViewModels.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/registerCatalogViewModels.js).  The list of properties that are supported by a given data source type can be found in the type's view-model class file (for example, [WebMapServiceDataSourceViewModel](https://github.com/NICTA/nationalmap/blob/refactor/src/ViewModels/WebMapServiceDataSourceViewModel.js)) in the `updateFromJson` function.
+The initial catalog is loaded at startup from [init_nm.json](https://github.com/NICTA/nationalmap/blob/master/public/init_nm.json).  The easiest thing to do is to find a similar item in the list and mirror yours after that.  You can also find the complete list of catalog member "types" in [registerCatalogViewModels.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/registerCatalogViewModels.js).  The list of properties that are supported by a given catalog item type can be found in the documentation for the type's view-model class (for example, [WebMapServiceDataSourceViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/WebMapServiceItemViewModel.js)).
 
 # Gain programmatic access to the catalog and Now Viewing panels
 
