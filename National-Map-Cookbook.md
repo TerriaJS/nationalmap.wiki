@@ -73,7 +73,7 @@ Finally, add the new item to the group you found earlier:
 
 The user interface will automatically update to show the new item.
 
-# Add a new type of data source or group
+# Add a new type of catalog item
 
 You can add a new type of catalog item to National Map by extending `CatalogItemViewModel`.  The existing catalog items in National Map, such as [WebMapServiceItemViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/WebMapServiceItemViewModel.js) and [GeoJsonItemViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/GeoJsonItemViewModel.js) serve as good examples of how to do this.
 
