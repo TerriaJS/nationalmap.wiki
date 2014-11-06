@@ -2,17 +2,17 @@ This page describes how to do some things that commonly need to be done when bui
 
 # Add a catalog item to the initial catalog that is loaded at startup
 
-The initial catalog is loaded at startup from [init_nm.json](https://github.com/NICTA/nationalmap/blob/master/public/init_nm.json).  The easiest thing to do is to find a similar item in the list and mirror yours after that.  You can also find the complete list of catalog member "types" in [registerCatalogViewModels.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/registerCatalogViewModels.js).  The list of properties that are supported by a given catalog item type can be found in the documentation for the type's view-model class (for example, [WebMapServiceDataSourceViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/WebMapServiceItemViewModel.js)).
+The initial catalog is loaded at startup from [init_nm.json](https://github.com/NICTA/nationalmap/blob/master/public/init_nm.json).  The easiest thing to do is to find a similar item in the list and mirror yours after that.  You can also find the complete list of catalog member "types" in [registerCatalogViewModels.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/registerCatalogViewModels.js).  The list of properties that are supported by a given catalog item type can be found in each view-model class's code (for example, [WebMapServiceDataSourceViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/WebMapServiceItemViewModel.js)) and documentation.
 
-# Gain programmatic access to the catalog and Now Viewing panels
+# Gain programmatic access to the Catalog and Now Viewing panels
 
-Most applications built on National Map will include their own version of [main.js](https://github.com/NICTA/nationalmap/blob/refactor/src/viewer/main.js).  It is this source file that creates the `GeoDataCatalogContext` and `GeoDataCatalogViewModel`.  Your version of `main.js` can create any additional UI components you need and pass these objects through to them.
+Most applications built on National Map will include their own version of [main.js](https://github.com/NICTA/nationalmap/blob/master/src/viewer/main.js).  It is this source file that creates the `ApplicationViewModel` and `CatalogViewModel`.  Your version of `main.js` can create any additional UI components you need and pass these objects through to them.
 
 # Find a data source or group in the catalog
 
-The easiest way to find an item in the catalog is to use the `findFirstItemByName` method on `GeoDataGroupViewModel`:
+The easiest way to find an item in the catalog is to use the `findFirstItemByName` method on `CatalogGroupViewModel`:
 
-    var catalog = ...; // catalog is an instance of GeoDataCatalogViewModel
+    var catalog = ...; // catalog is an instance of CatalogViewModel
     var topLevelGroup = catalog.group;
     var national = topLevelGroup.findFirstItemByName('National Data Sets');
     var vegetation = national.findFirstItemByName('Vegetation');
