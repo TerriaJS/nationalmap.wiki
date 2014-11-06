@@ -75,18 +75,18 @@ The user interface will automatically update to show the new item.
 
 # Add a new type of data source or group
 
-You can add a new type of data source to National Map by extending `GeoDataSourceViewModel`.  The existing data sources in National Map, such as [WebMapServiceDataSourceViewModel](https://github.com/NICTA/nationalmap/blob/refactor/src/ViewModels/WebMapServiceDataSourceViewModel.js) and [GeoJsonDataSourceViewModel](https://github.com/NICTA/nationalmap/blob/refactor/src/ViewModels/GeoJsonDataSourceViewModel.js) serve as good examples of how to do this.
+You can add a new type of catalog item to National Map by extending `CatalogItemViewModel`.  The existing catalog items in National Map, such as [WebMapServiceItemViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/WebMapServiceItemViewModel.js) and [GeoJsonItemViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/GeoJsonItemViewModel.js) serve as good examples of how to do this.
 
-In order for the new data source to be configurable via `init_nm.json`, you also need to add it to `registerGeoDataViewModels.js` with a unique `type` identifier.
+In order for the new data source to be configurable via `init_nm.json`, you also need to add it to [registerCatalogViewModels.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/registerCatalogViewModels.js) with a unique `type` identifier.
 
-If you wrote a new type of data source that might be of use to other projects using National Map, you should open a pull request!
+If you wrote a new type of catalog item that might be of use to other projects using National Map, you should open a pull request!
 
 # Add a new type of group
 
-It is also possible to extend National Map with custom data source groups.  This is done when you want part of your catalog to be built by querying a remote server.  For example, National Map includes an out-of-the-box group to retrieve data sources from a WMS server's `GetCapabilities` response.
+It is also possible to extend National Map with custom catalog item groups.  This is done when you want part of your catalog to be built by querying a remote server.  For example, National Map includes an out-of-the-box group to retrieve data sources from a WMS server's `GetCapabilities` response.
 
-To create a custom type of group, extend `GeoDataGroupViewModel`.  [WebMapServiceGroupViewModel.js](https://github.com/NICTA/nationalmap/blob/refactor/src/ViewModels/WebMapServiceGroupViewModel.js) serves as a good example of how to do this.
+To create a custom type of group, extend `CatalogGroupViewModel`.  [WebMapServiceGroupViewModel.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/WebMapServiceGroupViewModel.js) serves as a good example of how to do this.
 
-In order for the new group to be configurable via `init_nm.json`, you also need to add it to `registerGeoDataViewModels.js` with a unique `type` identifier.
+In order for the new group to be configurable via `init_nm.json`, you also need to add it to [registerCatalogViewModels.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/registerCatalogViewModels.js) with a unique `type` identifier.
 
-If you wrote a new type of data source that might be of use to other projects using National Map, you should open a pull request!
+If you wrote a new type of catalog item group that might be of use to other projects using National Map, you should open a pull request!
