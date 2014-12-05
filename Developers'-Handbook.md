@@ -118,6 +118,12 @@ with
 
 for this component.
 
+If you want to open a shell into the running docker container, you can use this command:
+
+```
+sudo docker run -ti nationalmap/backend /bin/bash
+```
+
 If you're deploying varnish to an environment with less than 25GB on the root file system, or for whatever reason you want to specify the location of the cache file e.g. using an EBS volume, you can set the path for that:
 
 ```
