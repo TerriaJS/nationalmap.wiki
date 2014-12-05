@@ -120,7 +120,7 @@ for this component.
 Some handy commands:
 
 
-```
+```bash
 # If you want to open a shell into the running docker container, you can use this command:
 sudo docker run -ti nationalmap/backend /bin/bash
 
