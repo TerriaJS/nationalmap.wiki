@@ -98,17 +98,14 @@ docker build -t nationalmap/backend .
 # Build the varnish image.
 docker build -t nationalmap/varnish varnish/
 
-# Boot up the official mongodb image.
-docker run -d -p 27017 --name mongodb dockerfile/mongodb
-
 # Start the backend image you built.
-docker run -d -p 3001 --name nationalmap --link mongodb:mongodb nationalmap/backend
+docker run -d -p 3001 --name nationalmap nationalmap/backend
 
 # Start the varnish image you built.
 docker run -d -p 80:80 --name varnish --link nationalmap:nm nationalmap/varnish
 ```
 
-This exposes varnish on port 80. Ports 3001 and 27017 for nationalmap and mongodb respectively remain behind docker's NAT. If you wish to interact with them directly change
+This exposes varnish on port 80. Port 3001 for nationalmap remains behind docker's NAT. If you wish to interact with it directly change
 ```
 -p <internal port>
 ```
@@ -119,15 +116,9 @@ with
 -p <external port>:<internal port>
 ```
 
-for these component.
+for this component.
 
-For a production environment you will likely want to have persistent (survives between redeployment) volumes for mongodb's data directory. In which case you can mount in your preferred directory.
-
-```
-docker run -d -p 27017 -v <db-dir>:/data/db --name mongodb dockerfile/mongodb
-```
-
-Likewise, if you're deploying varnish to an environment with less than 25GB on the root file system, or for whatever reason you want to specify the location of the cache file e.g. using an EBS volume, you can set the path for that:
+If you're deploying varnish to an environment with less than 25GB on the root file system, or for whatever reason you want to specify the location of the cache file e.g. using an EBS volume, you can set the path for that:
 
 ```
 docker run -d -p 80:80 --name varnish -v <cache-dir>:/mnt/cache/varnish --link nationalmap:nm nationalmap/varnish
