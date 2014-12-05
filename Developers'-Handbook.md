@@ -121,14 +121,22 @@ Some handy commands:
 
 
 ```
-#If you want to open a shell into the running docker container, you can use this command:
+# If you want to open a shell into the running docker container, you can use this command:
 sudo docker run -ti nationalmap/backend /bin/bash
 
-#To remove all containers
+# To remove all containers
 sudo docker rm $(sudo docker ps -a -q)
 
-#To remove all images
+# To remove all images
 sudo docker rmi $(sudo docker images -a -q)
+
+# To save created images to a tar file
+sudo docker save nationalmap/backend > nm_backend.tar
+sudo docker save nationalmap/varnish > nm_varnish.tar
+
+# And to load them back in
+sudo docker load < nm_backend.tar
+sudo docker load < nm_varnish.tar
 ```
 
 If you're deploying varnish to an environment with less than 25GB on the root file system, or for whatever reason you want to specify the location of the cache file e.g. using an EBS volume, you can set the path for that:
