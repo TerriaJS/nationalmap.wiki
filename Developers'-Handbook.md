@@ -93,16 +93,16 @@ git submodule update
 gulp release
 
 # Build the application server image.
-docker build -t nationalmap/backend .
+sudo docker build -t nationalmap/backend .
 
 # Build the varnish image.
-docker build -t nationalmap/varnish varnish/
+sudo docker build -t nationalmap/varnish varnish/
 
 # Start the backend image you built.
-docker run -d -p 3001 --name nationalmap nationalmap/backend
+sudo docker run -d -p 3001 --name nationalmap nationalmap/backend
 
 # Start the varnish image you built.
-docker run -d -p 80:80 --name varnish --link nationalmap:nm nationalmap/varnish
+sudo docker run -d -p 80:80 --name varnish --link nationalmap:nm nationalmap/varnish
 ```
 
 This exposes varnish on port 80. Port 3001 for nationalmap remains behind docker's NAT. If you wish to interact with it directly change
