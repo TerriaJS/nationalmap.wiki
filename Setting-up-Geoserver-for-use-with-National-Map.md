@@ -29,13 +29,20 @@ Edit the tomcat7 settings file
 sudo nano /etc/default/tomcat7
 ```
 
-and make the following changes to JAVA_OPTS and JAVA_HOME
+Make the following changes to JAVA_OPTS and JAVA_HOME
 
 ```
 JAVA_OPTS="-Djava.awt.headless=true -server -Xmx8384m -Xms2048m -XX:SoftRefLRUPolicyMSPerMB=36000 -XX:MaxPermSize=2048m -XX:+UseParallelGC"
 
 JAVA_HOME=/usr/lib/jvm/java-7-oracle/jre
 ```
+
+And restart your tomcat server
+
+```
+sudo /etc/init.d/tomcat7 restart
+```
+
 
 ##Allowing NM to access your server
 
