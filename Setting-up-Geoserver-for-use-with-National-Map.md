@@ -45,13 +45,16 @@ sudo /etc/init.d/tomcat7 restart
 
 ##Installing Geoserver
 
-To install the current geoserver, go to http://geoserver.org/ and download the current stable web archive file to your home folder, unzip the file and copy geoserver.war to your home folder, and then copy that file to the tomcat installation as the desired name for the geoserver and restart.  For example to create a geoserver called admin_bnds use the commands below.
+To install the current geoserver, go to http://geoserver.org/ and download the current stable web archive file to your home folder, unzip the file and copy geoserver.war to your home folder, and then copy that file to the tomcat installation as the desired name for the geoserver and restart.  For example to create a geoserver called my_new_server use the commands below.
 
-         sudo cp geoserver.war /var/lib/tomcat7/webapps/admin_bnds.war
-         sudo /etc/init.d/tomcat7 restart
+```
+sudo cp geoserver.war /var/lib/tomcat7/webapps/my_new_server.war
+sudo /etc/init.d/tomcat7 restart
+```
 
-You should now be able to see the admin_bnds geoserver running at http://localhost:8080/admin_bnds/ .
+You should now be able to see the admin_bnds geoserver running at http://localhost:8080/my_new_server/ .
 
+Geoserver has good documentation available [here](http://docs.geoserver.org/stable/en/user/).
 
 ##Caching Tiles
 In order for your server to perform effectively we highly recommend that you cache the tile requests from National Map.  There are 2 primary ways to do this - either turning on the GeoWebCache that comes with Geoserver or running a proxy server in front of your geoserver.
