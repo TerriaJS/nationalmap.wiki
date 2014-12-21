@@ -52,9 +52,9 @@ sudo cp geoserver.war /var/lib/tomcat7/webapps/my_new_server.war
 sudo /etc/init.d/tomcat7 restart
 ```
 
-You should now be able to see the admin_bnds geoserver running at http://localhost:8080/my_new_server/ .
+You should now be able to see a geoserver running at http://localhost:8080/my_new_server/ .  
 
-Geoserver has good documentation available [here](http://docs.geoserver.org/stable/en/user/).
+The geoserver will contain the example datasets that ship with Geoserver.  Geoserver has good documentation available [here](http://docs.geoserver.org/stable/en/user/) to get you going on entering your data into your server instance.
 
 ##Caching Tiles
 In order for your server to perform effectively we highly recommend that you cache the tile requests from National Map.  There are 2 primary ways to do this - either turning on the GeoWebCache that comes with Geoserver or running a proxy server in front of your geoserver.
