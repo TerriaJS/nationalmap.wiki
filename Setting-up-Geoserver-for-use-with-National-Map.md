@@ -28,9 +28,9 @@ Edit the tomcat7 settings file
 ```
 sudo nano /etc/default/tomcat7
 ```
-To check that the server is running properly, open your browser and go to http://localhost:8080.
 
 and make the following changes to JAVA_OPTS and JAVA_HOME
+
 ```
 JAVA_OPTS="-Djava.awt.headless=true -server -Xmx8384m -Xms2048m -XX:SoftRefLRUPolicyMSPerMB=36000 -XX:MaxPermSize=2048m -XX:+UseParallelGC"
 
