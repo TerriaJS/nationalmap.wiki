@@ -118,9 +118,11 @@ And if all went as planned you should be able to access your server at http://lo
 
 ##Allowing NM to access your server
 
-In order to be accessible directly by National Map (without using a proxy), Geoserver must be configured to support [CORS](http://enable-cors.org/).  The most common way to do this is to install [CORS Filter](http://software.dzhuvinov.com/cors-filter-installation.html).
+Due to security in modern browsers, for National Map to use your service you will probably need to do a little more work.  Either you will need to set up your server with CORS support or provide a proxy service for your geoserver to allow National Map access to your data.  National Map includes a proxy to some domains by default and if you are in these domains we will provide the proxy service.
 
-An alternative approach, thanks to the AREMI team, is to add the necessary CORS headers with a Varnish reverse-proxy in front of the Geoserver.  That can be done by adding the following to `/etc/varnish/default.vcl`:
+If you are not in these domains, you will get an cross-domain-access error. To work with National Map without using a proxy, Geoserver must be configured to support [CORS](http://enable-cors.org/).  The most common way to do this is to install [CORS Filter](http://software.dzhuvinov.com/cors-filter-installation.html).
+
+An alternative approach, is to add CORS support to your nginx or varnish proxy service.  See the documentation on how to do this.  Thanks to the AREMI team, adding the necessary CORS headers with a Varnish reverse-proxy in front of the Geoserver can be done by adding the following to `/etc/varnish/default.vcl`:
 
 ```
 sub vcl_fetch {
@@ -131,7 +133,24 @@ sub vcl_fetch {
 
 ##Moving your Geoserver Instance
 
+Moving your geoserver instance to a new location is pretty straightforward.  The .war file that a geoserver instance comes in is just a special layout of a .zip file.  So the following commands can be used to create a .war file that you can then add to a tomcat instance on another server.
+
+```
+sudo /etc/init.d/tomcat7 stop
+sudo mv /var/lib/tomcat7/webapps/my_new_geoserver .
+cd my_new_geoserver
+zip -r my_new_geoserver.war *
+sudo mv my_new_geoserver /var/lib/tomcat7/webapps
+sudo /etc/init.d/tomcat7 start
+```
+
+once it's uploaded to the new site you can add the geoserver with:
+
+```
+sudo cp my_new_geoserver.war /var/lib/tomcat7/webapps/my_new_geoserver.war
+sudo /etc/init.d/tomcat7 restart
+```
 
 ##Running your Geoserver on AWS
 
-##Moving
+
