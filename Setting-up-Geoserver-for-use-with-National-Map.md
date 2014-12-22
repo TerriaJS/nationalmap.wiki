@@ -108,6 +108,13 @@ and replace the location setting in the server section with the following code (
 	}
 ```
 
+Now restart
+
+```
+sudo /etc/init.d/nginx start
+```
+
+And if all went as planned you should be able to access your server at http://localhost/my_new_geoserver/web.
 
 ##Allowing NM to access your server
 
