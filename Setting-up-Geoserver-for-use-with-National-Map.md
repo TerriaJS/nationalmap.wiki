@@ -45,14 +45,14 @@ sudo /etc/init.d/tomcat7 restart
 
 ##Installing Geoserver
 
-To install geoserver, go to http://geoserver.org/ and download the current stable web archive file to your home folder, unzip the file and copy geoserver.war to your home folder, and then copy that file to the tomcat installation as the desired name for the geoserver and restart.  For example to create a geoserver called my_new_server use the commands below.
+To install geoserver, go to http://geoserver.org/ and download the current stable web archive file to your home folder, unzip the file and copy geoserver.war to your home folder, and then copy that file to the tomcat installation as the desired name for the geoserver and restart.  For example to create a geoserver called my_new_geoserver use the commands below.
 
 ```
-sudo cp geoserver.war /var/lib/tomcat7/webapps/my_new_server.war
+sudo cp geoserver.war /var/lib/tomcat7/webapps/my_new_geoserver.war
 sudo /etc/init.d/tomcat7 restart
 ```
 
-You should now be able to see a geoserver running at http://localhost:8080/my_new_server/ .  
+You should now be able to see a geoserver running at http://localhost:8080/my_new_geoserver/ .  
 
 The geoserver will contain the example datasets that ship with Geoserver.  Geoserver has good documentation available [here](http://docs.geoserver.org/stable/en/user/) to get you going on entering your data into your server instance.
 
@@ -116,7 +116,7 @@ sudo /etc/init.d/nginx start
 
 And if all went as planned you should be able to access your server at http://localhost/my_new_geoserver/web.
 
-##Allowing NM to access your server
+##Allowing National Map to access your server
 
 Due to security in modern browsers, for National Map to use your service you will probably need to do a little more work.  Either you will need to set up your server with CORS support or provide a proxy service for your geoserver to allow National Map access to your data.  National Map includes a proxy to some domains by default and if you are in these domains we will provide the proxy service.
 
