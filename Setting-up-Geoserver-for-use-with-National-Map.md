@@ -59,7 +59,7 @@ The geoserver will contain the example datasets that ship with Geoserver.  Geose
 ##Caching Tiles
 In order for your server to perform effectively we highly recommend that you cache the tile requests from National Map.  There are 2 primary ways to do this - either turning on the GeoWebCache that comes with Geoserver or running a proxy server in front of your geoserver.
 
-The documentation for GeoWebCache is [here](http://docs.geoserver.org/stable/en/user/geowebcache/).  Mainly it consists of turning on direct integration in the caching defaults.
+The documentation for GeoWebCache is [here](http://docs.geoserver.org/stable/en/user/geowebcache/).  Mainly it consists of turning on direct integration in the caching defaults and making sure that your layers have caching turned on.
 
 The other solution is to put a caching proxy in front of your geoserver instance.  This also has the benefit of being able to access your server on port 80 if you wish.  The two primary options we have worked with are [nginx](http://nginx.org/en/) and [varnish](https://www.varnish-cache.org/).  These are both available as packages on ubuntu.
 
@@ -67,6 +67,45 @@ The other solution is to put a caching proxy in front of your geoserver instance
 
 ```
 sudo apt-get install -y nginx
+```
+
+Then modify the configuration files to point to your server and turn on caching
+
+```
+sudo /etc/init.d/nginx stop
+sudo cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.orig
+sudo nano /etc/nginx/nginx.conf
+```
+
+and add this line at the bottom of the http section
+
+```
+proxy_cache_path /your/cache/folder/ keys_zone=one:10m max_size=8G;
+```
+
+```
+sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/default.orig
+sudo nano /etc/nginx/sites-available/default
+```
+
+in the servers section, comment out the root and index lines and add this line right after
+
+```
+proxy_cache one;
+```
+
+and replace the location setting in the server section with the following code (replacing my_new_geoserver with your server name)
+
+```
+	location /my_new_geoserver/ {
+ 		proxy_pass http://127.0.0.1:8080/;
+		proxy_next_upstream error timeout invalid_header http_500 http_502 http_503 http_504;
+       		proxy_redirect off;
+        	proxy_buffering off;
+        	proxy_set_header        Host            $http_host;
+        	proxy_set_header        X-Real-IP       $remote_addr;
+        	proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+	}
 ```
 
 
