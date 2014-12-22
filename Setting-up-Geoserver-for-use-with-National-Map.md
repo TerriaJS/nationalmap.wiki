@@ -153,4 +153,37 @@ sudo /etc/init.d/tomcat7 restart
 
 ##Running your Geoserver on AWS
 
+Running a geoserver on a standard EC2 instance requires a little tuning to take advantage of the instance storage volume properly.  First go ahead and create your instance (we use a standard m3.large instance with port 80 opened) and install java and tomcat as explained above.
 
+Now package up your geoserver as described in the previous section and copy it up to your EC2 instance and ssh in once it's copied.
+
+```
+scp -i geoserver-instance.pem my_new_geoserver.war ubuntu@xx.xx.xx.xx:/home/ubuntu
+ssh -i geoserver-instance.pem ubuntu@xx.xx.xx.xx
+```
+
+From the shell the first thing you need to do is move the webapps folder in tomcat to the instance storage.
+
+```
+sudo /etc/init.d/tomcat7 stop
+sudo cp -rf /var/lib/tomcat7/webapps /var/lib/tomcat7/webapps.orig
+sudo mv /var/lib/tomcat7/webapps/ /mnt
+sudo ln -s /mnt/webapps /var/lib/tomcat7/webapps
+```
+
+and copy your uploaded geoserver
+
+```
+sudo cp *.war /mnt/webapps
+```
+
+and then restart
+
+```
+sudo /etc/init.d/tomcat7 start
+sudo /etc/init.d/nginx restart
+```
+
+If you are using geowebcache or a caching proxy you will need to change the caching dir as referenced above to also be on the /mnt drive to avoid running out of space on the EC2 boot drive.
+
+NOTE: If the instance is stopped you will need to go through these step again when you start, since the instance storage is wiped clean in this case.  This does not apply to reboot of the OS in the EC2 instance so it will still be fine after.
