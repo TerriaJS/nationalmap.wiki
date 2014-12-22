@@ -121,6 +121,10 @@ Some handy commands:
 
 
 ```bash
+# If you want to avoid using sudo on every docker command (log out and log in after)
+sudo groupadd docker
+sudo gpasswd -a ${USER} docker
+
 # If you want to open a shell into the running docker container, you can use this command:
 sudo docker run -ti nationalmap/backend /bin/bash
 
