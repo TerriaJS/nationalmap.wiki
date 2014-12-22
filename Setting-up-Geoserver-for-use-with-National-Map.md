@@ -61,7 +61,7 @@ In order for your server to perform effectively we highly recommend that you cac
 
 The documentation for GeoWebCache is [here](http://docs.geoserver.org/stable/en/user/geowebcache/).  Mainly it consists of turning on direct integration in the caching defaults and making sure that your layers have caching turned on.
 
-The other solution is to put a caching proxy in front of your geoserver instance.  This also has the benefit of being able to access your server on port 80 if you wish.  The two primary options we have worked with are [nginx](http://nginx.org/en/) and [varnish](https://www.varnish-cache.org/).  These are both available as packages on ubuntu.
+The other solution is to put a caching proxy in front of your geoserver instance.  This also has the benefit of being able to access your server on port 80 if you wish.  The two primary options we have worked with are [nginx](http://nginx.org/en/) and [varnish](https://www.varnish-cache.org/).  These are both available as packages on ubuntu.  Below is an example of setting up nginx to work with geoserver.
 
 ###nginx
 
