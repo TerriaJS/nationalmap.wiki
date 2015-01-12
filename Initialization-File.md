@@ -1,13 +1,13 @@
 
-##Get Init File
+##Getting the current init file
 
 National Map (NM) is initialized with a JSON formatted text file.  JSON is a simple text based format for describing data that works well with web pages.
 
 NM's intialization file can be downloaded from http://nationalmap.nicta.com.au/init_nm.json.  
 
-You can see how this works by starting a blank version of NM by going to http://nationalmap.nicta.com.au#clear and seeing that there are no datasets.  Now drag the file init_nm.json file you just downloaded onto National Map to see that the Data section is now populated.
+You can see how this works by starting a blank version of NM by going to http://nationalmap.nicta.com.au#clean and seeing that there are no datasets.  Now drag the file init_nm.json file you just downloaded onto National Map to see that the Data section is now populated.
 
-##Edit
+##Editing
 
 You can edit this directly in any text editor or you can use an online tool which will help manage the organization and syntax of the JSON text document.
 
@@ -22,13 +22,13 @@ The initialization file consists of a few sections to initialize the view and se
 Go here for more information about the initialization file format...
 
 
-##Test
+##Testing
 
 When you have something you want to try out, select Save.Save to disk at the top of the editor page.
 
-This will download it in the browser, so depending on your browser go to the downloads folder and find the file that was downloaded.  It's probably named something like init_nm (1).json.
+This will download it in the browser.  Then depending on your browser go to the downloads folder and find the file that was just downloaded.  It's probably named something like init_nm (1).json.
 
-Start up nationalmap without any datasets using the link http://nationalmap.nicta.com.au#clear
+Start up nationalmap without any datasets using the link http://nationalmap.nicta.com.au#clean
 
 And just drag the downloaded file onto National Map.
 
