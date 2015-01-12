@@ -1,0 +1,54 @@
+
+##GET INIT FILE
+
+National Map (NM) is initialized with a JSON formatted text file.  JSON is a simple text based format for describing data that works well with web pages.
+
+NM's intialization file can be downloaded from http://nationalmap.nicta.com.au/init_nm.json.  
+
+You can see how this works by starting a blank version of NM by going to http://nationalmap.nicta.com.au#clear and seeing that there are no datasets.  Now drag the file init_nm.json file you just downloaded onto National Map to see that the Data section is now populated.
+
+##EDIT
+
+You can edit this directly in any text editor or you can use an online tool which will help manage the organization and syntax of the JSON text document.
+
+Online tool: go to https://www.jsoneditoronline.org/
+
+Select Open.Open from disk and select the init_nm.json file you downloaded
+
+It will now be loaded in the editor and you can use the view on the right to change, add, or remove fields and sections using with the action menu icons to the left each line.  If you make a mistake undo and redo are available at the top.
+
+The initialization file consists of a few sections to initialize the view and server and then the catalog in a simple heirarchical format.  You can kind of think of it as a table of contents.  
+
+Go here for more information about the initialization file format...
+
+
+##TEST
+
+When you have something you want to try out, select Save.Save to disk at the top of the editor page.
+
+This will download it in the browser, so depending on your browser go to the downloads folder and find the file that was downloaded.  It's probably named something like init_nm (1).json.
+
+Start up nationalmap without any datasets using the link http://nationalmap.nicta.com.au#clear
+
+And just drag the downloaded file onto National Map.
+
+If you look under Data, they will be populated with the entries from your file.
+
+If you want others to be able to look at them you can send them the JSON file you created.
+
+
+##SUBMIT
+
+When you are ready for this to go public ....
+
+Depends on the process.  The best process would have init_nm.json being on a new branch in github that can be compared, pull requested, merged, etc, with history, testing, CI.  Who is best to do that is unclear.  If there will be few changes, Comms could send to GA and have them do it.  If it will be often, giving comms a github primer might be the better move (unlikely).
+
+Create a new branch in the github project (locally or via the web interface).
+
+Update the init_nm.json file in the branch.
+
+Submit a pull request with the new init_nm.json file
+
+When everyone is happy, the pull request can be merged into master.
+
+
