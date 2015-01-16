@@ -25,8 +25,8 @@ sudo apt-get install gdal-bin
 Install the node dependencies using `npm`.  Note: on Windows 8+, this must be done as an administrator, or using sudo on ubuntu for the install -g command.  Instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).
 
 ```
-npm install
 npm install -g gulp
+npm install
 ```
 
 And finally, build National Map itself:
