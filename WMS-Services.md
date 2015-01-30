@@ -22,7 +22,7 @@ sudo apt-get install tomcat7
 
 To check that the server is running properly, open your browser and go to http://localhost:8080.
 
-##Tune up the Tomcat server
+###Tune up the Tomcat server
 Edit the tomcat7 settings file
 
 ```
