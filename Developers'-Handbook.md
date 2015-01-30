@@ -118,6 +118,11 @@ for this component.
 
 There is also a docker_release.sh bash script available that will carry out these commands and post to an AWS instance.  If you are not deploying on AWS you can use the script as a starting point for creating your own script.
 
+```
+    Syntax: deploy_release pem_file host_name_or_ip
+    example: deploy_release login.pem 54.79.62.244
+```
+
 Some handy commands:
 
 
