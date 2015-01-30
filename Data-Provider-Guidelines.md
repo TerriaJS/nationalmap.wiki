@@ -6,7 +6,9 @@ National Map primarily gets the data it presents via image tiles.  These have th
 * [[WMS Services]]
 
 We can also work WFS servers providing geojson data and data files although with more limited levels of support at this time.
+
 * [[Datasets]]
+* GeoJson Data Services
 
 ###Catalog services
 While we can get the flat list of available datasets from your WMS/WFS server you can also provide more information and heirarchy in you data by using other resources.
