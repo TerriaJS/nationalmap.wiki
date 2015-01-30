@@ -40,10 +40,10 @@ To install spatial extension for spatial queries and previewers, see http://docs
 
 ###To add Cesium Previewer
 
-TODO: Update this to use our cesiumpreviewer plugin:
+TODO: Update this to use our ckan previewer plugin.  Will require a standalone github be created for the plugin
 
 `
-pip install -e git+https://github.com/NICTA/nationalmap/tree/master/ckanext-cesiumpreview#egg=cesiumpreviewer
+pip install -e git+https://github.com/NICTA/nationalmap-preview#egg=cesiumpreviewer
 `
 
 
