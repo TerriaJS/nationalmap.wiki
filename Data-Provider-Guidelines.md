@@ -4,14 +4,10 @@ In order to work with your datasets we interface with various open standards.  B
  - Tiling Servers - WMS, WMS-C, WMTS, TMS
  - GeoJSON Data Servers - WFS
 
-
-####Performance considerations
- - GeoWebCache
- - Varnish
-
 ###Catalog services
- - WMS/WFS Server
- - Initialization file
+While we can get the flat list of available datasets from your WMS/WFS server you can also provide more information and heirarchy in you data by using other resources.
+
+* [[Initialization file]]
  - CKAN
 
 
