@@ -1,6 +1,10 @@
 A previewer that plugs into CKAN is also included in this project in the cesiumpreview folder.
 
-###To create a CKAN installation
+###To create a CKAN installation with docker
+
+Follow the instructions in the CKAN documentation [here](http://docs.ckan.org/en/latest/maintaining/installing/install-using-docker.html)
+
+###To create a CKAN installation from source
 
 Install a local instance of CKAN per http://docs.ckan.org/en/ckan-2.0/install-from-source.html
 Follow all the steps :
