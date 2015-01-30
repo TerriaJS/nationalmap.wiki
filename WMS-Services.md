@@ -1,4 +1,4 @@
-##Install Java and Tomcat7
+##Installing Java and Tomcat7
 On ubuntu install the java and tomcat7 packages
 
 ```
@@ -22,7 +22,7 @@ sudo apt-get install tomcat7
 
 To check that the server is running properly, open your browser and go to http://localhost:8080.
 
-###Tune up the Tomcat server
+###Tuning up the Tomcat server
 Edit the tomcat7 settings file
 
 ```
