@@ -61,7 +61,6 @@ The following commands are what you would normally run after updating from a bra
 
 ```
 git pull origin master
-git submodule update
 npm install
 git submodule update
 gulp
@@ -116,6 +115,8 @@ with
 ```
 
 for this component.
+
+There is also a docker_release.sh bash script available that will carry out these commands and post to an AWS instance.  If you are not deploying on AWS you can use the script as a starting point for creating your own script.
 
 Some handy commands:
 
