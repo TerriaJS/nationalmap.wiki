@@ -11,7 +11,7 @@ Once you have a local file you can see how this works.  Starting with blank vers
 
 You can edit this directly in any text editor or you can use an online tool which will help manage the organization and syntax of the JSON text document.  A JSON editor is handy in that it will make sure to enforce the few rules that JSON has (matching quotes, no extra commas), but it may be cumbersome to learn a new tool and editing it in your normal text editor works fine as long as you keep the text organized.
 
-###Your text editor
+####Your text editor
 
 Load the init_nm.json file.
 
@@ -20,7 +20,7 @@ Load the init_nm.json file.
 Save the file when you want to test it.
 
 
-###Online JSON editor
+####Online JSON editor
 
 Go to https://www.jsoneditoronline.org/
 
