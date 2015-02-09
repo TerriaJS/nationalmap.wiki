@@ -53,10 +53,10 @@ When you are ready for this to go public it needs to be added to the master bran
 
  - Create a new branch in the github project (locally or via the web interface).
 
-Update the init_nm.json file in the branch.
+ - Update the init_nm.json file in the branch.
 
-Submit a pull request with the new init_nm.json file
+ - Submit a pull request with the new init_nm.json file
 
-When everyone is happy, the pull request can be merged into master.
+ - When everyone is happy, the pull request can be merged into master.
 
 
