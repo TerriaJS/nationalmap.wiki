@@ -13,11 +13,11 @@ You can edit this directly in any text editor or you can use an online tool whic
 
 Online tool: go to https://www.jsoneditoronline.org/
 
-Select Open.Open from disk and select the init_nm.json file you downloaded
+Select Open.Open from disk at the top right and select the init_nm.json file you downloaded
 
-It will now be loaded in the editor and you can use the view on the right to change, add, or remove fields and sections using with the action menu icons to the left each line.  If you make a mistake undo and redo are available at the top.
+It will now be loaded in the editor and you can use the view on the right to change, add, or remove fields and sections with the action menu icons to the left each line.  If you make a mistake undo and redo are available at the top of the page.
 
-The initialization file consists of a few sections to initialize the view and server and then the catalog in a simple heirarchical format.  You can kind of think of it as a table of contents.  
+The initialization file consists of a few sections to initialize the view and server and then the catalog in an indented heirarchical format.  You can think of it as a table of contents.  
 
 Go here for more information about the initialization file format...
 
