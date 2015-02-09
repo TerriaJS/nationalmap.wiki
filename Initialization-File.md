@@ -1,5 +1,5 @@
 
-##Getting the current initialization file
+##Downloading the current initialization file
 
 National Map (NM) is initialized with a JSON formatted text file.  JSON is a simple text based format for describing data that works well with web pages.  Changing the initialization file is simply a matter of changing the structured text in the file.
 
@@ -9,9 +9,20 @@ Once you have a local file you can see how this works.  Starting with blank vers
 
 ##Editing the file
 
-You can edit this directly in any text editor or you can use an online tool which will help manage the organization and syntax of the JSON text document.
+You can edit this directly in any text editor or you can use an online tool which will help manage the organization and syntax of the JSON text document.  A JSON editor is handy in that it will make sure to enforce the few rules that JSON has (matching quotes, no extra commas), but it may be cumbersome to learn a new tool and editing it in your normal text editor works fine as long as you keep the text organized.
 
-Online tool: go to https://www.jsoneditoronline.org/
+###Your text editor
+
+Load the init_nm.json file.
+
+...
+
+Save the file when you want to test it.
+
+
+###Online JSON editor
+
+Go to https://www.jsoneditoronline.org/
 
 Select Open.Open from disk at the top right and select the init_nm.json file you downloaded
 
@@ -21,16 +32,15 @@ The initialization file consists of a few sections to initialize the view and se
 
 Go here for more information about the initialization file format...
 
-
-##Testing
-
 When you have something you want to try out, select Save.Save to disk at the top of the editor page.
 
 This will download it in the browser.  Then depending on your browser go to the downloads folder and find the file that was just downloaded.  It's probably named something like init_nm (1).json.
 
-Start up nationalmap without any datasets using the link http://nationalmap.nicta.com.au#clean
+##Testing
 
-And just drag the downloaded file onto National Map.
+As described in the downloading section, start up nationalmap without any datasets using the link http://nationalmap.nicta.com.au#clean
+
+And just drag the locally edited initialization file onto National Map.
 
 If you look under Data, they will be populated with the entries from your file.
 
