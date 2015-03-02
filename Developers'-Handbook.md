@@ -16,16 +16,28 @@ Update the Cesium submodule:
 git submodule update
 ```
 
-Install the system dependencies - gdal.  On ubuntu this is:
+Install the system dependencies - `gdal`, a geospatial toolkit, and Java.  On Ubuntu:
 
 ```
-sudo apt-get install gdal-bin
+sudo apt-get install -y gdal-bin default-jre
 ```
 
-Install the node dependencies using `npm`.  Note: on Windows 8+, this must be done as an administrator, or using sudo on ubuntu for the install -g command.  Instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).
+Install NodeJS. On Ubuntu:
 
 ```
-npm install -g gulp
+sudo apt-get install -y nodejs
+# The binary executable changed name from "node" to "nodejs", but some packages still expect "node"
+sudo ln -s /usr/bin/nodejs /usr/bin/node
+```
+
+Alternative instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).
+
+Install `gulp` system-wide using `npm install -g`, as administrator (Windows 8+) or sudo (Ubuntu).  
+
+```
+sudo npm install -g gulp
+# npm seems to have a bug where it can leave a root-owned "tmp" folder in your home directory, which it then can't write to as non-root.
+sudo rm -rf ~/tmp
 npm install
 ```
 
