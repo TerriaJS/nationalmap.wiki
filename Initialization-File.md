@@ -5,7 +5,7 @@ National Map (NM) is initialized with a JSON formatted text file.  JSON is a sim
 
 NM's current initialization file can be downloaded from http://nationalmap.nicta.com.au/init/nm.json.  After clicking on this link, you can save the JSON text that is returned to a file on your local system by right clicking on the page and selecting Save As.
 
-Once you have a local file you can see how this works.  Starting with blank version of NM by going to http://nationalmap.nicta.com.au#clean and seeing that there are no datasets.  Now drag the file init_nm.json file you just downloaded onto National Map to see that the Data section is now populated and the camera jumps to Australia.
+Once you have a local file you can see how this works.  Starting with blank version of NM by going to http://nationalmap.nicta.com.au#clean and seeing that there are no datasets.  Now drag the file nm.json file you just downloaded onto National Map to see that the Data section is now populated and the camera jumps to Australia.
 
 ##Editing the file
 
@@ -17,7 +17,7 @@ Go here for more information about the initialization file format...
 
 ####Your text editor
 
-Load the init_nm.json file.
+Load the nm.json file.
 
 ...
 
@@ -28,13 +28,13 @@ Save the file when you want to test it.
 
 Go to https://www.jsoneditoronline.org/
 
-Select Open.Open from disk at the top right and select the init_nm.json file you downloaded
+Select Open.Open from disk at the top right and select the nm.json file you downloaded
 
 It will now be loaded in the editor and you should be able to see the text.  You can use the view on the right to change, add, or remove fields and sections with the action menu icons to the left each line.  If you make a mistake, undo and redo are available at the top of the page.
 
 When you have something you want to try out, select Save.Save to disk at the top of the editor page.
 
-This will download it in the browser.  Then depending on your browser go to the downloads folder and find the file that was just downloaded.  It's probably named something like init_nm (1).json.
+This will download it in the browser.  Then depending on your browser go to the downloads folder and find the file that was just downloaded.  It's probably named something like nm (1).json.
 
 ##Testing
 
@@ -53,9 +53,9 @@ When you are ready for this to go public it needs to be added to the master bran
 
  - Create a new branch in the github project (locally or via the web interface).
 
- - Update the init_nm.json file in the branch.
+ - Update the nm.json file in the branch.
 
- - Submit a pull request with the new init_nm.json file
+ - Submit a pull request with the new nm.json file
 
  - When everyone is happy, the pull request can be merged into master.
 
