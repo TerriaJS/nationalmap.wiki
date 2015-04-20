@@ -59,6 +59,13 @@ If you get an `EMFILE` error while running gulp, you may need to increase the nu
 ulimit -n 2048
 ```
 
+If you get an ENOSPC error running gulp watch then enter the following command to increase the number of files that can be watched.
+
+```
+echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
+```
+
+
 To start the National Map node.js server, run:
 
 ```
