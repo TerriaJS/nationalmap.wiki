@@ -112,7 +112,7 @@ If you're planning to upgrade National Map's version of TerriaJS, you may choose
 Next, link your local version of TerriaJS into the global npm package repository:
 
 ```
-cd TerriaJS
+cd terriajs
 npm link
 ```
 
@@ -123,7 +123,7 @@ cd nationalmap
 npm link terriajs
 ```
 
-This process essentially makes National Map's `node_modules/terriajs` into a symlink to your `TerriaJS` directory cloned from git.  Any changes you make to TerriaJS will be automatically picked up by National Map.  Don't forget to run `npm install` in TerriaJS after pulling new changes or modifying `package.json`.  You will also need to build TerriaJS (by running `gulp`) if you modify any Cesium shaders or make changes to Cesium code that could affect Cesium's WebWorkers.
+This process essentially makes National Map's `node_modules/terriajs` into a symlink to your `terriajs` directory cloned from git.  Any changes you make to TerriaJS will be automatically picked up by National Map.  Don't forget to run `npm install` in TerriaJS after pulling new changes or modifying `package.json`.  You will also need to build TerriaJS (by running `gulp`) if you modify any Cesium shaders or make changes to Cesium code that could affect Cesium's WebWorkers.
 
 To switch National Map back to using the npm version of TerriaJS, do:
 
@@ -145,10 +145,10 @@ First, commit your TerriaJS changes to a branch and open a pull request to merge
 Change it to:
 
 ```
-"terriajs": "git://github.com/NICTA/TerriaJS.git#branchName",
+"terriajs": "git://github.com/TerriaJS/terriajs.git#branchName",
 ```
 
-Replace `branchName` with the name of the TerriaJS branch you want to use.  You may even use a repository other than `NICTA/TerriaJS` if your branch is in a fork of TerriaJS instead of in the official repository.
+Replace `branchName` with the name of the TerriaJS branch you want to use.  You may even use a repository other than `TerriaJS/terriajs` if your branch is in a fork of TerriaJS instead of in the official repository.
 
 Once your TerriaJS pull request has been merged and a new version of the `terriajs` npm module has been published, please remember to update `package.json` to point to an official `terriajs` version instead of a branch in a GitHub repo.
 
