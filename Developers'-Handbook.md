@@ -9,19 +9,12 @@ To build National Map, first pull it from GitHub, if you haven't already.  These
 ```
 git clone https://github.com/NICTA/nationalmap.git
 cd nationalmap
-git submodule init
 ```
 
-Update the Cesium submodule:
+Install `gdal`, a geospatial toolkit.  On Ubuntu:
 
 ```
-git submodule update
-```
-
-Install the system dependencies - `gdal`, a geospatial toolkit, and Java.  On Ubuntu:
-
-```
-sudo apt-get install -y gdal-bin default-jre
+sudo apt-get install -y gdal-bin
 ```
 
 Install NodeJS. On Ubuntu:
@@ -34,12 +27,16 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 Alternative instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).
 
-Install `gulp` system-wide using `npm install -g`, as administrator (Windows 8+) or sudo (Ubuntu).  
+Install `gulp` system-wide, as administrator (Windows 8+) or sudo (Ubuntu).  See also: [Install npm packages globally without sudo on OS X and Linux](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md).
 
 ```
 sudo npm install -g gulp
-# npm seems to have a bug where it can leave a root-owned "tmp" folder in your home directory, which it then can't write to as non-root.
-sudo rm -rf ~/tmp
+npm install
+```
+
+Then, install National Map's dependencies using npm:
+
+```
 npm install
 ```
 
@@ -81,9 +78,8 @@ You can then connect to National Map at [[http://localhost:3001]].
 The following commands are what you would normally run after updating from a branch, in this case master:
 
 ```
-git pull origin master
+git pull --rebase
 npm install
-git submodule update
 gulp
 npm start
 ```
@@ -95,12 +91,9 @@ If you want to make a minified release build use the commands:
 
 ```
 npm install
-git submodule update
 gulp release
 npm start
 ```
-
-If you have problems running `gulp release`, you may be running into [Issue #359](https://github.com/NICTA/nationalmap/issues/359).
 
 ## Docker
 
@@ -108,7 +101,6 @@ If you intend to deploy using docker, Dockerfiles have been provided for nationa
 
 ```bash
 npm install
-git submodule update
 gulp release
 
 # Build the application server image.
@@ -195,7 +187,7 @@ You can click [here](http://nationalmap.nicta.com.au/doc/) to reference the docu
 
 ## Tests / Specs
 
-The test suite is run by opening a web browser on [http://localhost:3001/SpecRunner.html](http://localhost:3001/SpecRunner.html).  The specs themselves are found in the `spec/` directory.
+The test suite is run by opening a web browser on [http://localhost:3001/SpecRunner.html](http://localhost:3001/SpecRunner.html).  The specs themselves are found in the `test/` directory.
 
 ## Contributing
 
