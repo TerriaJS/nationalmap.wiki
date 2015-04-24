@@ -1,11 +1,5 @@
 Welcome to the National Map wiki.
 
-National Map is a web based geo-browser that allows visualization of Geospatial
- data in both 2D and 3D map viewers.  It connects to open
- data source OGC based geoservers via WFS, WMS, and WCS.
- 
-Please click on the links below for more information about National Map.
-
 * [[Developers' Handbook]]
 * [[National Map Cookbook]]
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
