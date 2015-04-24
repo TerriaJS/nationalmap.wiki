@@ -103,6 +103,29 @@ git checkout 0.0.23 # version from above
 git checkout -b someBranchName
 ```
 
+If you're planning to upgrade National Map's version of TerriaJS, you may choose to use `master` instead of the precise version listed in `package.json`.
+
+Next, link your local version of TerriaJS into the global npm package repository:
+
+```
+cd TerriaJS
+npm link
+```
+
+Then, link the now global `terriajs` package into National Map:
+
+```
+cd nationalmap
+npm link terriajs
+```
+
+This process essentially makes National Map's `node_modules/terriajs` into a symlink to your `TerriaJS` directory cloned from git.  Any changes you make to TerriaJS will be automatically picked up by National Map.  Don't forget to run `npm install` in TerriaJS after pulling new changes or modifying `package.json`.  You will also need to build TerriaJS (by running `gulp`) if you modify any Cesium shaders or make changes to Cesium code that could affect Cesium's WebWorkers.
+
+## Committing modifications
+
+If you make changes to TerriaJS and National Map together, here's the process for getting them to production.
+
+First, commit your TerriaJS changes to a branch and open a pull request to merge that branch to master. Simultaneously, you may commit your National Map changes to a branch of National Map.
 
 ## Release Build
 
