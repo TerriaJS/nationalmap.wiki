@@ -1,5 +1,7 @@
 # National Map Developers' Handbook
 
+> These are instructions for working with National Map in the `terriafy` branch based on [TerriaJS](https://github.com/NICTA/TerriaJS).  Until this is in master, you may need the instructions for the older National Map structure that included the TerriaJS capabilities in its own repo.  See versions of this page prior to 2015-04-24.
+
 ## Building
 
 To build National Map, first pull it from GitHub, if you haven't already.  These steps only need to be done once, while the rest of the steps in this section can be repeated every time you pull.  If you want to contribute to National Map and do not yet have commit access to the main repo, you may want to [fork the repo](https://help.github.com/articles/fork-a-repo) using the GitHub UI, and then clone your fork instead of cloning the main repo.  
