@@ -84,6 +84,25 @@ gulp
 npm start
 ```
 
+## Modifying TerriaJS
+
+What if you need to make changes to [TerriaJS](https://github.com/NICTA/TerriaJS) while working on National Map?
+
+In the process above, the [TerriaJS package](https://www.npmjs.com/package/terriajs) is installed to the `node_modules` directory by `npm install`.  Please do not edit TerriaJS directly in the `node_modules` directory, because changes will be clobbered the next time you run `npm install`.  Instead, follow these instructions.
+
+First, set up a TerriaJS dev environment on your system by following the [instructions](https://github.com/NICTA/TerriaJS/wiki/Developers%27-Handbook).  Then, checkout an appropriate version of TerriaJS.  To use the exact version that National Map is expecting, do:
+
+```bash
+cd nationalmap
+grep terriajs package.json
+# will print something like: "terriajs": "0.0.23"
+cd ../TerriaJS
+git checkout 0.0.23 # version from above
+
+# Create a new branch to hold your changes.
+git checkout -b someBranchName
+```
+
 
 ## Release Build
 
