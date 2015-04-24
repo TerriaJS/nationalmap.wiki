@@ -1,6 +1,6 @@
 # National Map Developers' Handbook
 
-> These are instructions for working with National Map in the `terriafy` branch based on [TerriaJS](https://github.com/NICTA/TerriaJS).  Until this is in master, you may need the instructions for the older National Map structure that included the TerriaJS capabilities in its own repo.  See versions of this page prior to 2015-04-24.
+> These are instructions for working with National Map in the `terriafy` branch based on [TerriaJS](https://github.com/TerriaJS/terriajs).  Until this is in master, you may need the instructions for the older National Map structure that included the TerriaJS capabilities in its own repo.  See versions of this page prior to 2015-04-24.
 
 ## Building
 
