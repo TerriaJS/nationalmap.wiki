@@ -79,7 +79,7 @@ You can then connect to National Map at [[http://localhost:3001]].
 
 ## Updating Build
 
-The following commands are what you would normally run after updating from a branch, in this case master:
+The following commands are what you would normally run to pull changes from GitHub and build them:
 
 ```
 git pull --rebase
