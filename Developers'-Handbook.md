@@ -90,11 +90,11 @@ npm start
 
 ## Building National Map against a modified TerriaJS
 
-What if you need to make changes to [TerriaJS](https://github.com/NICTA/TerriaJS) while working on National Map?
+What if you need to make changes to [TerriaJS](https://github.com/TerriaJS/terriajs) while working on National Map?
 
 In the process above, the [TerriaJS package](https://www.npmjs.com/package/terriajs) is installed to the `node_modules` directory by `npm install`.  Please do not edit TerriaJS directly in the `node_modules` directory, because changes will be clobbered the next time you run `npm install`.  Instead, follow these instructions.
 
-First, set up a TerriaJS dev environment on your system by following the [instructions](https://github.com/NICTA/TerriaJS/wiki/Developers%27-Handbook).  Then, checkout an appropriate version of TerriaJS.  To use the exact version that National Map is expecting, do:
+First, set up a TerriaJS dev environment on your system by following the [instructions](https://github.com/TerriaJS/terriajs/wiki/Developers%27-Handbook).  Then, checkout an appropriate version of TerriaJS.  To use the exact version that National Map is expecting, do:
 
 ```bash
 cd nationalmap
@@ -284,5 +284,5 @@ After you merge a pull request, delete the associated branch if you can.  You wi
 * `watch-specs` - Watches just the specs for changes.
 * `release-app` - Does a release build of just the app.
 * `release-specs` - Does a release build of just the specs.
-* `lint` - Runs jshint on the files in the `src` folder and reports any problems.  Our [.jshintrc](https://github.com/NICTA/ausglobe/blob/master/src/.jshintrc) file is mostly just copied from Cesium at the moment, so suggested changes are welcome.
+* `lint` - Runs jshint on the files in the `src` folder and reports any problems.  Our [.jshintrc](https://github.com/NICTA/nationalmap/blob/master/src/.jshintrc) file is mostly just copied from Cesium at the moment, so suggested changes are welcome.
 * `docs` - Generates reference documentation for the files in the `src` folder.
