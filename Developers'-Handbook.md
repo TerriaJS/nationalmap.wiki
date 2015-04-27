@@ -11,6 +11,7 @@ To build National Map, first pull it from GitHub, if you haven't already.  These
 ```
 git clone https://github.com/NICTA/nationalmap.git
 cd nationalmap
+git checkout terriafy # Temporarily, late April 2015
 ```
 
 Install `gdal`, a geospatial toolkit.  On Ubuntu:
