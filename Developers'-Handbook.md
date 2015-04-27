@@ -19,7 +19,7 @@ Install `gdal`, a geospatial toolkit.  On Ubuntu:
 sudo apt-get install -y gdal-bin
 ```
 
-Install NodeJS. On Ubuntu:
+Install NodeJS. On **Ubuntu**:
 
 ```
 sudo apt-get install -y nodejs
@@ -27,15 +27,15 @@ sudo apt-get install -y nodejs
 sudo ln -s /usr/bin/nodejs /usr/bin/node
 ```
 
-Alternative instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).
+*Alternative instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).*
 
-On Windows, download and install the MSI from the npm web site.  On Mac OS X, install it via Homebrew.
+* On **Windows**, download and install the MSI from the [npm web site](https://nodejs.org/download/).  
+* On **Mac OS X**, install it via Homebrew.
 
 Install `gulp` system-wide, as administrator (Windows 8+) or sudo (Ubuntu / Mac OS X).  See also: [Install npm packages globally without sudo on OS X and Linux](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md).
 
 ```
 sudo npm install -g gulp
-npm install
 ```
 
 Then, install National Map's dependencies using npm:
