@@ -87,14 +87,19 @@ A four digit postcode.
 For greater precision, additional fields `suburb` and `state` MAY be provided. For example: `postcode` 3068, `suburb` Clifton Hill, `state` VIC.
 
 ### Local Government Area
-
+#### By name
 * Preferred field name: `au:lga`
 * Acceptable field names: `lga`
 
-The contents MUST be the short form of the LGA name, with no "City of", "Council" etc. For example: "Melbourne", "Greater Geelong". It SHOULD be capitalised like this.
+The contents MUST be the short form of the LGA name, with no "City of", "Council" etc. For example: "Melbourne", "Greater Geelong". It SHOULD be capitalised like this. 
 
-*Is there a standard ID that can be used?*
-*KM: ASGS LGA's have an LGA_CODE field.*
+A separate state column MUST be provided, as LGA names are not unique across states. A separate `au:lga_code` column SHOULD be provided.
+
+#### By ID
+* Preferred field name: `au:lga_code`
+* Acceptable field name: `lga_code`
+
+This MUST be the 5 digit code [described by the ABS](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011). For example, Brisbane is 31000. Complete lists are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
 
 ### State
 
