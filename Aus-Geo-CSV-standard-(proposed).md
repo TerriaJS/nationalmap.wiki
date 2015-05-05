@@ -1,6 +1,6 @@
 This is an open standard for publishing point or administrative region geospatial data in CSV format to data.gov.au. Datasets in this format can be displayed on National Map, but will be useful for other purposes too.
 
-*KM: Are line and polygon datasets out of scope?*
+Datasets with line feature or explicit polygons (instead of references to standard polygon boundaries) are not covered by this standard, and should be provided as GeoJSON.
 
 **Status: work in progress, comments welcome.**
 
@@ -40,7 +40,8 @@ EITHER a latitude/longitude pair, OR one or more of the following fields should 
 ### Latitude/longitude
 
 * Preferred field names: `lat`, `lon`
-* Accepted field names: `latitude`/`longitude`; `lat`, `lng`
+* Accepted field names: `latitude`, `longitude`; `lat`, `lng`
+* Discouraged: `x`, `y`
 
 Each MUST be a number in decimal degrees (EPSG:4326). Numbers SHOULD NOT be enclosed in double quotes.
 
