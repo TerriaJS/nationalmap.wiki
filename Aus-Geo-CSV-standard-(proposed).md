@@ -7,6 +7,7 @@ In this document:
 * "Recommended": The best field name for maximum reusability. Supported by Terria (the software that runs National Map).
 * "Accepted": A field name which is reasonable reusable. Generally supported by Terria.
 * "Discouraged": A field name which is ambiguous or not intuitive to a wide audience, but may be commonly used due to existing software. Possibly supported by Terria but may be discontinued.
+* "Avoid": A field name or format which harms reusability and should be avoided. It will not be supported by Terria.
 
 **Status: work in progress, comments welcome.**
 
@@ -45,9 +46,10 @@ EITHER a latitude/longitude pair, OR one or more of the following fields should 
 
 ### Latitude/longitude
 
-* Preferred field names: `lat`, `lon`
+* Preferred field names: `lat`, `lon` [the only format currently supported]
 * Accepted field names: `latitude`, `longitude`; `lat`, `lng`
-* Discouraged: `x`, `y`
+* Discouraged: `x`, `y`; 
+* Avoid: `WKT` (single column with data in `POINT(-37.8 144.9)` format); `easting`, `northing`
 
 Each MUST be a number in decimal degrees (EPSG:4326). Numbers SHOULD NOT be enclosed in double quotes.
 
