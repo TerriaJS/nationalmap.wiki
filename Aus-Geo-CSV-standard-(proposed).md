@@ -48,6 +48,7 @@ A four digit postcode.
 
 * Preferred field name: `au:postcode`
 * Acceptable field names: `postcode`
+* Discouraged: `poa`
 
 For greater precision, additional fields `suburb` and `state` MAY be provided. For example: `postcode` 3068, `suburb` Clifton Hill, `state` VIC.
 
@@ -64,9 +65,22 @@ The contents MUST be the short form of the LGA name, with no "City of", "Council
 
 * Preferred field name: `au:state`
 * Acceptable field names: `state`
+* Discouraged: `ste`
 
 The contents MUST be the two or three-letter form of the state or territory ("VIC", "NT").
 
 ### Other administrative regions
+
+These region types are also supported:
+
+* `sa4`: "[Statistical area level 4](http://www.abs.gov.au/ausstats/abs@.nsf/0/B01A5912123E8D2BCA257801000C64F2)" (ABS)
+* `sa3`: "[Statistical area level 3](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/E7369D1FCE596315CA257801000C64E5)" (ABS)
+* `sa2`: "[Statistical area level 2](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/88F6A0EDEB8879C0CA257801000C64D9)" (ABS)
+* `sa1`: "[Statistical area level 1](http://www.abs.gov.au/ausstats/abs@.nsf/0/7CAFD05E79EB6F81CA257801000C64CD)" (ABS) [not currently supported by Terria]
+* `ced`: "[Commonwealth electoral division](http://www.abs.gov.au/ausstats/abs@.nsf/0/9C8331F55896F9C5CA2578D40012CF99?opendocument)" (ABS)
+* `sed`: "[State electoral division](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/94496C7EA68A1522CA2578D40012CFB8)" (ABS)
+* `ssc`: "[State suburbs](http://www.abs.gov.au/AUSSTATS/abs@.nsf/Previousproducts/2C6132C0B332C336CA2578D40012CF76)" (ABS)
+* `cnt2`: "Two letter country codes" ([ISO 3166-1 Alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2))
+* `cnt3`: "Three letter country codes" ([ISO 3166-1 Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3))
 
 *Which of these should be supported? http://www.abs.gov.au/websitedbs/D3310114.nsf/home/Australian+Statistical+Geography+Standard+(ASGS)*
