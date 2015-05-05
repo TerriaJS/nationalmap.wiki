@@ -11,6 +11,28 @@ In data.gov.au, datasets that conform to this standard SHOULD be tagged "aus-geo
 
 ## Fields
 
+###Quick summary
+Tables should look like one of these:
+
+```
+ID,Population,au:lga,au:state
+1,100600,Melbourne,VIC
+```
+or
+
+```
+ID,Population,au:postcode,au:state
+1,28000,3000,VIC
+```
+
+or
+
+```
+ID,Name,lat,lon
+1,Bacchus Marsh Airport,-37.7313,144.4212
+```
+
+
 EITHER a latitude/longitude pair, OR one or more of the following fields should be provided.
 
 ### Latitude/longitude
