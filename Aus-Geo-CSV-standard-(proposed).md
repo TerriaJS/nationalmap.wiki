@@ -2,6 +2,12 @@ This is an open standard for publishing point or administrative region geospatia
 
 Datasets with line feature or explicit polygons (instead of references to standard polygon boundaries) are not covered by this standard, and should be provided as GeoJSON.
 
+In this document:
+
+* "Recommended": The best field name for maximum reusability. Supported by Terria (the software that runs National Map).
+* "Accepted": A field name which is reasonable reusable. Generally supported by Terria.
+* "Discouraged": A field name which is ambiguous or not intuitive to a wide audience, but may be commonly used due to existing software. Possibly supported by Terria but may be discontinued.
+
 **Status: work in progress, comments welcome.**
 
 ## General recommendations
