@@ -100,7 +100,7 @@ The contents MUST be the two or three-letter form of the state or territory ("VI
 
 *KM: Case-sensitive?*
 
-### Other ABS statistical regions
+### ABS statistical regions
 
 These statistical area types [defined by the ABS](http://www.abs.gov.au/websitedbs/d3310114.nsf/home/australian+statistical+geography+standard+%28asgs%29) are also supported:
 
@@ -111,6 +111,9 @@ These statistical area types [defined by the ABS](http://www.abs.gov.au/websited
 * `ced`: "[Commonwealth electoral division](http://www.abs.gov.au/ausstats/abs@.nsf/0/9C8331F55896F9C5CA2578D40012CF99?opendocument)" (ABS)
 * `sed`: "[State electoral division](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/94496C7EA68A1522CA2578D40012CFB8)" (ABS)
 * `ssc`: "[State suburbs](http://www.abs.gov.au/AUSSTATS/abs@.nsf/Previousproducts/2C6132C0B332C336CA2578D40012CF76)" (ABS)
+
+
+
 * `cnt2`: "Two letter country codes" ([ISO 3166-1 Alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2))
 * `cnt3`: "Three letter country codes" ([ISO 3166-1 Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3))
 
