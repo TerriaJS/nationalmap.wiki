@@ -1,4 +1,4 @@
-This is an open standard for publishing point or administrative region geospatial data in CSV format to data.gov.au. Datasets in this format can be displayed on National Map, but will be useful for other purposes too.
+This is an open standard for publishing point or region-mapped geospatial data in CSV format to data.gov.au. Datasets in this format can be displayed on National Map, but will be useful for other purposes too.
 
 Datasets with line feature or explicit polygons (instead of references to standard polygon boundaries) are not covered by this standard, and should be provided as GeoJSON.
 
@@ -9,11 +9,19 @@ In this document:
 * "Discouraged": A field name which is ambiguous or not intuitive to a wide audience, but may be commonly used due to existing software. Possibly supported by Terria but may be discontinued.
 * "Avoid": A field name or format which harms reusability and should be avoided. It will not be supported by Terria.
 
+It is generally acceptable to include "discouraged" or "avoid" fields in addition to recommended/accepted fields.
+
 **Status: work in progress, comments welcome.**
 
 ## General recommendations
 
 Geospatial fields SHOULD be provided after all other fields.
+
+The CSV format MUST:
+
+* Use `,` as field delimiter
+* Use `\r\n` (Windows) or `\n` (Linux, OSX) as end of line character
+* Use double quotes around any value containing a comma, and double-double quotes to represent double quotes: `"like ""this"""`
 
 ## Tags
 In data.gov.au, datasets that conform to this standard SHOULD be tagged "aus-geo-csv". The dataset MUST NOT contain CSV files that do not conform (but may contain other non-CSV files).
@@ -42,39 +50,18 @@ ID,Name,lat,lon
 ```
 
 
-EITHER a latitude/longitude pair, OR one or more of the following fields should be provided.
+EITHER a latitude/longitude pair, OR one or more of the following region fields should be provided.
 
 ### Latitude/longitude
 
 * Preferred field names: `lat`, `lon` [the only format currently supported]
 * Accepted field names: `latitude`, `longitude`; `lat`, `lng`
 * Discouraged: `x`, `y`; 
-* Avoid: `WKT` (single column with data in `POINT(-37.8 144.9)` format); `easting`, `northing`
+* Avoid: `WKT` (single column with data in `POINT(-37.8 144.9)` format); `easting`, `northing`; GeoJSON
 
-Each MUST be a number in decimal degrees (EPSG:4326). Numbers SHOULD NOT be enclosed in double quotes.
+Each MUST be a number in decimal degrees. Numbers SHOULD NOT be enclosed in double quotes.
 
-*KM: If translating from a native geospatial format to CSV users are likely to use GDAL's `ogr2ogr` in some fashion, which typically translates point data to one of two formats.*
-
-AS_XY
-```
-X,Y,STOPID,STOPNUMBER,STATUS
-115.78747111111112,-31.915885,7531,19318,Active
-```
-
-AS_WKT
-```
-WKT,STOPID,STOPNUMBER,STATUS
-"POINT (115.78747111111112 -31.915885)",7531,19318,Active
-```
-
-You may want to encourage users to simply rename the attributes in the first instance. WKT would be worth supporting though, IMHO - particularly if you plan to support line or polygon data as CSV one day.
-
-*NB: Geometry fields are included before all other fields by default.*
-*c.f. http://www.gdal.org/drv_csv.html*
-
-*KM: An additional consideration - when handling more complex spatial datasets as CSV it is possible to include a VRT file (GDAL ViRTual Driver - http://www.gdal.org/gdal_vrttut.html) as an XML blob containing the geom type, projection, geom format, and the schema (name and type [integer, real, string, ...]).*
-
-*More info: https://support.google.com/mapsengine/answer/3067502?hl=en*
+Locations SHOULD be given in the GDA94 datum ([EPSG:4283](http://spatialreference.org/ref/epsg/4283/)), but WGS84 is acceptable ([EPSG:4326](http://spatialreference.org/ref/epsg/4326/)). The difference is [generally less than one metre](http://www.geoproject.com.au/gda.faq.html). The datum chosen SHOULD be indicated in the metadata for the dataset.
 
 ### Postcode
 
@@ -89,7 +76,7 @@ For greater precision, additional fields `suburb` and `state` MAY be provided. F
 ### Local Government Area
 #### By name
 * Preferred field name: `au:lga`
-* Acceptable field names: `lga`
+* Acceptable field names: `lga`, `adm2`
 
 The contents MUST be the short form of the LGA name, with no "City of", "Council" etc. For example: "Melbourne", "Greater Geelong". It SHOULD be capitalised like this. 
 
