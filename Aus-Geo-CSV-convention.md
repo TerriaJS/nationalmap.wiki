@@ -32,7 +32,7 @@ In data.gov.au, datasets that conform to this standard SHOULD be tagged "aus-geo
 Tables should look like one of these:
 
 ```
-ID,Population,au:lga,au:state
+ID,Population,au:lga_name,au:state
 1,100600,Melbourne,VIC
 ```
 or
@@ -68,25 +68,27 @@ Locations SHOULD be given in the GDA94 datum ([EPSG:4283](http://spatialreferenc
 A four digit postcode.
 
 * Preferred field name: `au:postcode`
-* Acceptable field names: `postcode`
-* Discouraged: `poa`
+* Acceptable field names: `postcode` [supported by Terria, currently displayed using POA boundaries]
+* Discouraged: `poa` [supported by Terria]
 
 For greater precision, additional fields `suburb` and `state` MAY be provided. For example: `postcode` 3068, `suburb` Clifton Hill, `state` VIC.
 
+(Note a POA "postal area" is [not quite the same as a postcode](http://www.abs.gov.au/websitedbs/censushome.nsf/home/factsheetspoa?opendocument&navpos=450).) 
 ### Local Government Area
+#### By ID
+* Preferred field name: `lga` [currently supported by Terria]
+* Acceptable field name: `lga_code`
+
+This MUST be the 5 digit code [described by the ABS](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011). For example, Brisbane is 31000. Complete lists are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
+
 #### By name
-* Preferred field name: `au:lga`
-* Acceptable field names: `lga`, `adm2`
+* Preferred field name: `lga_shortname` [not currently supported by Terria]
+* Acceptable field names: `adm2`
 
 The contents MUST be the short form of the LGA name, with no "City of", "Council" etc. For example: "Melbourne", "Greater Geelong". It SHOULD be capitalised like this. 
 
 A separate state column MUST be provided, as LGA names are not unique across states. A separate `au:lga_code` column SHOULD be provided.
 
-#### By ID
-* Preferred field name: `au:lga_code`
-* Acceptable field name: `lga_code`
-
-This MUST be the 5 digit code [described by the ABS](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011). For example, Brisbane is 31000. Complete lists are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
 
 ### State
 
@@ -98,9 +100,9 @@ The contents MUST be the two or three-letter form of the state or territory ("VI
 
 *KM: Case-sensitive?*
 
-### Other administrative regions
+### Other ABS statistical regions
 
-These region types are also supported:
+These statistical area types [defined by the ABS](http://www.abs.gov.au/websitedbs/d3310114.nsf/home/australian+statistical+geography+standard+%28asgs%29) are also supported:
 
 * `sa4`: "[Statistical area level 4](http://www.abs.gov.au/ausstats/abs@.nsf/0/B01A5912123E8D2BCA257801000C64F2)" (ABS)
 * `sa3`: "[Statistical area level 3](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/E7369D1FCE596315CA257801000C64E5)" (ABS)
