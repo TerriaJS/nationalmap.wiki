@@ -1,4 +1,4 @@
-This is an open standard for publishing point or region-mapped geospatial data in CSV format to data.gov.au. Datasets in this format can be displayed on National Map, but will be useful for other purposes too.
+This is an open standard for publishing **point** or **region-mapped** geospatial data in CSV format to data.gov.au. Datasets in this format are supported by Terria (and hence National Map), but will be useful for other purposes too.
 
 Datasets with line feature or explicit polygons (instead of references to standard polygon boundaries) are not covered by this standard, and should be provided as GeoJSON.
 
@@ -23,6 +23,8 @@ The CSV format MUST:
 * Use `\r\n` (Windows) or `\n` (Linux, OSX) as end of line character
 * Use double quotes around any value containing a comma, and double-double quotes to represent double quotes: `"like ""this"""`
 
+It SHOULD be encoded in UTF-8. Headers are not considered to be case-sensitive.
+
 ## Tags
 In data.gov.au, datasets that conform to this standard SHOULD be tagged "aus-geo-csv". The dataset MUST NOT contain CSV files that do not conform (but may contain other non-CSV files).
 
@@ -32,29 +34,27 @@ In data.gov.au, datasets that conform to this standard SHOULD be tagged "aus-geo
 Tables should look like one of these:
 
 ```
-ID,Population,au:lga_name,au:state
+ID,Population,LGA_name,State
 1,100600,Melbourne,VIC
 ```
 or
 
 ```
-ID,Population,au:postcode,au:state
+ID,Population,Postcode,State
 1,28000,3000,VIC
 ```
 
 or
 
 ```
-ID,Name,lat,lon
+ID,Name,Lat,Lon
 1,Bacchus Marsh Airport,-37.7313,144.4212
 ```
-
-
 EITHER a latitude/longitude pair, OR one or more of the following region fields should be provided.
 
 ### Latitude/longitude
 
-* Preferred field names: `lat`, `lon` [the only format currently supported]
+* Recommended field names: `lat`, `lon` [the only format currently supported by Terria]
 * Accepted field names: `latitude`, `longitude`; `lat`, `lng`
 * Discouraged: `x`, `y`; 
 * Avoid: `WKT` (single column with data in `POINT(-37.8 144.9)` format); `easting`, `northing`; GeoJSON
@@ -67,38 +67,36 @@ Locations SHOULD be given in the GDA94 datum ([EPSG:4283](http://spatialreferenc
 
 A four digit postcode.
 
-* Preferred field name: `au:postcode`
-* Acceptable field names: `postcode` [supported by Terria, currently displayed using POA boundaries]
-* Discouraged: `poa` [supported by Terria]
+* Recommended field name: `postcode` [supported by Terria, currently displayed using POA boundaries]
+* Acceptable (if referring to ABS "postal area"): `poa` [supported by Terria]
 
 For greater precision, additional fields `suburb` and `state` MAY be provided. For example: `postcode` 3068, `suburb` Clifton Hill, `state` VIC.
 
 (Note a POA "postal area" is [not quite the same as a postcode](http://www.abs.gov.au/websitedbs/censushome.nsf/home/factsheetspoa?opendocument&navpos=450).) 
+
 ### Local Government Area
 #### By ID
-* Preferred field name: `lga` [currently supported by Terria]
-* Acceptable field name: `lga_code`
+* Recommended field name: `lga_code`
+* Acceptable field name: `lga` [currently supported by Terria]
 
 This MUST be the 5 digit code [described by the ABS](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011). For example, Brisbane is 31000. Complete lists are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
 
 #### By name
-* Preferred field name: `lga_shortname` [not currently supported by Terria]
-* Acceptable field names: `adm2`
+This field SHOULD be used as a human-readable addition to `lga_code`. It SHOULD NOT be used alone.
+
+* Recommended field name: `lga_shortname` [not currently supported by Terria]
+* Acceptable field names: `adm2` [not currently supported by Terria]
 
 The contents MUST be the short form of the LGA name, with no "City of", "Council" etc. For example: "Melbourne", "Greater Geelong". It SHOULD be capitalised like this. 
 
-A separate state column MUST be provided, as LGA names are not unique across states. A separate `au:lga_code` column SHOULD be provided.
-
+A separate `state` column MUST be provided, as LGA names are not unique across states. A separate `lga_code` column SHOULD be provided.
 
 ### State
 
-* Preferred field name: `au:state`
-* Acceptable field names: `state`
+* Recommended field names: `state`
 * Discouraged: `ste`
 
-The contents MUST be the two or three-letter form of the state or territory ("VIC", "NT").
-
-*KM: Case-sensitive?*
+The contents MUST be the two or three-letter form of the state or territory ("VIC", "NT"). It is not considered to be case-sensitive.
 
 ### ABS statistical regions
 
@@ -107,16 +105,12 @@ These statistical area types [defined by the ABS](http://www.abs.gov.au/websited
 * `sa4`: "[Statistical area level 4](http://www.abs.gov.au/ausstats/abs@.nsf/0/B01A5912123E8D2BCA257801000C64F2)" (ABS)
 * `sa3`: "[Statistical area level 3](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/E7369D1FCE596315CA257801000C64E5)" (ABS)
 * `sa2`: "[Statistical area level 2](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/88F6A0EDEB8879C0CA257801000C64D9)" (ABS)
-* `sa1`: "[Statistical area level 1](http://www.abs.gov.au/ausstats/abs@.nsf/0/7CAFD05E79EB6F81CA257801000C64CD)" (ABS) [not currently supported by Terria]
+* `sa1`: "[Statistical area level 1](http://www.abs.gov.au/ausstats/abs@.nsf/0/7CAFD05E79EB6F81CA257801000C64CD)" (ABS) [not currently supported by Terria for performance reasons]
 * `ced`: "[Commonwealth electoral division](http://www.abs.gov.au/ausstats/abs@.nsf/0/9C8331F55896F9C5CA2578D40012CF99?opendocument)" (ABS)
 * `sed`: "[State electoral division](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/94496C7EA68A1522CA2578D40012CFB8)" (ABS)
-* `ssc`: "[State suburbs](http://www.abs.gov.au/AUSSTATS/abs@.nsf/Previousproducts/2C6132C0B332C336CA2578D40012CF76)" (ABS)
+* `ssc` (`suburb` acceptable, currently treated as a synonym): "[State suburbs](http://www.abs.gov.au/AUSSTATS/abs@.nsf/Previousproducts/2C6132C0B332C336CA2578D40012CF76)" (ABS)
 
+### Other boundaries
 
-
-* `cnt2`: "Two letter country codes" ([ISO 3166-1 Alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2))
-* `cnt3`: "Three letter country codes" ([ISO 3166-1 Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3))
-
-*Which of these should be supported? http://www.abs.gov.au/websitedbs/D3310114.nsf/home/Australian+Statistical+Geography+Standard+(ASGS)*
-
-*KM: Mesh blocks?*
+* `cnt2` (`iso2` acceptable): "Two letter country codes" ([ISO 3166-1 Alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2))
+* `cnt3` (`iso3` acceptable): "Three letter country codes" ([ISO 3166-1 Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3))
