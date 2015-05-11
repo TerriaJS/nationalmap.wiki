@@ -25,6 +25,8 @@ The CSV format MUST:
 
 It SHOULD be encoded in UTF-8. Headers are not considered to be case-sensitive.
 
+Consider publishing the data as a [Tabular Data Package](http://dataprotocols.org/tabular-data-package/) by following those recommendations and including a `datapackage.json`.
+
 ## Tags
 In data.gov.au, datasets that conform to this standard SHOULD be tagged "aus-geo-csv". The dataset MUST NOT contain CSV files that do not conform (but may contain other non-CSV files).
 
@@ -55,7 +57,7 @@ EITHER a latitude/longitude pair, OR one or more of the following region fields 
 ### Latitude/longitude
 
 * Recommended field names: `lat`, `lon` [the only format currently supported by Terria]
-* Accepted field names: `latitude`, `longitude`; `lat`, `lng`
+* Accepted field names: `latitude`, `longitude`; `lat`, `lng` [Terria support imminent]
 * Discouraged: `x`, `y`; 
 * Avoid: `WKT` (single column with data in `POINT(-37.8 144.9)` format); `easting`, `northing`; GeoJSON
 
@@ -76,13 +78,13 @@ For greater precision, additional fields `suburb` and `state` MAY be provided. F
 
 ### Local Government Area
 #### By ID
-* Recommended field name: `lga_code`
+* Recommended field name: `lga_code` [Terria support imminent]
 * Acceptable field name: `lga` [currently supported by Terria]
 
 This MUST be the 5 digit code [described by the ABS](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011). For example, Brisbane is 31000. Complete lists are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
 
 #### By name
-This field SHOULD be used as a human-readable addition to `lga_code`. It SHOULD NOT be used alone.
+This field SHOULD be used as a human-readable addition to `lga_code`. It SHOULD NOT be used alone. This field is not currently supported by Terria.
 
 * Recommended field name: `lga_shortname` [not currently supported by Terria]
 * Acceptable field names: `adm2` [not currently supported by Terria]
@@ -93,14 +95,14 @@ A separate `state` column MUST be provided, as LGA names are not unique across s
 
 ### State
 
-* Recommended field names: `state`
-* Discouraged: `ste`
+* Recommended field names: `state` [supported by Terria]
+* Discouraged: `ste` [supported by Terria]
 
 The contents MUST be the two or three-letter form of the state or territory ("VIC", "NT"). It is not considered to be case-sensitive.
 
 ### ABS statistical regions
 
-These statistical area types [defined by the ABS](http://www.abs.gov.au/websitedbs/d3310114.nsf/home/australian+statistical+geography+standard+%28asgs%29) are also supported:
+These statistical area types [defined by the ABS](http://www.abs.gov.au/websitedbs/d3310114.nsf/home/australian+statistical+geography+standard+%28asgs%29) are all currently supported by Terria unless stated otherwise:
 
 * `sa4`: "[Statistical area level 4](http://www.abs.gov.au/ausstats/abs@.nsf/0/B01A5912123E8D2BCA257801000C64F2)" (ABS)
 * `sa3`: "[Statistical area level 3](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/E7369D1FCE596315CA257801000C64E5)" (ABS)
