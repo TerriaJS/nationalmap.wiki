@@ -28,7 +28,7 @@ It SHOULD be encoded in UTF-8. Headers are not considered to be case-sensitive.
 Consider publishing the data as a [Tabular Data Package](http://dataprotocols.org/tabular-data-package/) by following those recommendations and including a `datapackage.json`.
 
 ## Tags
-In data.gov.au, datasets that conform to this standard SHOULD be tagged "aus-geo-csv". The dataset MUST NOT contain CSV files that do not conform (but may contain other non-CSV files).
+In data.gov.au, datasets that conform to this standard SHOULD be tagged "`aus-geo-csv`". The dataset MUST NOT contain CSV files that do not conform (but may contain other non-CSV files).
 
 ## Fields
 
