@@ -1,4 +1,4 @@
-This is an open standard for publishing **point** or **region-mapped** geospatial data in CSV format to data.gov.au. Datasets in this format are supported by Terria (and hence National Map), but will be useful for other purposes too.
+**Aus Geo CSV** is a convention for publishing **point** or **region-mapped** geospatial data in CSV format to data.gov.au. Datasets in this format are supported by Terria (and hence National Map), but will be useful for other purposes too. A `state` column in a CSV file tagged `aus-geo-csv` can unambiguously be understood to refer to an Australian state, for example.
 
 Datasets with line feature or explicit polygons (instead of references to standard polygon boundaries) are not covered by this standard, and should be provided as GeoJSON.
 
