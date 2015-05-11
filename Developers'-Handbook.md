@@ -1,7 +1,5 @@
 # National Map Developers' Handbook
 
-> These are instructions for working with National Map in the `terriafy` branch based on [TerriaJS](https://github.com/TerriaJS/terriajs).  Until this is in master, you may need the instructions for the older National Map structure that included the TerriaJS capabilities in its own repo.  See versions of this page prior to 2015-04-24.
-
 ## Building
 
 National Map can be built and hosted on Windows, Linux, and Mac OS X.
@@ -11,7 +9,6 @@ To build National Map, first pull it from GitHub, if you haven't already.  These
 ```
 git clone https://github.com/NICTA/nationalmap.git
 cd nationalmap
-git checkout terriafy # Temporarily, late April 2015
 ```
 
 Install `gdal`, a geospatial toolkit.  On Ubuntu:
