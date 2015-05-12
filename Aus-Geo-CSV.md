@@ -1,15 +1,15 @@
-**Aus Geo CSV** is a convention for publishing **point** or **region-mapped** geospatial data in CSV format to data.gov.au. Datasets in this format are supported by Terria (and hence National Map), but will be useful for other purposes too. A `state` column in a CSV file tagged `aus-geo-csv` can unambiguously be understood to refer to an Australian state, for example.
+**Aus Geo CSV** is a convention for publishing **point** or **region-mapped** geospatial data in CSV format to data.gov.au and other data.<state>.gov.au sites. Datasets in this format are supported by Terria (and hence the [National Map](http://nationalmap.gov.au/)) and will be useful for other purposes too. A `state` column in a CSV file tagged `aus-geo-csv` can unambiguously be understood to refer to an Australian state, for example.
 
 Datasets with line feature or explicit polygons (instead of references to standard polygon boundaries) are not covered by this standard, and should be provided as GeoJSON.
 
 In this document:
 
-* "Recommended": The best field name for maximum reusability. Supported by Terria (the software that runs National Map).
-* "Accepted": A field name which is reasonable reusable. Generally supported by Terria.
+* "Recommended": The best field name for maximum reusability. Supported by Terria (the software that runs the National Map).
+* "Accepted": A field name which is reasonably reusable. Generally supported by Terria.
 * "Discouraged": A field name which is ambiguous or not intuitive to a wide audience, but may be commonly used due to existing software. Possibly supported by Terria but may be discontinued.
 * "Avoid": A field name or format which harms reusability and should be avoided. It will not be supported by Terria.
 
-It is generally acceptable to include "discouraged" or "avoid" fields in addition to recommended/accepted fields.
+It is generally acceptable to include "discouraged" or "avoid" fields if there is also recommended or accepted fields as the recommended or accepted fields will be used.
 
 **Status: work in progress, comments welcome.**
 
@@ -28,7 +28,7 @@ It SHOULD be encoded in UTF-8. Headers are not considered to be case-sensitive.
 Consider publishing the data as a [Tabular Data Package](http://dataprotocols.org/tabular-data-package/) by following those recommendations and including a `datapackage.json`.
 
 ## Tags
-In data.gov.au, datasets that conform to this standard SHOULD be tagged "`aus-geo-csv`". The dataset MUST NOT contain CSV files that do not conform (but may contain other non-CSV files).
+In data.gov.au, datasets that conform to this standard SHOULD be tagged "`aus-geo-csv`". The dataset MUST NOT contain CSV files that do not conform (but may contain other non-CSV files) as these may be ambiguous and lead to confusing display in the National Map and other services.
 
 ## Fields
 
@@ -84,14 +84,14 @@ For greater precision, additional fields `suburb` and `state` MAY be provided. F
 This MUST be the 5 digit code [described by the ABS](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011). For example, Brisbane is 31000. Complete lists are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
 
 #### By name
-This field SHOULD be used as a human-readable addition to `lga_code`. It SHOULD NOT be used alone. This field is not currently supported by Terria.
+This field SHOULD be used as a human-readable addition to `lga_code` or as an alternative if combined with a 'state' column. It SHOULD NOT be used alone. This field is not currently supported by Terria.
 
 * Recommended field name: `lga_shortname` [not currently supported by Terria]
 * Acceptable field names: `adm2` [not currently supported by Terria]
 
 The contents MUST be the short form of the LGA name, with no "City of", "Council" etc. For example: "Melbourne", "Greater Geelong". It SHOULD be capitalised like this. 
 
-A separate `state` column MUST be provided, as LGA names are not unique across states. A separate `lga_code` column SHOULD be provided.
+A separate `state` column (and/or 'lga_code' column) MUST be provided, as LGA names are not unique across states.
 
 ### State
 
