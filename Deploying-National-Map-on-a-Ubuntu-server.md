@@ -4,9 +4,7 @@ First, install node.js and the node package manager (npm):
 
 ```
 sudo apt-get update
-sudo add-apt-repository ppa:chris-lea/node.js
-sudo apt-get update
-sudo apt-get install nodejs
+sudo apt-get install nodejs-legacy npm
 sudo npm install forever -g
 ```
 
