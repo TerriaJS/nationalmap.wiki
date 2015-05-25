@@ -20,9 +20,7 @@ sudo apt-get install -y gdal-bin
 Install NodeJS. On **Ubuntu**:
 
 ```
-sudo apt-get install -y nodejs
-# The binary executable changed name from "node" to "nodejs", but some packages still expect "node"
-sudo ln -s /usr/bin/nodejs /usr/bin/node
+sudo apt-get install -y nodejs-legacy
 ```
 
 *Alternative instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).*
