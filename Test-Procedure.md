@@ -1,7 +1,10 @@
 # Automated Tests
 
-* [TerriaJS](http://nationalmap.research.nicta.com.au/build/TerriaJS/SpecRunner.html)
+The major components on which National Map is built have extensive automated test suites:
+
 * [Cesium](http://cesiumjs.org/Cesium/Specs/SpecRunner.html)
+* [Leaflet](https://travis-ci.org/Leaflet/Leaflet)
+* [TerriaJS](http://nationalmap.research.nicta.com.au/build/TerriaJS/SpecRunner.html)
 
 # Manual Tests
 
