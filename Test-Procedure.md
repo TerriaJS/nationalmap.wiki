@@ -1,7 +1,7 @@
 This is the list of things to check when manually validating a new National Map release.  In addition to these manual tests, see:
 
- * TerriaJS automated tests
- * Cesium automated tests
+[TerriaJS automated tests](http://nationalmap.research.nicta.com.au/build/TerriaJS/SpecRunner.html)
+[Cesium automated tests](http://cesiumjs.org/Cesium/Specs/SpecRunner.html)
 
 * Platforms:
     * Windows:
