@@ -48,7 +48,7 @@ This is the list of things to check when manually validating a new National Map 
         * Search box is initially focused when tab is clicked
         * Locations in Australia are displayed in bold
         * Locations outside Australia list their country (when provided in search results.  Search for "central")
-        * Gazetteer search results are display
+        * Gazetteer search results are displayed
         * Clicking on Locations or Official Place Names result zooms to that location
         * Catalogue Items results work just like the Data Catalogue tab
         * Search categories (Locations, Official Place Names, Catalogue Items) can be collapsed/expanded
