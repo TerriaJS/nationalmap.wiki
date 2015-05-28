@@ -25,7 +25,6 @@ This is the list of things to check manually when validating a new National Map 
         * Chrome
         * Firefox
         * Safari
-
 * Functionality:
     * Expand/collapse Explorer Panel (big one on the left)
     * Switch between tabs (including switching from Data Catalogue over to Search and back)
