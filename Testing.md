@@ -8,7 +8,7 @@ The major components on which National Map is built have extensive automated tes
 
 # Manual Tests
 
-This is the list of things to check when manually validating a new National Map release.
+This is the list of things to check manually when validating a new National Map release.
 
 * Platforms:
     * Windows:
