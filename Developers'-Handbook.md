@@ -14,7 +14,7 @@ cd nationalmap
 Install NodeJS. On **Ubuntu**:
 
 ```
-sudo apt-get install -y nodejs-legacy
+sudo apt-get install -y nodejs-legacy npm
 ```
 
 *Alternative instructions for installing node and npm on Ubuntu are [here](https://github.com/NICTA/nationalmap/wiki/Deploying-National-Map-on-a-Ubuntu-server).*
