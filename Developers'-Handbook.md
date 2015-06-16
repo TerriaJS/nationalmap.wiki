@@ -34,6 +34,12 @@ Then, install National Map's dependencies using npm:
 npm install
 ```
 
+If that displayed errors then you may need to rerun it as superuser/admin:
+
+```
+sudo npm install
+```
+
 And finally, build National Map itself:
 
 ```
