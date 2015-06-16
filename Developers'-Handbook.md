@@ -11,12 +11,6 @@ git clone https://github.com/NICTA/nationalmap.git
 cd nationalmap
 ```
 
-Install `gdal`, a geospatial toolkit.  On Ubuntu:
-
-```
-sudo apt-get install -y gdal-bin
-```
-
 Install NodeJS. On **Ubuntu**:
 
 ```
@@ -64,6 +58,13 @@ If you get an ENOSPC error running gulp watch then enter the following command t
 echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
 ```
 
+
+
+Install `gdal`, a geospatial toolkit that is used to provide file conversion support.  On Ubuntu:
+
+```
+sudo apt-get install -y gdal-bin
+```
 
 To start the National Map node.js server, run:
 
