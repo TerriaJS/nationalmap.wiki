@@ -35,3 +35,9 @@ You can then start varnish and node by running:
 ```
 ./run_server.sh
 ```
+
+Purging of cache entries is allowed to remove problematic datasets.  This is limited based on your ip address for security reasons.  See default.vcl in the varnish folder for more details.  The command line for removing the cached ckan server package response on localhost for example is:
+
+```
+curl -H "Host: localhost" -X PURGE http://localhost/proxy/_1d/http://www.data.gov.au//api/3/action/package_search?rows=100000&fq=res_format%3awms
+```
