@@ -4,7 +4,7 @@ This page describes how to do some things that commonly need to be done when bui
 
 # Add a catalog item to the initial catalog that is loaded at startup
 
-The initial catalog is loaded at startup from [init/nm.json](https://github.com/NICTA/nationalmap/blob/master/wwwroot/init/nm.json).  The easiest thing to do is to find a similar item in the list and mirror yours after that.  You can also find the complete list of catalog member "types" in [registerCatalogViewModels.js](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/registerCatalogViewModels.js).  The list of properties that are supported by a given catalog item type can be found in each view-model class's code (for example, [WebMapServiceDataSourceViewModel](https://github.com/NICTA/nationalmap/blob/master/src/ViewModels/WebMapServiceItemViewModel.js)) and documentation (generated with `gulp docs`).
+The initial catalog is loaded at startup from `wwwroot/init/nm.json`, which is created at build time by combining all of the files in the [datasources](https://github.com/NICTA/nationalmap/tree/master/datasources) directory.  The easiest thing to do is to find a similar item in the list and mirror yours after that.  You can also find the complete list of catalog member "types" in [registerCatalogMembers.js](https://github.com/TerriaJS/terriajs/blob/master/lib/Models/registerCatalogMembers.js).  The list of properties that are supported by a given catalog item type can be found in each view-model class's code (for example, [WebMapServiceCatalogItem](https://github.com/NICTA/nationalmap/blob/master/src/Models/WebMapServiceCatalogItem.js)) and documentation (generated with `gulp docs`).
 
 # Gain programmatic access to the Catalog and Now Viewing panels
 
