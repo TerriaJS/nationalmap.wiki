@@ -6,4 +6,4 @@ Data custodians
 
 Developers:
 * [Deploy National Map](https://github.com/NICTA/nationalmap/wiki/Developers%27-Handbook)
-* [Contribute to TerriaJS/National Map](https://github.com/NICTA/nationalmap/wiki/Developers%27-Handbook)
+* [Contribute to TerriaJS](https://github.com/TerriaJS/terriajs/wiki/Contributing-to-TerriaJS)
