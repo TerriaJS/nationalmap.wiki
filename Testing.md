@@ -4,7 +4,12 @@ The major components on which National Map is built have extensive automated tes
 
 * [Cesium](http://cesiumjs.org/Cesium/Specs/SpecRunner.html)
 * [Leaflet](https://travis-ci.org/Leaflet/Leaflet)
-* [TerriaJS](http://nationalmap.research.nicta.com.au/build/TerriaJS/SpecRunner.html)
+
+There is a browser-based test suite for TerriaJS. To run it, first build the tests:
+
+`$ gulp build-specs`
+
+Then, go to http://localhost:3001/build/TerriaJS/SpecRunner.html
 
 # Manual Tests
 
