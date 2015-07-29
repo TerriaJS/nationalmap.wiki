@@ -8,7 +8,7 @@ The major components on which National Map is built have extensive automated tes
 There is a browser-based test suite for TerriaJS. To run it, in a TerriaJS working directory:
 
 1. First build the tests: `$ gulp build-specs`
-2. Run the server: `$ npm start`3
+2. Run the server: `$ npm start`
 3. Then, go to http://localhost:3002/build/TerriaJS/SpecRunner.html
 
 # Manual Tests
