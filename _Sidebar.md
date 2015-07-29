@@ -1,6 +1,5 @@
 ## I want to...
-Map makers
-* [Make my own map without deploying anything](stevebennett.me/2015/07/02/your-own-personal-national-map-with-terriajs-no-coding-and-nothing-to-deploy/)
+* [Make my own map without code](stevebennett.me/2015/07/02/your-own-personal-national-map-with-terriajs-no-coding-and-nothing-to-deploy/)
 
 Data custodians
 * [Provide data to National Map](http://terria.io/DataProviders/)
