@@ -9,7 +9,7 @@ There is a browser-based test suite for TerriaJS. To run it, first build the tes
 
 `$ gulp build-specs`
 
-Then, go to http://localhost:3001/build/TerriaJS/SpecRunner.html
+Then, go to http://localhost:3002/build/TerriaJS/SpecRunner.html
 
 # Manual Tests
 
