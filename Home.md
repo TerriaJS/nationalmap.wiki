@@ -9,5 +9,4 @@ Welcome to the National Map wiki.
   * [FAQ for the Australian National Map](http://nicta.github.io/nationalmap/public/faq.html)
   * [Data.gov.au](http://data.gov.au)(which uses the National Map CKAN Previewer for spatial data)  
 * [National Map Services - experimental](https://github.com/NICTA/ausglobe/wiki/Services)
-* [[Govhack2014 guide]]
-* [[Testing]]
+* [[Testing]] procedures and test case coverage
