@@ -1,4 +1,6 @@
-# National Map Developers' Handbook
+# Building and deploying a Terria map
+
+(including National Map)
 
 ## Building
 
