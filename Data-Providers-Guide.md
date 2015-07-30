@@ -76,3 +76,10 @@ NationalMap is a web application, so it must play by the rules of the web.  One 
 ## Performance
 
 [add info about testing performance here.  Details about tuning specific types of servers should be added to the TerriaJS page about the type of server]
+
+## Adding a data set via Data.gov.au
+
+## Adding a data set to National Data Sets
+
+## Adding a data set to a state group
+
