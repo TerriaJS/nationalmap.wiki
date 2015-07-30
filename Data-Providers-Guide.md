@@ -19,7 +19,7 @@ TerriaJS, the software that drives NationalMap, can display data from a wide ran
 There are three main types:
 
 * "web" services: 1 URL points to one data set served via a web service, such as WMS, WFS, ArcGIS MapServer, etc.
-* "catalog group" services: 1 URL points to a collection of data sets, such as through WMS GetCapabilities or CKAN.
+* "catalogue group" services: 1 URL points to a collection of data sets, such as through WMS GetCapabilities or CKAN.
 * "file" services: 1 URL points to a file which is completely downloaded into the browser by HTTP and then displayed.
 
 ## Paths to putting a data set on the NationalMap
