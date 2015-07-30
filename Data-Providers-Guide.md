@@ -85,7 +85,7 @@ NationalMap is a web application, so it must play by the rules of the web.  One 
 
 ## Adding a data set via Data.gov.au
 
-## Adding a data set to National Data Sets
+## Adding a data set to a state or territory group
 
-## Adding a data set to a state group
+## Adding a data set to National Data Sets or elsewhere
 
