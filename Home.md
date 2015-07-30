@@ -3,7 +3,6 @@ Welcome to the National Map wiki.
 * [[Building and deploying a Terria Map|Developers' Handbook]]
 * [[Developers' Handbook]]
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook)
-* [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
 * The Australian National Map (an initiative of the Department of Communications and developed by NICTA working with Geoscience Australia)
   * [Check out the National Map](http://nationalmap.nicta.com.au)
   * [About the Australian National Map](http://nicta.github.io/nationalmap/public/info.html)
