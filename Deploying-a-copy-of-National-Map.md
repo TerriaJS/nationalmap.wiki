@@ -10,8 +10,10 @@ Instructions are given for Ubuntu. Steps will be slightly different on other pla
 
 #### Install Git
 
-`sudo apt-get install -y git-core`
+`sudo apt-get install -y git-core gdal-bin`
  
+GDAL is a large geospatial conversion library used to provide server-side support for a wider range of spatial file types.
+
 #### Install NodeJS
 
 * On Ubuntu: `sudo apt-get install -y nodejs-legacy npm `
