@@ -10,7 +10,7 @@ Welcome to the National Map wiki.
 
 #### Data custodians
 
-* [Data providers' guide](terriajs.github.io/DataProviders)
+* [Data providers' guide](http://terriajs.github.io/DataProviders)
 
 #### Sysadmins and developers
 
