@@ -18,8 +18,9 @@ For general information about the National Map, see http://nationalmap.gov.au/ab
 
 *Note: National Map is a thin HTML and JavaScript shell around TerriaJS, which contains most of the logic.*
 * [[Overall system architecture]]
-* [[Building and deploying a Terria Map|Developers' Handbook]]
-* [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook)
+* [[Deploying a copy of National Map]]: getting an instance up and running
+* [[Developers' Handbook]]: the basics of making code changes
+* [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook): how to implement common extensions or modifications
 
 #### Developers working on TerriaJS or National Map:
 
