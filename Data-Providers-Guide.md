@@ -1,7 +1,8 @@
 This guide is for data custodians providing data that will be shown on NationalMap.
 
 * [Overview](#overview)
-* [Paths to putting data on the NationalMap](#paths-to-putting-data-on-the-nationalmap)
+* [Paths to putting data on the NationalMap](#paths-to-putting-a-data-set-on-the-nationalmap)
+* [Trying your data set in NationalMap](#Trying your data set in NationalMap)
 
 ## Overview
 
@@ -17,7 +18,7 @@ There are three main types:
 * "catalog group" services: 1 URL points to a collection of data sets, such as through WMS GetCapabilities or CKAN.
 * "file" services: 1 URL points to a file which is completely downloaded into the browser by HTTP and then displayed.
 
-## Paths to putting data on the NationalMap
+## Paths to putting a data set on the NationalMap
 
 There are three main paths for getting a data set on to the NationalMap:
 
