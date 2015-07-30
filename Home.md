@@ -6,7 +6,7 @@ Welcome to the National Map wiki.
 
 #### Map makers
 
-* [Make my own map without writing code](stevebennett.me/2015/07/02/your-own-personal-national-map-with-terriajs-no-coding-and-nothing-to-deploy/), or [manage a catalog](terriajs.github.io/DataSourceEditor).
+* [Make my own map without writing code](stevebennett.me/2015/07/02/your-own-personal-national-map-with-terriajs-no-coding-and-nothing-to-deploy/), or [manage a catalog](http://terriajs.github.io/DataSourceEditor).
 
 #### Data custodians
 
