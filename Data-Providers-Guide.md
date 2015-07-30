@@ -74,6 +74,8 @@ Please note that only the first option will work in Internet Explorer 9.  Intern
 
 Because these kinds of data files must be loaded completely before they can be shown on the map, it is important that their size be reasonable.  We recommend that single-file data sets be less than a couple of megabytes in size.  If you normally use the 3D viewer (the default on systems that support it), we recommend you try your data set in the 2D view as well, because it is often slower with large data sets.
 
+For data sets that are too large or slow as single files, consider hosting them using a WMS server.  Data.gov.au can do this for you [very easily](#adding-a-data-set-via-datagovau).
+
 ### Content not supported by Add Data
 
 ## Cross-origin resource sharing (CORS)
