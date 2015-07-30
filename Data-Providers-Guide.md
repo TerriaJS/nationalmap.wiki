@@ -47,9 +47,10 @@ You may then enable one or more data sets by checking the box next to it in the 
 
 ### Data files
 
-In addition to web services, data sets can be added to NationalMap as individual files that are fully downloaded by the web browser and then displayed.  The following types of files are supported:
+In addition to web services, data sets can be added to NationalMap as individual files that are fully downloaded by the web browser and then displayed.  The following types of files are supported.  Click the name of a file type for details about the features and limitations of NationalMap's support for each.
 
-* [Keyhole Markup Language (KML)](https://github.com/TerriaJS/terriajs/wiki/Web-Map-Service)
+* [Keyhole Markup Language (KML)](https://github.com/TerriaJS/terriajs/wiki/Keyhole-Markup-Language)
+* [GeoJSON](https://github.com/TerriaJS/terriajs/wiki/GeoJSON)
 * ...
 
 A data file can be tested in NationalMap by:
@@ -58,7 +59,7 @@ A data file can be tested in NationalMap by:
 * clicking the _Browse to select a local data file to upload_ link and selecting the file from your local system.
 * Dragging the file from your local system onto the map.
 
-Please note that only the first option will work in Internet Explorer 9.  Internet Explorer 10 and any recent version of Chrome, Firefox, or Safari will support all three options.
+Please note that only the first option will work in Internet Explorer 9.  Internet Explorer 10+ and any recent version of Chrome, Firefox, or Safari will support all three options.
 
 ## Cross-origin resource sharing (CORS)
 
@@ -66,3 +67,6 @@ NationalMap is a web application, so it must play by the rules of the web.  One 
 
 ## Performance
 
+[add info about testing performance here.  Details about tuning specific types of servers should be added to the TerriaJS page about the type of server]
+
+## 
