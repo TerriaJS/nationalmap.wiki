@@ -1,0 +1,1 @@
+This guide is for data custodians providing data that will be shown on National Map.
