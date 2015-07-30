@@ -6,6 +6,7 @@ This guide is for data custodians providing data that will be shown on NationalM
   * [Web services](#web-services)
   * [Data files](#data-files)
 * [Cross-origin resource sharing (CORS)](#cross-origin-resource-sharing-cors)
+* [Performance](#performance)
 
 ## Overview
 
