@@ -68,3 +68,7 @@ npm install
 gulp
 npm start
 ```
+
+## Making changes
+
+Want to start tweaking? Proceed to the [[Developers' Handbook]].
