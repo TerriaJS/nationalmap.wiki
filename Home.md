@@ -1,5 +1,7 @@
 Welcome to the National Map wiki.
 
+For general information about the National Map, see http://nationalmap.gov.au/about.html 
+
 #### Data consumers
 
 * Find out more [about National Map](http://nationalmap.gov.au/about.html) or [how to access data through National Map](http://nationalmap.gov.au/help/howto.html).
@@ -15,7 +17,7 @@ Welcome to the National Map wiki.
 #### Sysadmins and developers
 
 *Note: National Map is a thin HTML and JavaScript shell around TerriaJS, which contains most of the logic.*
-
+* [[Overall system architecture]]
 * [[Building and deploying a Terria Map|Developers' Handbook]]
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook)
 
