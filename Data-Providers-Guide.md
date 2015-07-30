@@ -60,9 +60,12 @@ You may then enable one or more data sets by checking the box next to it in the 
 
 In addition to web services, data sets can be added to NationalMap as individual files that are fully downloaded by the web browser and then displayed.  The following types of files are supported.  Click the name of a file type for details about the features and limitations of NationalMap's support for each.
 
-* [Keyhole Markup Language (KML)](https://github.com/TerriaJS/terriajs/wiki/Keyhole-Markup-Language)
+* [Keyhole Markup Language (KML), including KMZ](https://github.com/TerriaJS/terriajs/wiki/Keyhole-Markup-Language)
 * [GeoJSON](https://github.com/TerriaJS/terriajs/wiki/GeoJSON)
-* ...
+* [Cesium Language (CZML)](https://github.com/TerriaJS/terriajs/wiki/Cesium-Language)
+* [Comma-Separated Values (CSV)](https://github.com/TerriaJS/terriajs/wiki/Comma-Separated-Values)
+* [GPS Exchange Format (GPX)](https://github.com/TerriaJS/terriajs/wiki/GPS-Exchange-Format)
+* [Others](https://github.com/TerriaJS/terriajs/wiki/Format-Conversion-Service) such as Esri Shapefiles
 
 A data file can be tested in NationalMap by:
 
