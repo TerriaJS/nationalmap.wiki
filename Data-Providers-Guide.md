@@ -81,6 +81,12 @@ For data sets that are too large or slow as single files, consider hosting them 
 
 ### Content not supported by Add Data
 
+NationalMap supports some additional data set types that cannot be added with _Add Data_.  If you have data in one of these formats, you will need to write a [TerriaJS Catalog File](https://github.com/TerriaJS/terriajs/wiki/Catalog-File) to try the data set in NationalMap.
+
+* [CKAN](https://github.com/TerriaJS/terriajs/wiki/CKAN)
+* [OGC Catalogue Service (CSW)](https://github.com/TerriaJS/terriajs/wiki/CSW)
+* [Socrata](https://github.com/TerriaJS/terriajs/wiki/Socrata)
+
 ## Cross-origin resource sharing (CORS)
 
 NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, in the absence of special configuration, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.  NationalMap will display an error when attempting to access such a resource, and your web browser's console will display a message indicating a Cross-Origin Resource Sharing failure.
