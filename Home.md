@@ -10,7 +10,7 @@ Map makers:
 
 Sysadmins and developers:
 
-*Note: National Map is thin HTML and JavaScript shell around TerriaJS, which contains most of the logic.*
+*Note: National Map is a thin HTML and JavaScript shell around TerriaJS, which contains most of the logic.*
 
 * [[Building and deploying a Terria Map|Developers' Handbook]]
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook)
