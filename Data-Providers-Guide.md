@@ -2,7 +2,7 @@ This guide is for data custodians providing data that will be shown on NationalM
 
 * [Overview](#overview)
 * [Paths to putting data on the NationalMap](#paths-to-putting-a-data-set-on-the-nationalmap)
-* [Trying your data set in NationalMap](#Trying your data set in NationalMap)
+* [Trying your data set in NationalMap](#trying-your-data-set-in-nationalmap)
 
 ## Overview
 
