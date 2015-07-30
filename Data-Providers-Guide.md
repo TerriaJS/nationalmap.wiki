@@ -10,7 +10,7 @@ This guide is for data custodians providing data that will be shown on NationalM
 
 ## Overview
 
-TerriaJS, the software that drives NationalMap, can display data from a wide range of data sources. The key principles are:
+[TerriaJS](https://github.com/TerriaJS/terriajs), the software that drives NationalMap, can display data from a wide range of data sources. The key principles are:
 
 * data is loaded directly from your data source into the user's web browser.  NationalMap does not host any data itself.
 * metadata comes from your data source, but can be overridden in a data source configuration file.
