@@ -27,3 +27,7 @@ Whichever path you choose, the first step is try your data set in NationalMap an
 ## Trying your data set in NationalMap
 
 The easiest way to try a data set in NationalMap is via the "Add Data" feature.
+
+![Add Data button](images/AddDataButton.png)
+
+![Add Data button](images/AddDataPanel.png)
