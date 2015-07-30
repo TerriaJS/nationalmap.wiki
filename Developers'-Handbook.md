@@ -1,4 +1,4 @@
-# Modifying a copy of National Map
+# Modifying a TerriaJS-based site
 (including National Map)
 
 First, [deploy and build your instance](Deploying a copy of National Map).
