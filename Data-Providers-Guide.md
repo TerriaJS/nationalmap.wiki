@@ -30,7 +30,7 @@ There are three main paths for getting a data set on to the NationalMap:
 * Request that the data set be added to the curated National Data Sets section of the Data Catalogue.  The [Department of Communications](nationalmap@communications.gov.au) has final authority over what is shown in National Data Sets.
 * Follow a state-specific process, described below, to add the data set to a state group in the Data Catalogue.
 
-Whichever path you choose, the first step is try your data set in NationalMap and verify that it works well.  NationalMap makes it easy in most cases to try it new data sets without any involvement from the Department of Communications or the NationalMap administrators.
+Whichever path you choose, the first step is try your data set in NationalMap and verify that it works well.  NationalMap makes it easy in most cases to try out new data sets without any involvement from the Department of Communications or the NationalMap administrators.
 
 ## Trying your data set in NationalMap
 
