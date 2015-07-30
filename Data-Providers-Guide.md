@@ -5,7 +5,7 @@ This guide is for data custodians providing data that will be shown on NationalM
 * [Trying your data set in NationalMap](#trying-your-data-set-in-nationalmap)
   * [Web services](#web-services)
   * [Data files](#data-files)
-* [Cross-origin resource sharing (CORS)](#cross-origin-resource-sharing-(CORS))
+* [Cross-origin resource sharing (CORS)](#cross-origin-resource-sharing-cors)
 
 ## Overview
 
