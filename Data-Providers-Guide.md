@@ -1,5 +1,8 @@
 This guide is for data custodians providing data that will be shown on NationalMap.
 
+* [Overview](#overview)
+* [Paths to putting data on the NationalMap](#paths-to-putting-data-on-the-nationalmap)
+
 ## Overview
 
 TerriaJS, the software that drives NationalMap, can display data from a wide range of data sources. The key principles are:
@@ -14,7 +17,7 @@ There are three main types:
 * "catalog group" services: 1 URL points to a collection of data sets, such as through WMS GetCapabilities or CKAN.
 * "file" services: 1 URL points to a file which is completely downloaded into the browser by HTTP and then displayed.
 
-## Getting a data set on to the NationalMap
+## Paths to putting data on the NationalMap
 
 There are three main paths for getting a data set on to the NationalMap:
 
