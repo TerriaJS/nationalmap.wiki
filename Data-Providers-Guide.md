@@ -5,6 +5,7 @@ This guide is for data custodians providing data that will be shown on NationalM
 * [Trying your data set in NationalMap](#trying-your-data-set-in-nationalmap)
   * [Web services](#web-services)
   * [Data files](#data-files)
+* [Cross-origin resource sharing (CORS)](#cross-origin-resource-sharing-(CORS))
 
 ## Overview
 
@@ -74,5 +75,3 @@ NationalMap is a web application, so it must play by the rules of the web.  One 
 ## Performance
 
 [add info about testing performance here.  Details about tuning specific types of servers should be added to the TerriaJS page about the type of server]
-
-## 
