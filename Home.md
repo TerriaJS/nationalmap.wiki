@@ -4,7 +4,6 @@ Welcome to the National Map wiki.
 * [[Developers' Handbook]]
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook)
 
-* [National Map Services - experimental](https://github.com/NICTA/ausglobe/wiki/Services)
 * [[Testing]] procedures and test case coverage
 
 
