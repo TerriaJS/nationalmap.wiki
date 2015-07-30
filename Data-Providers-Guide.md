@@ -31,3 +31,12 @@ The easiest way to try a data set in NationalMap is via the "Add Data" feature.
 ![Add Data button](images/AddDataButton.png)
 
 ![Add Data button](images/AddDataPanel.png)
+
+The following types of web services are supported by entering a URL for the web service in the Add Data panel.  Click the name of a web service for details about the features and limitations of NationalMap's support for each type of web service.
+
+* [Web Map Service (WMS)](https://github.com/TerriaJS/terriajs/wiki/Web-Map-Service)
+* ...
+
+## Cross-origin resource sharing (CORS)
+
+NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, by default, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.
