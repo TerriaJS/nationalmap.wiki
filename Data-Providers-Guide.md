@@ -32,11 +32,37 @@ The easiest way to try a data set in NationalMap is via the "Add Data" feature.
 
 ![Add Data button](images/AddDataPanel.png)
 
+### Web services
+
 The following types of web services are supported by entering a URL for the web service in the Add Data panel.  Click the name of a web service for details about the features and limitations of NationalMap's support for each type of web service.
 
 * [Web Map Service (WMS)](https://github.com/TerriaJS/terriajs/wiki/Web-Map-Service)
 * ...
 
+After you enter a URL and click the `Add` button, the web service will be added to the Data Catalogue under the _User-Added Data_ group.
+
+![Added web service](images/AddedWebService.png)
+
+You may then enable one or more data sets by checking the box next to it in the Data Catalogue.  A data set that works well in this way is straightforward to add to National Data Sets
+
+### Data files
+
+In addition to web services, data sets can be added to NationalMap as individual files that are fully downloaded by the web browser and then displayed.  The following types of files are supported:
+
+* [Keyhole Markup Language (KML)](https://github.com/TerriaJS/terriajs/wiki/Web-Map-Service)
+* ...
+
+A data file can be tested in NationalMap by:
+
+* hosting it on a web server and entering its URL in the Add Data panel.
+* clicking the _Browse to select a local data file to upload_ link and selecting the file from your local system.
+* Dragging the file from your local system onto the map.
+
+Please note that only the first option will work in Internet Explorer 9.  Internet Explorer 10 and any recent version of Chrome, Firefox, or Safari will support all three options.
+
 ## Cross-origin resource sharing (CORS)
 
-NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, by default, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.
+NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, in the absence of special configuration, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.  NationalMap will display an error when attempting to access such a resource, and your web browser's console will display a message indicating a Cross-Origin Resource Sharing failure.
+
+## Performance
+
