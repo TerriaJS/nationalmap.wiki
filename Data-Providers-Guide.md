@@ -26,7 +26,7 @@ There are three main types:
 
 There are three main paths for getting a data set on to the NationalMap:
 
-* Add the data set to [data.gov.au](http://data.gov.au), following conventions defined below.  Such data sets will appear on the NationalMap in the Data.gov.au section of the Data Catalogue.
+* Add the data set to [data.gov.au](http://data.gov.au), following conventions defined [below](#adding-a-data-set-via-datagovau).  Such data sets will appear on the NationalMap in the Data.gov.au section of the Data Catalogue.
 * Follow a process specific to each state or territory, described below, to add the data set to a state or territory group in the Data Catalogue.
 * Request that the data set be added somewhere else in the Data Catalogue, such as to the curated National Data Sets section or as a new top-level group.  The [Department of Communications](nationalmap@communications.gov.au) has final authority over the organization and contents of the Data Catalogue.
 
@@ -88,4 +88,3 @@ NationalMap is a web application, so it must play by the rules of the web.  One 
 ## Adding a data set to a state or territory group
 
 ## Adding a data set to National Data Sets or elsewhere
-
