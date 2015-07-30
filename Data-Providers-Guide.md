@@ -14,7 +14,7 @@ There are three main types:
 * "catalog group" services: 1 URL points to a collection of data sets, such as through WMS GetCapabilities or CKAN.
 * "file" services: 1 URL points to a file which is completely downloaded into the browser by HTTP and then displayed.
 
-## Getting data into NationalMap
+## Getting a data set on to the NationalMap
 
 There are three main paths for getting a data set on to the NationalMap:
 
