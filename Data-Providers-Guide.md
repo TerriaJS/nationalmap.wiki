@@ -34,7 +34,7 @@ The easiest way to try a data set in NationalMap is via the "Add Data" feature.
 
 ### Web services
 
-The following types of web services are supported by entering a URL for the web service in the Add Data panel.  Click the name of a web service for details about the features and limitations of NationalMap's support for each type of web service.
+The following types of web services are supported by entering a URL for the web service in the Add Data panel.  Click the name of a web service below for details about the features and limitations of NationalMap's support for each type of web service.
 
 * [Web Map Service (WMS)](https://github.com/TerriaJS/terriajs/wiki/Web-Map-Service)
 * ...
