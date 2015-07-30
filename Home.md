@@ -1,5 +1,6 @@
 Welcome to the National Map wiki.
 
+* [[Building and deploying a Terria Map|Developers' Handbook]]
 * [[Developers' Handbook]]
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook)
 * [CKAN Previewer](https://github.com/NICTA/ausglobe/wiki/CKAN-Previewer)
