@@ -1,15 +1,20 @@
 Welcome to the National Map wiki.
 
+Data consumers:
+
+* Find out more [about National Map](http://nationalmap.gov.au/about.html) or [how to access data through National Map](http://nationalmap.gov.au/help/howto.html).
+
+Map makers:
+
+* [Make my own map without writing code](stevebennett.me/2015/07/02/your-own-personal-national-map-with-terriajs-no-coding-and-nothing-to-deploy/), or [manage a catalog](terriajs.github.io/DataSourceEditor).
+
+Sysadmins and developers:
+
+*Note: National Map is thin HTML and JavaScript shell around TerriaJS, which contains most of the logic. *
+
 * [[Building and deploying a Terria Map|Developers' Handbook]]
-* [[Developers' Handbook]]
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook)
 
+Developers working on TerriaJS or National Map:
+
 * [[Testing]] procedures and test case coverage
-
-
-* The Australian National Map (an initiative of the Department of Communications and developed by NICTA working with Geoscience Australia)
-  * [National Map](http://nationalmap.nicta.com.au)
-  * [About the Australian National Map](http://nationalmap.gov.au/about.html)
-  * [FAQ for the Australian National Map](http://nationalmap.gov.au/help/faq.html)
-  * [Data.gov.au](http://data.gov.au)(which uses the National Map CKAN Previewer for spatial data)  
-
