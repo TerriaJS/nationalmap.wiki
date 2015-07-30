@@ -27,8 +27,8 @@ There are three main types:
 There are three main paths for getting a data set on to the NationalMap:
 
 * Add the data set to [data.gov.au](http://data.gov.au), following conventions defined below.  Such data sets will appear on the NationalMap in the Data.gov.au section of the Data Catalogue.
-* Request that the data set be added to the curated National Data Sets section of the Data Catalogue.  The [Department of Communications](nationalmap@communications.gov.au) has final authority over what is shown in National Data Sets.
-* Follow a state-specific process, described below, to add the data set to a state group in the Data Catalogue.
+* Follow a process specific to each state or territory, described below, to add the data set to a state or territory group in the Data Catalogue.
+* Request that the data set be added somewhere else in the Data Catalogue, such as to the curated National Data Sets section or as a new top-level group.  The [Department of Communications](nationalmap@communications.gov.au) has final authority over the organization and contents of the Data Catalogue.
 
 Whichever path you choose, the first step is try your data set in NationalMap and verify that it works well.  NationalMap makes it easy in most cases to try out new data sets without any involvement from the Department of Communications or the NationalMap administrators.
 
@@ -69,6 +69,10 @@ A data file can be tested in NationalMap by:
 
 Please note that only the first option will work in Internet Explorer 9.  Internet Explorer 10+ and any recent version of Chrome, Firefox, or Safari will support all three options.
 
+Because these kinds of data files must be loaded completely before they can be shown on the map, it is important that their size be reasonable.  We recommend that single-file data sets be less than a couple of megabytes in size.  If you normally use the 3D viewer (the default on systems that support it), we recommend you try your data set in the 2D view as well, because it is often slower with large data sets.
+
+### Content not supported by Add Data
+
 ## Cross-origin resource sharing (CORS)
 
 NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, in the absence of special configuration, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.  NationalMap will display an error when attempting to access such a resource, and your web browser's console will display a message indicating a Cross-Origin Resource Sharing failure.
@@ -76,6 +80,8 @@ NationalMap is a web application, so it must play by the rules of the web.  One 
 ## Performance
 
 [add info about testing performance here.  Details about tuning specific types of servers should be added to the TerriaJS page about the type of server]
+
+[Also mention caching]
 
 ## Adding a data set via Data.gov.au
 
