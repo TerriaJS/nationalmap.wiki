@@ -43,7 +43,7 @@ After you enter a URL and click the `Add` button, the web service will be added 
 
 ![Added web service](images/AddedWebService.png)
 
-You may then enable one or more data sets by checking the box next to it in the Data Catalogue.  A data set that works well in this way is straightforward to add to National Data Sets
+You may then enable one or more data sets by checking the box next to it in the Data Catalogue.  A data set that works well in this way is straightforward to add to the official NationalMap data catalogue.
 
 ### Data files
 
