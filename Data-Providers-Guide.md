@@ -88,6 +88,20 @@ NationalMap supports some additional data set types that cannot be added with _A
 * [Socrata](https://github.com/TerriaJS/terriajs/wiki/Socrata)
 * [Bing Maps-like Server](https://github.com/TerriaJS/terriajs/wiki/Bing-Maps)
 
+### Troubleshooting
+
+Experiencing difficulty adding your data set to NationalMap?  The first thing to try is opening your web browser's debug console.  You can access it as follows:
+
+* Google Chrome - Hamburger menu in the top right, More tools, JavaScript console
+* Mozilla Firefox - Hamburger menu in the top right, Developer, Web console
+* Internet Explorer 11 - Gear button in the top right, F12 Developer Tools, Console (at the top of the developer tools window that appears)
+
+Then, reload the page and try adding your data set again.  A message in the console may give you a hint about what is going wrong.  It may also be helpful to use your web browser's Network debugging tools to inspect the requests that NationalMap is making to your server and the responses that it is getting back.
+
+By far the most common problem when attempting to add data to NationalMap is a CORS failure.  See [below](#cross-origin-resource-sharing-cors) for information about CORS.
+
+If you're stuck, contact nationalmap@communications.gov.au for assistance.
+
 ## Cross-origin resource sharing (CORS)
 
 NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, in the absence of special configuration, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.  NationalMap will display an error when attempting to access such a resource, and your web browser's console will display a message indicating a Cross-Origin Resource Sharing failure.
