@@ -163,6 +163,12 @@ The following describe how each of the state and territory groups in the Data Ca
 
 The ACT Government group is populated automatically by querying the [data.act.gov.au](http://www.data.act.gov.au) Socrata server.  Currently, only Web Map Service (WMS) servers are discovered and included in the Data Catalogue.  Please also remember that it can take up to 24 hours for a new data set added to Socrata to appear in NationalMap.
 
+### New South Wales Government
+
+The New South Wales Government section is contains a number of ArcGIS MapServers provided by the NSW [Spatial Information Exchange (SIX)](http://maps.six.nsw.gov.au).
+
+
+
 ## Adding a data set to National Data Sets or elsewhere
 
 The Department of Communications maintains editorial control over the overall structure of the Data Catalogue, including the curated National Data Sets.  If you would like to add your data set to National Data Sets or elsewhere, please contact nationalmap@communications.gov.au with your proposal.
