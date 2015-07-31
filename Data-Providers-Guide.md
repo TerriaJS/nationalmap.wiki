@@ -165,9 +165,7 @@ The ACT Government group is populated automatically by querying the [data.act.go
 
 ### New South Wales Government
 
-The New South Wales Government section is contains a number of ArcGIS MapServers provided by the NSW [Spatial Information Exchange (SIX)](http://maps.six.nsw.gov.au).
-
-
+The New South Wales Government section is contains a number of ArcGIS MapServers hosted by the NSW [Spatial Information Exchange (SIX)](http://maps.six.nsw.gov.au).
 
 ## Adding a data set to National Data Sets or elsewhere
 
