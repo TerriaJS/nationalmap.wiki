@@ -131,7 +131,7 @@ If you are, for some reason, unable to enable CORS access to your data set, it i
 
 ## Adding a data set via Data.gov.au
 
-NationalMap automatically discovers resources of the following formats on [data.gov.au](http://data.gov.au/) and adds them to the `Data.gov.au` group in the Data Catalogue.
+NationalMap automatically discovers resources with compatible formats on [data.gov.au](http://data.gov.au/) and adds them to the `Data.gov.au` group in the Data Catalogue.
 
 It may take up to 24 hours for a new data set added to [data.gov.au](http://data.gov.au/) to appear in NationalMap.
 
