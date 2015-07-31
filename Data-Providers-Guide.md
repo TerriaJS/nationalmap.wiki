@@ -131,6 +131,30 @@ If you are, for some reason, unable to enable CORS access to your data set, it i
 
 ## Adding a data set via Data.gov.au
 
+NationalMap automatically discovers resources of the following formats on [data.gov.au](http://data.gov.au/) and adds them to the `Data.gov.au` group in the Data Catalogue.
+
+It may take up to 24 hours for a new data set added to [data.gov.au](http://data.gov.au/) to appear in NationalMap.
+
+We recommend that you only add one NationalMap compatible resource to each data.gov.au data set.  The name of the catalogue item in NationalMap is derived from the name of the data.gov.au data set, so multiple resources will work, but will appear in the catalogue with the same name.
+
+### Web Map Service (WMS)
+
+`Format=WMS`
+
+The URL should be set to either the base URL of the WMS server (e.g. `http://data.gov.au/geoserver/ballarat-parking-machines/wms`) or to a valid `GetCapabilities` or `GetMap` URL for the server (e.g. `http://data.gov.au/geoserver/ballarat-parking-machines/wms?service=WMS&request=GetCapabilities`).
+
+If the URL includes a `LAYERS` or `layers` parameter (as a `GetMap` request typically does), NationalMap will add the resource to the catalogue as a WMS data set, using the layers specified in the parameter.
+
+The resource may instead specify a `wms_layer` property, and NationalMap will use that layer (or those layers) instead.
+
+If the `wms_layer` property does not exist, and the layer cannot be deduced from the URL, the resource will not appear in the catalogue at all.
+
+### Geospatial CSV files
+
+`Format=csv-geo-au`
+
+The URL should be a link to the actual CSV file.  Any resource with this format will appear in the NationalMap catalogue.  Please ensure that that CSV file conforms to the [csv-geo-au](http://terria.io/DataProviders/csv-geo-au/) standard.
+
 ## Adding a data set to a state or territory group
 
 ## Adding a data set to National Data Sets or elsewhere
