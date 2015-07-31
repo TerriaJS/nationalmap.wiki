@@ -157,6 +157,12 @@ The URL should be a link to the actual CSV file.  Any resource with this format 
 
 ## Adding a data set to a state or territory group
 
+The following describe how each of the state and territory groups in the Data Catalogue are populated.  In many cases, it is possible to add or change data sets at the state level without any Department Of Communications involvement, for example by adding a new data set to the state's CKAN server.  To request changes to how a state or territory group is populated overall, please contact nationalmap@communications.gov.au.
+
+### ACT Government
+
+The ACT Government group is populated automatically by querying the [data.act.gov.au](http://www.data.act.gov.au) Socrata server.  Currently, only Web Map Service (WMS) servers are discovered and included in the Data Catalogue.  Please also remember that it can take up to 24 hours for a new data set added to Socrata to appear in NationalMap.
+
 ## Adding a data set to National Data Sets or elsewhere
 
 The Department of Communications maintains editorial control over the overall structure of the Data Catalogue, including the curated National Data Sets.  If you would like to add your data set to National Data Sets or elsewhere, please contact nationalmap@communications.gov.au with your proposal.
