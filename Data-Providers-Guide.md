@@ -111,7 +111,7 @@ If you're stuck, contact nationalmap@communications.gov.au for assistance.
 
 NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, in the absence of special configuration, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.  NationalMap will display an error when attempting to access such a resource, and your web browser's console will display a message indicating a Cross-Origin Resource Sharing failure.
 
-The "special configuration" mentioned above is a change to the HTTP headers returned by the server hosting the data set.  The server should include this HTTP header:
+The "special configuration" mentioned above is a change to the HTTP headers returned by the server hosting the data set.  The server should include this HTTP header, which gives web applications running on other domains permission to use the resource:
 
 ```
 Access-Control-Allow-Origin: *
