@@ -117,7 +117,7 @@ The "special configuration" mentioned above is a change to the HTTP headers retu
 Access-Control-Allow-Origin: *
 ```
 
-Instructions for configuring a large variety of web servers to include this header can be found at [enablecors.org](http://enablecors.org).
+Instructions for configuring a large variety of web servers to include this header can be found at [enable-cors.org](http://enable-cors.org/).
 
 Including this header in the response is safe and desirable for all requests for public resources.  You can learn more about CORS from the [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
 
