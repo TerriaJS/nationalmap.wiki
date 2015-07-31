@@ -111,6 +111,16 @@ If you're stuck, contact nationalmap@communications.gov.au for assistance.
 
 NationalMap is a web application, so it must play by the rules of the web.  One of those rules is the restrictions that web browsers place on sharing content across origins.  For example, in the absence of special configuration, a web application running on one domain, such as `nationalmap.gov.au`, is not permitted to access resources hosted on another domain, such as `data.gov.au`.  NationalMap will display an error when attempting to access such a resource, and your web browser's console will display a message indicating a Cross-Origin Resource Sharing failure.
 
+The "special configuration" mentioned above is a change to the HTTP headers returned by the server hosting the data set.  The server should include this HTTP header:
+
+```
+Access-Control-Allow-Origin: *
+```
+
+Instructions for configuring a large variety of web servers to include this header can be found at enablecors.org.
+
+Including this header in the response is safe and desirable for all requests for public resources.  You can learn more about CORS from the [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
+
 ## Performance
 
 [add info about testing performance here.  Details about tuning specific types of servers should be added to the TerriaJS page about the type of server]
