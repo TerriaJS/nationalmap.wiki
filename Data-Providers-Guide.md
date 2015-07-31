@@ -70,7 +70,7 @@ In addition to web services, data sets can be added to NationalMap as individual
 A data file can be tested in NationalMap by:
 
 * hosting it on a web server and entering its URL in the Add Data panel.
-* clicking the _Browse to select a local data file to upload_ link and selecting the file from your local system.
+* clicking the _Browse to select a local data file to upload_ link on the Add Data panel and selecting the file from your local system.
 * Dragging the file from your local system onto the map.
 
 Please note that only the first option will work in Internet Explorer 9.  Internet Explorer 10+ and any recent version of Chrome, Firefox, or Safari will support all three options.
@@ -86,6 +86,7 @@ NationalMap supports some additional data set types that cannot be added with _A
 * [CKAN](https://github.com/TerriaJS/terriajs/wiki/CKAN)
 * [OGC Catalogue Service (CSW)](https://github.com/TerriaJS/terriajs/wiki/CSW)
 * [Socrata](https://github.com/TerriaJS/terriajs/wiki/Socrata)
+* [Bing Maps-like Server](https://github.com/TerriaJS/terriajs/wiki/Bing-Maps)
 
 ## Cross-origin resource sharing (CORS)
 
