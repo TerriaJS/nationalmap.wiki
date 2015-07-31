@@ -5,8 +5,13 @@ This guide is for data custodians providing data that will be shown on NationalM
 * [Trying your data set in NationalMap](#trying-your-data-set-in-nationalmap)
   * [Web services](#web-services)
   * [Data files](#data-files)
+  * [Content not supported by Add Data](#content-not-supported-by-add-data)
+  * [Troubleshooting](#troubleshooting)
 * [Cross-origin resource sharing (CORS)](#cross-origin-resource-sharing-cors)
 * [Performance](#performance)
+* [Adding a data set via Data.gov.au](#adding-a-data-set-via-datagovau)
+* [Adding a data set to a state or territory group](#adding-a-data-set-to-a-state-or-territory-group)
+* [Adding a data set to National Data Sets or elsewhere](#adding-a-data-set-to-national-data-sets-or-elsewhere)
 
 ## Overview
 
