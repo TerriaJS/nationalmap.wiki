@@ -121,6 +121,8 @@ Instructions for configuring a large variety of web servers to include this head
 
 Including this header in the response is safe and desirable for all requests for public resources.  You can learn more about CORS from the [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
 
+If you are, for some reason, unable to enable CORS access to your data set, it is possible to use the NationalMap proxy to bypass web browser CORS restrictions.  The way it works is that the web browser (client) makes a request to NationalMap's proxy service, which runs on the same domain as NationalMap itself, and then the NationalMap server makes a request to your data set's server on the client's behalf.  This process will happen automatically and transparently when your server is on the "whitelist" of servers that the NationalMap proxy is willing to proxy for.  `*.gov.au` is already on the list.  If you need to add another server to the list, please contact nationalmap@communications.gov.au.
+
 ## Performance
 
 [add info about testing performance here.  Details about tuning specific types of servers should be added to the TerriaJS page about the type of server]
