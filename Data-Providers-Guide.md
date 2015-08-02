@@ -159,7 +159,7 @@ The URL should be a link to the actual CSV file.  Any resource with this format 
 
 ## Adding a data set to a state or territory group
 
-The following describe how each of the state and territory groups in the Data Catalogue are populated.  In many cases, it is possible to add or change data sets at the state level without any Department Of Communications involvement, for example by adding a new data set to the state's CKAN server.  To request changes to how a state or territory group is populated overall, please contact nationalmap@communications.gov.au.
+The following describe how the state and territory groups in the Data Catalogue are populated.  In many cases, it is possible to add or change data sets at the state level without any Department Of Communications involvement, for example by adding a new data set to the state's CKAN server.  To request changes to how a state or territory group is populated overall, please contact nationalmap@communications.gov.au.
 
 ### ACT Government
 
