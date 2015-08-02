@@ -137,6 +137,8 @@ It may take up to 24 hours for a new data set added to [data.gov.au](http://data
 
 We recommend that you only add one NationalMap compatible resource to each data.gov.au data set.  The name of the catalogue item in NationalMap is derived from the name of the data.gov.au data set, so multiple resources will work, but will appear in the catalogue with the same name.
 
+[mention that data.gov.au automatically turns some types of data into WMS]
+
 ### Web Map Service (WMS)
 
 `Format=WMS`
