@@ -169,6 +169,18 @@ The ACT Government group is populated automatically by querying the [data.act.go
 
 The New South Wales Government section is contains a number of ArcGIS MapServers hosted by the NSW [Spatial Information Exchange (SIX)](http://maps.six.nsw.gov.au).
 
+### Northern Territory Government
+
+### Queensland Government
+
+### South Australian Government
+
+### Tasmanian Government
+
+### Victorian Government
+
+### Western Australian Government
+
 ## Adding a data set to National Data Sets or elsewhere
 
 The Department of Communications maintains editorial control over the overall structure of the Data Catalogue, including the curated National Data Sets.  If you would like to add your data set to National Data Sets or elsewhere, please ensure that the data set works well in NationalMap by testing it as described above, and then contact nationalmap@communications.gov.au with your proposal.
