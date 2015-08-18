@@ -163,7 +163,7 @@ The resource may instead specify a `wms_layer` property, and NationalMap will us
 
 If the `wms_layer` property does not exist, and the layer cannot be deduced from the URL, the resource will not appear in the catalogue at all.
 
-## Geospatial CSV files
+### Geospatial CSV files
 
 `Format=csv-geo-au`
 
