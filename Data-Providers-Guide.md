@@ -145,7 +145,11 @@ It may take up to 24 hours for a new data set added to [data.gov.au](http://data
 
 We recommend that you only add one NationalMap compatible resource to each data.gov.au data set.  The name of the catalogue item in NationalMap is derived from the name of the data.gov.au data set, so multiple resources will work, but will appear in the catalogue with the same name.
 
-[mention that data.gov.au automatically turns some types of data into WMS]
+[data.gov.au](http://data.gov.au/) automatically turns some types of data into WMS services on a nightly basis.
+
+For more information about adding datasets to [data.gov.au](http://data.gov.au/), see the Australian Government's [Open Data Toolkit](https://toolkit.data.gov.au/index.php?title=How_to_use_data.gov.au),
+
+The following sections contain instructions for adding entries for specific data types in [data.gov.au](http://data.gov.au/).
 
 ### Web Map Service (WMS)
 
@@ -159,7 +163,7 @@ The resource may instead specify a `wms_layer` property, and NationalMap will us
 
 If the `wms_layer` property does not exist, and the layer cannot be deduced from the URL, the resource will not appear in the catalogue at all.
 
-### Geospatial CSV files
+## Geospatial CSV files
 
 `Format=csv-geo-au`
 
