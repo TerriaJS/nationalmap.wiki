@@ -8,7 +8,7 @@ For general information about the National Map, see http://nationalmap.gov.au/ab
 
 #### Map makers
 
-* [Make my own map without writing code](stevebennett.me/2015/07/02/your-own-personal-national-map-with-terriajs-no-coding-and-nothing-to-deploy/), or [manage a catalog](http://terriajs.github.io/DataSourceEditor).
+* [Make my own map without writing code](http://stevebennett.me/2015/07/02/your-own-personal-national-map-with-terriajs-no-coding-and-nothing-to-deploy/), or [manage a catalog](http://terriajs.github.io/DataSourceEditor).
 
 #### Data custodians
 
