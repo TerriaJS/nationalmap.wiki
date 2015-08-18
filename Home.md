@@ -12,7 +12,7 @@ For general information about the National Map, see http://nationalmap.gov.au/ab
 
 #### Data custodians
 
-* [Data providers' guide](http://terriajs.github.io/DataProviders)
+[[Data Providers Guide]]
 
 #### Sysadmins and developers
 
