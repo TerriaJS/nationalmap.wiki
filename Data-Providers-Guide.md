@@ -97,9 +97,9 @@ For data sets that are too large or slow as single files, consider hosting them 
 NationalMap supports some additional data set types that cannot be added with _Add Data_.  If you have data in one of these formats, you will need to write a [TerriaJS Catalog File](https://github.com/TerriaJS/terriajs/wiki/Catalog-File) to try the data set in NationalMap.
 
 * [CKAN](https://github.com/TerriaJS/terriajs/wiki/CKAN)
-* [OGC Catalogue Service (CSW)](https://github.com/TerriaJS/terriajs/wiki/CSW)
-* [Socrata](https://github.com/TerriaJS/terriajs/wiki/Socrata)
-* [Bing Maps-like Server](https://github.com/TerriaJS/terriajs/wiki/Bing-Maps)
+* OGC Catalogue Service (CSW)
+* Socrata
+* Bing Maps-like Server
 
 ### Troubleshooting
 
