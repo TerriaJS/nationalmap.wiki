@@ -181,19 +181,31 @@ The ACT Government group is populated automatically by querying the [data.act.go
 
 ### New South Wales Government
 
-The New South Wales Government section is contains a number of ArcGIS MapServers hosted by the NSW [Spatial Information Exchange (SIX)](http://maps.six.nsw.gov.au).
+The New South Wales Government section provides access to a number of ArcGIS MapServers hosted by the NSW [Spatial Information Exchange (SIX)](http://maps.six.nsw.gov.au).
 
 ### Northern Territory Government
 
+The Northern Territory section provides access to WMS services provided by the [Northern Territory Land Information Systems](http://www.lands.nt.gov.au/land-info/ntlis).
+
 ### Queensland Government
+
+The Queensland section provides access to several ESRI map servers operated by the Queensland Government.
 
 ### South Australian Government
 
+The South Australian section is populated automatically by querying the CKAN server at [data.sa](http://data.sa.gov.au/).  Currently only Geojson and CSV-geo-au files are discovered and included in the Data Catalogue. 
+
 ### Tasmanian Government
+
+The Tasmanian section provides access to several ESRI ARCGIS servers operated by the Tasmanian Government.
 
 ### Victorian Government
 
+The Victorian section is populated automatically by querying the CKAN server at [data.vic.gov.au](http://data.vic.gov.au/).  Currently only WMS services are discovered and included in the Data Catalogue. 
+
 ### Western Australian Government
+
+The West Australian section provides access to servers that are part of [SLIP](http://slip.landgate.wa.gov.au/) operated by Landgate in Western Australia.
 
 ## Adding a data set to National Data Sets or elsewhere
 
