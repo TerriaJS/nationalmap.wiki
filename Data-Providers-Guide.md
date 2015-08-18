@@ -133,9 +133,9 @@ If you are, for some reason, unable to enable CORS access to your data set, it i
 
 ## Performance
 
-[add info about testing performance here.  Details about tuning specific types of servers should be added to the TerriaJS page about the type of server]
+You should test the performance of your datasets in NationalMap.  You can do this by running the NationalMap [performance testing tool] (https://github.com/TerriaJS/terriajs/wiki/Performance-testing). 
 
-[Also mention caching]
+To improve performance of your data services, consider using cacheing which may be provided as part of a GIS software package or may be provided by separate software or cloud services.
 
 ## Adding a data set via Data.gov.au
 
