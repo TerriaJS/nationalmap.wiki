@@ -55,13 +55,13 @@ The easiest way to try a data set in NationalMap is via the "Add Data" feature.
 
 ### Web services
 
-The following types of web services are supported by entering a URL for the web service in the Add Data panel.  Click the name of a web service below for details about the features and limitations of NationalMap's support for each type of web service.
+The following types of web services are supported by entering a URL for the web service in the Add Data panel.  Click the name of a web service below, where available, for details about the features and limitations of NationalMap's support for each type of web service.
 
 * [Web Map Service (WMS)](https://github.com/TerriaJS/terriajs/wiki/Web-Map-Service)
-* [Web Feature Service (WFS)](https://github.com/TerriaJS/terriajs/wiki/Web-Feature-Service)
-* [Web Map Tile Service (WMTS)](https://github.com/TerriaJS/terriajs/wiki/Web-Map-Tile-Service)
-* [Esri ArcGIS Server](https://github.com/TerriaJS/terriajs/wiki/Esri-ArcGIS-Server)
-* [OpenStreetMap-like Server](https://github.com/TerriaJS/terriajs/wiki/Open-Street-Map)
+* Web Feature Service (WFS)
+* Web Map Tile Service (WMTS)
+* Esri ArcGIS Server
+* OpenStreetMap-like Server
 
 After you enter a URL and click the `Add` button, the web service will be added to the Data Catalogue under the _User-Added Data_ group.
 
