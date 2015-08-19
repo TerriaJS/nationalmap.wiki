@@ -76,7 +76,7 @@ In addition to web services, data sets can be added to NationalMap as individual
 * [Keyhole Markup Language (KML), including KMZ](http://www.opengeospatial.org/standards/kml/)
 * [GeoJSON](https://github.com/TerriaJS/terriajs/wiki/GeoJSON)
 * [Cesium Language (CZML)](https://github.com/AnalyticalGraphicsInc/cesium/wiki/CZML-Guide)
-* [Comma-Separated Values (CSV)](https://github.com/TerriaJS/terriajs/wiki/CSV-geo-au)
+* [Comma-Separated Values (CSV)](https://github.com/NICTA/nationalmap/wiki/csv-geo-au)
 * GPS Exchange Format (GPX)
 * [Others](https://github.com/TerriaJS/terriajs/wiki/Format-Conversion-Service) such as Esri Shapefiles
 
