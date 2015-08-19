@@ -1,1 +1,1 @@
-This has been moved to http://terria.io/DataProviders/csv-geo-au/
+This has been moved to [[csv-geo-au]]
