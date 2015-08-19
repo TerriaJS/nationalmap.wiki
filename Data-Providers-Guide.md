@@ -167,7 +167,7 @@ If the `wms_layer` property does not exist, and the layer cannot be deduced from
 
 `Format=csv-geo-au`
 
-The URL should be a link to the actual CSV file.  Any resource with this format will appear in the NationalMap catalogue.  Please ensure that that CSV file conforms to the [csv-geo-au](http://terria.io/DataProviders/csv-geo-au/) standard.
+The URL should be a link to the actual CSV file.  Any resource with this format will appear in the NationalMap catalogue.  Please ensure that that CSV file conforms to the [csv-geo-au](https://github.com/NICTA/nationalmap/wiki/csv-geo-au) standard.
 
 ## Adding a data set to a state or territory group
 
