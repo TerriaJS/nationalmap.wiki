@@ -20,7 +20,7 @@ var terria = new Terria({
             '<a target="_blank" href="http://www.gov.au/"><img src="images/AG-Rvsd-Stacked-Press.png" height="45" alt="Australian Government" /></a>'
 ```
 
-This controls the banner at the top of the left hand pane. The last item is right-aligned. Logos should generally go in `wwwroot/images`.
+This controls the banner at the top of the left hand pane. The last item is right-aligned. Logos should generally go in `wwwroot/images`. Use `<span class="brand-bar-name">` for text without a logo.
 
 `<title>NationalMap</title>`
 
