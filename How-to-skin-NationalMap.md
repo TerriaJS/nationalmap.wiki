@@ -38,3 +38,7 @@ This controls the banner at the top of the left hand pane. The last item is righ
 ##Styling
 
 Add override styles to `index.less`.
+
+##Build
+
+Run `gulp watch` to continually rebuild in response to your changes.
