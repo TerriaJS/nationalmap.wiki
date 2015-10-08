@@ -21,7 +21,7 @@ GDAL is a large geospatial conversion library used to provide server-side suppor
 * On Mac OS X, install it via Homebrew.
 
 #### Install Gulp
-Gulp is the tool that builds National Map and TerriaJS. Install it system-wide, as administrator (Windows 8+) or sudu (Ubuntu / Mac OS X). See also: [Install npm packages globally without sudo on OS X and Linux](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md).
+Gulp is the tool that builds National Map and TerriaJS. Install it system-wide, as administrator (Windows 8+) or sudo (Ubuntu / Mac OS X). See also: [Install npm packages globally without sudo on OS X and Linux](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md).
 
 
 ```
