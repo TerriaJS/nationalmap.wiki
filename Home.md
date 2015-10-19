@@ -23,6 +23,7 @@ NationalMap, and other maps using TerriaJS, access data from many data custodian
 * [[Deploying a copy of National Map]]: getting an instance up and running
 * [[Developers' Handbook]]: the basics of making code changes
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook): how to implement common extensions or modifications
+* [Setting up a region mapping server](https://github.com/TerriaJS/terriajs/wiki/Setting-up-a-region-mapping-server)
 
 #### Developers working on TerriaJS or National Map:
 
