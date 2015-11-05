@@ -14,6 +14,7 @@ Parameter      | Meaning
 `clean`          | Don't load the default catalog files for this site.
 `map=2d`         | Use the 2D (Leaflet) map instead of the default.
 `map=3d`         | Use the 3D (Cesium) map instead of the default.
+`hideExplorerPanel=1` | Collapse the catalog (left side) panel, useful for embedding.
 `mode=preview`   | Operate in "preview mode", which mostly means not showing a warning if the screen is `small`  
 `share=`...      | Load a map view previously saved using the "Share" function with URL shortening.
 `start=`...      | Load a map view previously saved without URL shortening. The argument is a URL-encoded JSON structure defined using an internal format described below.
