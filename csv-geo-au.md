@@ -176,7 +176,7 @@ A four digit Australian postcode.
 Authority  | Region name | Name or code | Field with year | Field without year
 ---|---|---|---|---
 PSMA| Postcode |4 digit code  |`postcode_2015`|`postcode`
-ABS| Postal area (ABS approximation) |4 digit code  |`poa_2011`|`poa`
+ABS| Postal area (ABS approximation) |4 digit code  |`poa_2011`, `poa_code_2011`|`poa`, `poa_code`
 
 *Note: PSMA's boundaries are not open data, and TerriaJS hence uses the ABS Postal areas to display postcodes. They are [not quite the same](http://www.abs.gov.au/websitedbs/censushome.nsf/home/factsheetspoa?opendocument&navpos=450).)* 
 
