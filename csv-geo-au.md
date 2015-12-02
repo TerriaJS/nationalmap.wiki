@@ -1,4 +1,4 @@
-##  csv-geo-au 1.1
+##  csv-geo-au 1.2
 
 **csv-geo-au** is a specification for publishing **point** or **region-mapped** Australian geospatial data in CSV format to data.gov.au and other open data portals. Datasets in this format are supported by [TerriaJS](https://github.com/terriajs/terriajs) (and hence the [National Map](http://nationalmap.gov.au/)) and are intended to be as reusable as possible. A `State` column in a CSV file with a resource format of `csv-geo-au` can unambiguously be understood to refer to an Australian state, for example.
 
@@ -244,9 +244,6 @@ Name or code | Field | Synonyms
 Two letter country code ([ISO 3166-1 Alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2))<br/>*(eg AU)* | `cnt2` | `iso2`
 Three letter country code ([ISO 3166-1 Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3))<br/>*(eg AUS)* | `cnt3` | `iso3`
 
-### Other boundaries not currently supported by TerriaJS
-These are included here to support standardisation and future support by TerriaJS. As of June 2015, no decisions have been made about future support.
-
 #### [Primary Health Network](http://www.health.gov.au/internet/main/publishing.nsf/Content/phn-boundaries) (Department of Health)
 
 Name or code | Field with year | Field without year | Synonym
@@ -256,9 +253,26 @@ Name *(eg "Central and Eastern Sydney")* | `phn_name_2015` | `phn_name`
 
 #### [Statistical Local Area](http://www.abs.gov.au/ausstats/abs@.nsf/Lookup/2901.0Chapter23002011) 
 
-An obsolete ABS structure.
+An obsolete ABS structure roughly equivalent to an LGA.
 
 Name or code | Field with year | Field without year | Synonym
 ---|---|---|---
-Code | `sla_code_2006` | `sla_code` | `sla`
+9-digit Code | `sla_code_2006` | `sla_code` | `sla`, `sla_9digitcode_2006`
+5-digit Code | `sla_5digitcode_2006` | `sla_5digitcode`
 Name | `sla_name_2006` | `sla_name` 
+
+*Note*: As this structure is obsolete, we recommend using the full field name `sla_code_2006` in case the short form `sla` clashes with something else in the future.
+
+#### [Collection District](http://www.abs.gov.au/ausstats/abs@.nsf/bb8db737e2af84b8ca2571780015701e/413876f3bae9cc70ca25720a000c428b!OpenDocument)
+
+An obsolete ABS structure similar in size to an SA1.
+
+Name or code | Field with year | Field without year | Synonym
+---|---|---|---
+Code | `cd_code_2006` | `cd_code` | `cd`, `cd_7digitcode_2006`
+
+*Note*: As this structure is obsolete, we recommend using the full field name `cd_code_2006` in case the short form `cd` clashes with something else in the future.
+
+
+### Other boundaries not currently supported by TerriaJS
+These are included here to support standardisation and future support by TerriaJS. As of June 2015, no decisions have been made about future support.
