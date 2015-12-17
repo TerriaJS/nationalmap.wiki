@@ -24,6 +24,7 @@ NationalMap, and other maps using TerriaJS, access data from many data custodian
 * [[Developers' Handbook]]: the basics of making code changes
 * [TerriaJS Developers Cookbook](https://github.com/TerriaJS/terriajs/wiki/Developers'-cookbook): how to implement common extensions or modifications
 * [Setting up a region mapping server](https://github.com/TerriaJS/terriajs/wiki/Setting-up-a-region-mapping-server)
+* [[Handling issues with Cross Origin Resource Sharing (CORS)]]
 
 #### Developers working on TerriaJS or National Map:
 
