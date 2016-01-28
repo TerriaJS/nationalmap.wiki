@@ -1,4 +1,4 @@
-##  csv-geo-au 1.2
+##  csv-geo-au 1.3
 
 **csv-geo-au** is a specification for publishing **point** or **region-mapped** Australian geospatial data in CSV format to data.gov.au and other open data portals. Datasets in this format are supported by [TerriaJS](https://github.com/terriajs/terriajs) (and hence the [National Map](http://nationalmap.gov.au/)) and are intended to be as reusable as possible. A `State` column in a CSV file with a resource format of `csv-geo-au` can unambiguously be understood to refer to an Australian state, for example.
 
@@ -79,7 +79,6 @@ To encode individual points with a latitude and longitude, two fields are requir
 Locations SHOULD be given in the GDA94 datum ([EPSG:4283](http://spatialreference.org/ref/epsg/4283/)), but WGS84 is acceptable ([EPSG:4326](http://spatialreference.org/ref/epsg/4326/)). The difference is [generally less than one metre](http://www.geoproject.com.au/gda.faq.html). The datum chosen SHOULD be indicated in the metadata for the dataset. (There is currently no standard for this.)
 
 ## LGAs, postcodes and other regions 
-
 
 ### Australian Statistical Geography Standard (ABS statistical regions)
 
@@ -276,3 +275,17 @@ Code | `cd_code_2006` | `cd_code` | `cd`, `cd_7digitcode_2006`
 
 ### Other boundaries not currently supported by TerriaJS
 These are included here to support standardisation and future support by TerriaJS. As of June 2015, no decisions have been made about future support.
+
+## Dates and times
+
+An optional `date` field MAY be used to indicate a date (and, optionally) time associated with a row. These formats of ISO8601 are acceptable:
+
+Format|Example|Description
+------|-------|-----------
+`yyyy`|2004   |
+`yyyy-mm`|2004-05
+`yyyy-mm-dd`|2004-05-01
+`yyyy-mm-ddThh:mm:ss`|2004-05-01T19:43:16|recommended format without timezone (literal "T")
+`yyyy-mm-dd hh:mm:ss`|2004-05-01T19:43:16|alternative format without timezone
+`yyyy-mm-ddThh:mm:ssZ`|2004-05-01T19:43:16Z|with UTC timezone (literal "Z")
+`yyyy-mm-ddThh:mm:ss+zz`|2004-05-01T19:43:16+11|with timezone specified as + or -
