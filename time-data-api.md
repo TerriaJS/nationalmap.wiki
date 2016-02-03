@@ -2,7 +2,7 @@
 
 **time-data-api** is a specification for APIs providing **non-spatial time-series** data. APIs that conform to this specification will be supported by [TerriaJS](https://github.com/terriajs/terriajs) (and hence the [National Map](http://nationalmap.gov.au/)).
 
-**Document Status: initial use. This document will evolve.**
+**Document Status: Under development. This document will evolve.**
 
 APIs that conform to this specification understand and respond to the query parameters described below, at the endpoints corresponding to individual datasets.
 
