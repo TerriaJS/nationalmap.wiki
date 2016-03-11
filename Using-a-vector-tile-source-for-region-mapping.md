@@ -7,7 +7,9 @@
 - All files included in the repo should work with any shapefile that defines a region map (a shapefile with only – or predominately – polygon geometry which define regions in features which can be uniquely identified by FID or some other identifier)
 - Files from the archive are for serving nationalmap's specific region maps
 
-# Method for setting up standard vector tile server:
+# How to set up a vector tile server
+
+Preparing shapefiles for region mapping with Tessera is a complex, time-consuming process. If you just want the standard region boundaries, don't follow the [vector-tile-server instructions](https://github.com/TerriaJS/vector-tile-server). Instead, do the following:
 
 ## Download and test the server
 
