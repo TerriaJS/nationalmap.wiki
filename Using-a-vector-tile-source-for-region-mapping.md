@@ -54,11 +54,24 @@ Adding bridge:///Users/stevebennett/odev/nicta/nationalmap/vector-tiles/vector-t
 
 ## Test the server from a Terria map
 
-1. Checkout `mapbox_vt_region_provider` branches of nationalmap and TerriaJS
+1) Checkout `mapbox_vt_region_provider` branches of NationalMap and TerriaJS, and link them:
 
-1. Rebuild nationalmap
+```
+git clone -b mapbox_vt_region_provider https://github.com/NICTA/NationalMap
+git clone -b mapbox_vt_region_provider https://github.com/TerriaJS/TerriaJS
+cd NationalMap
+ln -s ../../terriajs node_modules/terriajs
+npm install
+```
 
-(incomplete)
+2) Rebuild NationalMap and run it
+
+```
+gulp
+npm run
+```
+
+3) In a browser, go to `localhost:3001#test`, and load the "Test Data > Region Mapping (CSV) > 2011 Census AUST (SA4)" file.
 
 ## If you want to re-generate shapeindex files and mbtiles cache
 
