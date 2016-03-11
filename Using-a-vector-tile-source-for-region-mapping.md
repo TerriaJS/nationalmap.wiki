@@ -13,28 +13,29 @@ Preparing shapefiles for region mapping with Tessera is a complex, time-consumin
 
 ## Download and run vector-tile-server
 
-1. Clone the server from Github: 
+1) Clone the server from Github: 
 
 ```
 git clone https://github.com/TerriaJS/vector-tile-server
 cd vector-tile-server
 ```
 
-2. Install dependencies of the server:
-    `npm install`
+2) Install dependencies of the server:
 
-3. Extract the data folder (called `data2/`) from the provided archive (https://dl.dropboxusercontent.com/u/18091071/MVTResources.zip) into the root directory of the repo
+`npm install`
+
+3) Extract the data folder (called `data2/`) from the provided archive (https://dl.dropboxusercontent.com/u/18091071/MVTResources.zip) into the root directory of the repo
 
 ```
 wget https://dl.dropboxusercontent.com/u/18091071/MVTResources.zip
 unzip MVTResources.zip
 ```
 
-3. Generate the `regionMapping_out.json` config file:
+3) Generate the `regionMapping_out.json` config file:
 
 `node setup.js regionMapping.json`
 
-4. Run the server:
+4) Run the server:
 
 ```
 ./server.sh
@@ -47,7 +48,7 @@ Adding mbtiles:///Users/stevebennett/odev/nicta/nationalmap/vector-tiles/vector-
 Adding bridge:///Users/stevebennett/odev/nicta/nationalmap/vector-tiles/vector-tile-server/data2/FID_SA2_2011_AUST/data.xml
 ```
 
-5. Test the server using `SA2`, `SA4` and `WORLD_BORDERS` region maps. Other region types will use WMS (so you can compare the two easily).
+5) Test the server using `SA2`, `SA4` and `WORLD_BORDERS` region maps. Other region types will use WMS (so you can compare the two easily).
     - ABS has 2011 Census data for testing WMS (`SA3`) and MVT (`SA2`, `SA4`)
     - The `test` init file has `Country Regions` and `Droughts by Country` which both use `WORLD_BORDERS`
 
