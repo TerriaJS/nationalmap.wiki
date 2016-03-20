@@ -49,8 +49,8 @@ Adding bridge:///Users/stevebennett/odev/nicta/nationalmap/vector-tiles/vector-t
 ```
 
 5) Test the server using `SA2`, `SA4` and `WORLD_BORDERS` region maps. Other region types will use WMS (so you can compare the two easily).
-    - ABS has 2011 Census data for testing WMS (`SA3`) and MVT (`SA2`, `SA4`)
-    - The `test` init file has `Country Regions` and `Droughts by Country` which both use `WORLD_BORDERS`
+  - ABS has 2011 Census data for testing WMS (`SA3`) and MVT (`SA2`, `SA4`)
+  - The `test` init file has `Country Regions` and `Droughts by Country` which both use `WORLD_BORDERS`
 
 ## Test the server from a Terria map
 
@@ -75,15 +75,13 @@ npm run
 
 ## If you want to re-generate shapeindex files and mbtiles cache
 
-1. Get the original geoserver shapefiles (or the reprojected ones in the data archive, just not the ones from GeoServer WFS requests)
+1. Get the original geoserver shapefiles (or the reprojected ones in the data archive, just not the ones from GeoServer WFS requests as these have incorrect property type information)
 
 2. Reproject the shapefiles to EPSG:3857
 
-2. Compile Mapnik from source (need to checkout and build commit 2b725dd, since the binary format changes not long after that commit and that wouldn't be compatible).
+2. `npm list mapnik` and ensure mapnik is 3.5.0 or later (a `shapeindex` bug was fixed between `mapnik@3.4.16` & `mapnik@3.5.0`)
 
-    _Actually, it looks like this issue has been solved since the bug fix and the binary change are in Mapnik v3.0.10, which is the binary version included in node-mapnik 3.5.0, which is the version the latest tilelive-bridge uses. This means I can update to the new binary format of shapeindex and not need to compile Mapnik from source (I think)._
-
-3. Generate shapeindexes `find . -name *.shp -print0 | xargs -0 shapeindex` or within `setup.js` if node-mapnik shapeindex is used
+3. Generate shapeindexes `find . -name *.shp -print0 | xargs -0 ./node_modules/mapnik/lib/binding/{node-v47-darwin-x64 or similar}/shapeindex` (the folder which `shapeindex` is in changes depending on the specific platform and node version used, but the `shapeindex` binary is the same)
 
 4. Run `save_tiles.js` from `setup.js`
 
