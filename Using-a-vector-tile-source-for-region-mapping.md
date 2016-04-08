@@ -81,7 +81,7 @@ npm run
 
 2. `npm list mapnik` and ensure mapnik is 3.5.0 or later (a `shapeindex` bug was fixed between `mapnik@3.4.16` & `mapnik@3.5.0`)
 
-3. Generate shapeindexes `find . -name *.shp -print0 | xargs -0 ./node_modules/mapnik/lib/binding/{node-v47-darwin-x64 or similar}/shapeindex` (the folder which `shapeindex` is in changes depending on the specific platform and node version used, but the `shapeindex` binary is the same)
+3. Generate shapeindexes `find . -name *.shp -print0 | xargs -0 ./node_modules/mapnik/lib/binding/{node-v47-darwin-x64 or similar}/shapeindex` (the folder which `shapeindex` is in changes depending on the specific platform and node version used, but the `shapeindex` binary works the same)
 
 4. Run `save_tiles.js` from `setup.js`
 
