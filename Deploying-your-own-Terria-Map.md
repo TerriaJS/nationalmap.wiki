@@ -1,6 +1,6 @@
-# Deploying and building a copy of National Map
+# Deploying your own Terria Map
 
-> If you run into problems, check [TerriaJS's Problems and Solutions](https://github.com/TerriaJS/terriajs/wiki/Problems-and-Solutions).
+If you run into problems, check [TerriaJS's Problems and Solutions](https://github.com/TerriaJS/terriajs/wiki/Problems-and-Solutions).
 
 ## Deploying National Map
 
