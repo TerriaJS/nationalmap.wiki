@@ -26,7 +26,7 @@ First, set up a TerriaJS dev environment on your system by following the [instru
 cd nationalmap
 grep terriajs package.json
 # will print something like: "terriajs": "0.0.23"
-cd ../TerriaJS
+cd ../terriajs
 git checkout 0.0.23 # version from above
 
 # Create a new branch to hold your changes.
