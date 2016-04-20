@@ -52,6 +52,14 @@ Adding bridge:///Users/stevebennett/odev/nicta/nationalmap/vector-tiles/vector-t
   - ABS has 2011 Census data for testing WMS (`SA3`) and MVT (`SA2`, `SA4`)
   - The `test` init file has `Country Regions` and `Droughts by Country` which both use `WORLD_BORDERS`
 
+### Useful command to fix absolute path config files:
+
+Config files have absolute paths, so publishing to a server requires editing all config files (all `hybrid.json` and the server's `config.json`). Replacing all the `hybrid.json` can be done using the following:
+
+```bash
+find -name hybrid.json -exec sed -i .bak 's:/Users/Steve/Data61/vector-tile-server:/home/ubuntu/vector-tile-server:g' {} \;
+```
+
 ## Test the server from a Terria map
 
 1) Checkout `mapbox_vt_region_provider` branches of NationalMap and TerriaJS, and link them:
