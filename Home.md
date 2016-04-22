@@ -24,7 +24,7 @@ NationalMap, and other maps using TerriaJS, access data from many data custodian
 
 *Note: NationalMap is a thin HTML and JavaScript shell around TerriaJS, which contains most of the logic.*
 * [[Overall system architecture]]
-* [[Deploying a copy of National Map]]: getting an instance up and running
+* [[Deploying National Map on a Ubuntu server]]: getting an instance up and running
 
 #### Developers working on National Map:
 
