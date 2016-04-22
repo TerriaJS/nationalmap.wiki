@@ -2,7 +2,7 @@ Welcome to the NationalMap technical documentation wiki.
 
 This wiki provides technical documentation about the Australian [NationalMap](http://nationalmap.gov.au).
 
-For information about the software that powers it, TerriaJS, see the [TerriaJS documentation folder](https://github.com/TerriaJS/terriajs/tree/master/Documentation).).
+For information about the software that powers it, TerriaJS, see the [TerriaJS documentation folder](https://github.com/TerriaJS/terriajs/tree/master/Documentation). **We have migrated some content previously in this wiki there.**
  
 For general information about  NationalMap, see http://nationalmap.gov.au/about.html . 
 
