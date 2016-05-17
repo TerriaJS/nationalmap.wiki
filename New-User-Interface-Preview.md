@@ -6,7 +6,7 @@ Please keep in mind that this is a work in progress and _it will have bugs_.
 ## Known Problems
 
 * The drag and drop file UI sometimes gets stuck. [#1435](https://github.com/TerriaJS/terriajs/issues/1435)
-* When switching to full screen mode or between portrait and landscape view on a mobile device, Leaflet does not resize.
+* When switching to full screen mode or between portrait and landscape view on a mobile device, Leaflet (2D) does not resize.
 * Some information is missing from the catalog item info page (under the preview map). [#1457](https://github.com/TerriaJS/terriajs/issues/1457)
 * Printing does not work well.
 * Older versions of Internet Explorer (such as 9 and 10) are not well tested and are very likely to have significant bugs.
