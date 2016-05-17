@@ -1,7 +1,7 @@
 The preview of NationalMap with the new user interface may be found here:
 https://preview.nationalmap.nicta.com.au
 
-Please keep in mind that this is a work in progress and _it will have bugs_.
+Please keep in mind that this is a work in progress and _it will have bugs_.  Please report bugs by [filing issues on GitHub](https://github.com/NICTA/nationalmap/issues/new) or by clicking the `Give feedback` inside NationalMap.
 
 ## Known Problems
 
