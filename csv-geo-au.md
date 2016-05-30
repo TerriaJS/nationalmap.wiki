@@ -93,7 +93,7 @@ These field names generally match those used by the ABS. In addition, we define:
 
 In addition, we define field names for matching on names (eg `sa4_name_2011`). 
 
-Please note that ***there is currently no support for matching any ASGS regions by name***.
+Please note that ***there is currently no support for matching any ASGS regions other than LGA by name***.
 
 
 ### [State/Territory](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/07361C81F0DA2584CA257801000C6500?opendocument) (STE)
