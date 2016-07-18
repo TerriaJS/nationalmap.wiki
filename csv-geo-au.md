@@ -206,7 +206,7 @@ ABS approximations of electoral districts.
 Name or code | Field with year | Field without year | Synonym
 ---|---|---|---
 3 digit code *(1-digit state code + 2, e.g. "402")*  |`ced_code_2011`|`ced_code`|`ced`
-Name *(eg "Barker")*    |`ced_code_2011`|`ced_name`
+Name *(eg "Barker")*    |`ced_name_2011`|`ced_name`
 
 
 #### [State Electoral Division](http://www.abs.gov.au/AUSSTATS/abs@.nsf/Previousproducts/94496C7EA68A1522CA2578D40012CFB8?opendocument)
