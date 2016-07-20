@@ -1,4 +1,4 @@
-##  csv-geo-au 1.3
+##  csv-geo-au 1.4
 
 **csv-geo-au** is a specification for publishing **point** or **region-mapped** Australian geospatial data in CSV format to data.gov.au and other open data portals. Datasets in this format are supported by [TerriaJS](https://github.com/terriajs/terriajs) (and hence the [National Map](http://nationalmap.gov.au/)) and are intended to be as reusable as possible. A `State` column in a CSV file with a resource format of `csv-geo-au` can unambiguously be understood to refer to an Australian state, for example.
 
@@ -208,6 +208,15 @@ Name or code | Field with year | Field without year | Synonym
 3 digit code *(1-digit state code + 2, e.g. "402")*  |`ced_code_2011`|`ced_code`|`ced`
 Name *(eg "Barker")*    |`ced_name_2011`|`ced_name`
 
+To explicitly map against actual AEC boundaries instead of ABS approximations:
+
+Name or code | Field with year | Field without year | Synonym
+---|---|---|---
+3 digit code *(1-digit state code + 2, e.g. "402")*  |`ced_aec_code_2011c`|`ced_aec_code`|`ced_aec`
+Name *(eg "Barker")*    |`ced_aec_name_2011`|`ced_aec_name`
+
+**Note: the year here is the year of the AEC release, not ASGS.**
+
 
 #### [State Electoral Division](http://www.abs.gov.au/AUSSTATS/abs@.nsf/Previousproducts/94496C7EA68A1522CA2578D40012CFB8?opendocument)
 
@@ -217,6 +226,15 @@ Name or code | Field with year | Field without year | Synonym
 ---|---|---|---
 5 digit code *(1-digit state code + 4, e.g. "20106")*  |`sed_code_2011`|`sed_code`|`sed`
 Name *(eg "Albert Park (Southern Metropolitan)")*    |`sed_name_2011`|`sed_name`
+
+To explicitly map against actual AEC boundaries instead of ABS approximations:
+
+Name or code | Field with year | Field without year | Synonym
+---|---|---|---
+5 digit code *(1-digit state code + 4, e.g. "20106")*  |`sed_aec_code_2011`|`sed_aec_code`|`sed_aec`
+Name *(eg "Albert Park (Southern Metropolitan)")*    |`sed_aec_name_2011`|`sed_aec_name`
+
+**Note: the year here is the year of the AEC release, not ASGS.**
 
 #### [State Suburbs](http://www.abs.gov.au/AUSSTATS/abs@.nsf/Previousproducts/2C6132C0B332C336CA2578D40012CF76)
 
