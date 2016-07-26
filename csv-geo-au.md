@@ -212,7 +212,7 @@ To explicitly map against actual AEC boundaries instead of ABS approximations:
 
 Name or code | Field with year | Field without year | Synonym
 ---|---|---|---
-3 digit code *(1-digit state code + 2, e.g. "402")*  |`ced_aec_code_2011c`|`ced_aec_code`|`ced_aec`
+3 digit code *(1-digit state code + 2, e.g. "402")*  |`ced_aec_code_2011`|`ced_aec_code`|`ced_aec`
 Name *(eg "Barker")*    |`ced_aec_name_2011`|`ced_aec_name`
 
 **Note: the year here is the year of the AEC release, not ASGS.**
