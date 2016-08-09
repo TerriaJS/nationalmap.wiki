@@ -61,4 +61,6 @@ This step is only necessary if the catalogue changed since last release.
 
 * Push the tags you previously created for NationalMap and NorthernAustralia to GitHub.  `git push origin 2016-08-08` in each directory.
 * Get the SHA256 sum of the release package: `sha256sum deploy/packages/nationalmap-2016-08-08.tar.gz`
-* Prepare an email to GA.  Use previous emails as a template.  In the email, the URL of the release package will be `https://staging.nationalmap.nicta.com.au/<SHA256SUM>/nationalmap-2016-08-08.tar.gz`.
+* Prepare an email to GA.  Use previous emails as a template.
+  * If there are any changes to the deployment (e.g. the `user-data` file), don't forget to include details in the email and to attach the file as well.  Usually there aren't any changes.
+  * The URL of the release package will be `https://staging.nationalmap.nicta.com.au/<SHA256SUM>/nationalmap-2016-08-08.tar.gz`.
