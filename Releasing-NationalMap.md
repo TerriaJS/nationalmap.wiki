@@ -52,4 +52,13 @@ This step is only necessary if the catalogue changed since last release.
 
 ### Deploy a CloudFormation stack
 
-* Back in the `nationalmap` directory, run `npm run deploy`.
+* Back in the `nationalmap` directory, run `npm run deploy`.  This will take awhile.
+* Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console.
+* Visit the new site at `https://nationalmap-2016-08-08.nationalmap.nicta.com.au` where `2016-08-08` is the name of the tag you created above.  Verify everything works.
+* Point `staging.nationalmap.nicta.com.au` at the new stack using the AWS Route53 UI.
+
+### Send the release to Geoscience Australia
+
+* Push the tags you previously created for NationalMap and NorthernAustralia to GitHub.  `git push origin 2016-08-08` in each directory.
+* Get the SHA256 sum of the release package: `sha256sum deploy/packages/nationalmap-2016-08-08.tar.gz`
+* Prepare an email to GA.  Use previous emails as a template.  In the email, the URL of the release package will be `https://staging.nationalmap.nicta.com.au/<SHA256SUM>/nationalmap-2016-08-08.tar.gz`.
