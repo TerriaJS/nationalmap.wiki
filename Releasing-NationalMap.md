@@ -10,7 +10,7 @@ You need:
 
 NationalMap releases should always use an official version of TerriaJS released on npm.  To publish a new version of TerriaJS to npm, you'll need to be listed as a collaborator [here](https://www.npmjs.com/package/terriajs).  Existing collaborators can add new ones.  Then:
 
-* Checkout and pull master.
+* Checkout and pull the master branch of `terriajs`, run `npm install` if necessary.
 * Bump the version number in `package.json`.  Follow [semver](http://semver.org/).
 * Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
 * Commit and push your changes.  Directly to master is fine.
@@ -20,6 +20,36 @@ NationalMap releases should always use an official version of TerriaJS released 
 
 The above will publish a new version to npm and also tag that version on GitHub.
 
-## Prepare NationalMap on GitHub
+## Publish the latest catalogue to S3
+
+This step is only necessary if the catalogue changed since last release.
+
+* Checkout and pull the master branch of [NationalMap-Catalog](https://github.com/TerriaJS/NationalMap-Catalog), run `npm install` if ncessary.
+* Run `gulp`.  If there any changes in your working directory afterward, inspect them (usually it will just be a new LGA being added or something like that) and then commit and push them.
+* Update/verify `CHANGES.md`.
+* Tag the catalogue release: `git tag -a 2016-08-08 -m '2016-08-08 release'`
+* Push the tag: `git push origin 2016-08-08`
+* Copy the catalogue to S3 by running `./publish.sh 2016-08-08` where `2016-08-08` is today's date.  If, for some reason, you already have a deployed instance of NationalMap file named after today's date, add `b` to end of it or something like that.
+
+## Prepare NationalMap
 
 * Update `package.json` to refer to the new version of TerriaJS that you published above.  Verify that both NationalMap and TerriaJS use the same version of terriajs-cesium and react.  Usually you'll update NationalMap to match TerriaJS.
+* Update `CHANGES.md`.  Include relevant changes from both `terriajs` and `NationalMap-Catalog`.
+* If you published a new catalogue to S3, do the following:
+  * Copy the existing private client config file from S3: `aws s3 --profile nationalmap cp <packagejson.config.awsS3ClientConfigOverridePath> ./wwwroot/privateconfig.json` where `<packagejson.config.awsS3ClientConfigOverridePath>` is the value of the `awsS3ClientConfigOverridePath` config property in `package.json`.
+  * Edit `wwwroot/privateconfig.json` with HTTP path to the new catalog file on S3.  Don't forget to include the `/proxy/_60s/` bit on the front.  You can probably just change the date on the end.
+  * Copy the new client config to S3: `aws s3 --profile nationalmap cp ./wwwroot/privateconfig.json s3://nationalmap-apps/nationalmap/privateclientconfig-2016-08-08.json` where `2016-08-08` is today's date.
+  * Change the `awsS3ClientConfigOverridePath` property in `package.json` to the new path above.
+  * `rm wwwroot/privateconfig.json`
+* Commit and push your changes (directly to master is fine).  Verify that your working directory is clean.
+* Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
+
+### Prepare Northern Australia Map
+
+* Clone/pull the master branch of [NorthernAustralia](https://github.com/TerriaJS/NorthernAustralia) into a `NorthernAustralia` directory parallel to your NationalMap directory.  For example, if NationalMap is in `~/github/nationalmap` then NorthernAustralia should be in `~/github/NorthernAustralia`.
+* Currently, because NorthernAustralia is on the old UI, no changes generally need to be made.  But if any changes need to be merged from NationalMap or elsewhere, this is the time to do it and then commit and push them.
+* Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
+
+### Deploy a CloudFormation stack
+
+* Back in the `nationalmap` directory, run `npm run deploy`.
