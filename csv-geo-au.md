@@ -150,6 +150,12 @@ Name or code |  Field with year | Field without year| Synonym
 4-digit code *(non-hierarchical, eg 5009)*       |`sua_code_2011` |`sua_code`|`sua`
 Name *(eg "Warragul - Drouin")*         |`sua_name_2011`| `sua_name`
 
+### Australia as a whole (AUS)
+
+Name or code | Field without year | Synonyms
+---|---|---|---
+1 digit code (0=Australia) |`aus_code`  |`aus`
+
 ### ABS structures in the ASGS that are not currently supported by TerriaJS
 
 *Note: As of June 2015, no decisions have been made about future support of these structures.*
