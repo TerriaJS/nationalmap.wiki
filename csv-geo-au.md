@@ -63,11 +63,11 @@ EITHER a latitude/longitude pair, OR one or more region fields should be provide
 To encode individual points with a latitude and longitude, two fields are required. Each MUST be a number in decimal degrees. Numbers SHOULD NOT be enclosed in double quotes.
 
 ##### Recommended field names
-* `Lat`, `Lon` *[the only format currently supported by TerriaJS]*
+* `Lat`, `Lon`
 
 ##### Accepted field names
-* `Latitude`, `Longitude`; *[not currently supported by TerriaJS]*
-* `Lat`, `Lng`  *[not currently supported by TerriaJS]*
+* `Latitude`, `Longitude`;
+* `Lat`, `Lng`, `Long`
 
 ##### Discouraged
 * `x`, `y`; 
