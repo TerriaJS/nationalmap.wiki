@@ -107,7 +107,7 @@ Full name (New South Wales)   |`ste_name_2011`| `ste_name`|`state`
 
 #### [Statistical area 1](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/7CAFD05E79EB6F81CA257801000C64CD?opendocument) (SA1)
 
-*Note: Not currently supported by TerriaJS for performance reasons. The use of "maincode" here follows the ABS' convention.*
+*Note: The use of "maincode" here follows the ABS' convention.*
 
 Name or code | Field with year | Field without year | Synonym
 ---|---|---|---
