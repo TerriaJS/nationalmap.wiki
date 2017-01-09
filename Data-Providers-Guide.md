@@ -41,9 +41,9 @@ There are three main paths for getting a data set on to the NationalMap:
 
 * Add the data set to [data.gov.au](http://data.gov.au), following conventions defined [below](#adding-a-data-set-via-datagovau).  Such data sets will appear on the NationalMap in the Data.gov.au section of the Data Catalogue.
 * Follow a process specific to each state or territory, described [below](#adding-a-data-set-to-a-state-or-territory-group), to add the data set to a state or territory group in the Data Catalogue.
-* Request that the data set be added somewhere else in the Data Catalogue, such as to the curated National Data Sets section or as a new top-level group, using the process described [below](#adding-a-data-set-to-national-data-sets-or-elsewhere).  The [Department of Communications](mailto:nationalmap@communications.gov.au) has final authority over the organization and contents of the Data Catalogue.
+* Request that the data set be added somewhere else in the Data Catalogue, such as to the curated National Data Sets section or as a new top-level group, using the process described [below](#adding-a-data-set-to-national-data-sets-or-elsewhere).  The [Department of the Prime Minister and Cabinet](mailto:data@pmc.gov.au) has final authority over the organization and contents of the Data Catalogue.
 
-Whichever path you choose, the first step is try your data set in NationalMap and verify that it works well.  NationalMap makes it easy in most cases to try out new data sets without any involvement from the Department of Communications or the NationalMap administrators.
+Whichever path you choose, the first step is try your data set in NationalMap and verify that it works well.  NationalMap makes it easy in most cases to try out new data sets without any involvement from the Department of the Prime Minister and Cabinet or the NationalMap administrators.
 
 ## Trying your data set in NationalMap
 
@@ -76,7 +76,7 @@ In addition to web services, data sets can be added to NationalMap as individual
 * [Keyhole Markup Language (KML), including KMZ](http://www.opengeospatial.org/standards/kml/)
 * [GeoJSON](https://github.com/TerriaJS/terriajs/wiki/GeoJSON)
 * [Cesium Language (CZML)](https://github.com/AnalyticalGraphicsInc/cesium/wiki/CZML-Guide)
-* [Comma-Separated Values (CSV)](https://github.com/NICTA/nationalmap/wiki/csv-geo-au)
+* [Comma-Separated Values (CSV)](https://github.com/TerriaJS/nationalmap/wiki/csv-geo-au)
 * GPS Exchange Format (GPX)
 * [Others](https://github.com/TerriaJS/terriajs/wiki/Format-Conversion-Service) such as Esri Shapefiles
 
@@ -113,7 +113,7 @@ Then, reload the page and try adding your data set again.  A message in the cons
 
 By far the most common problem when attempting to add data to NationalMap is a CORS failure.  See [below](#cross-origin-resource-sharing-cors) for information about CORS.
 
-If you're stuck, contact nationalmap@communications.gov.au for assistance.
+If you're stuck, contact data@pmc.gov.au for assistance.
 
 ## Cross-origin resource sharing (CORS)
 
@@ -129,7 +129,7 @@ Instructions for configuring a large variety of web servers to include this head
 
 Including this header in the response is safe and desirable for all requests for public resources.  You can learn more about CORS from the [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS).
 
-If you are, for some reason, unable to enable CORS access to your data set, it is possible to use the NationalMap proxy to bypass web browser CORS restrictions.  The way it works is that the web browser (client) makes a request to NationalMap's proxy service, which runs on the same domain as NationalMap itself, and then the NationalMap server makes a request to your data set's server on the client's behalf.  This process will happen automatically and transparently when your server is on the "whitelist" of servers that the NationalMap proxy is willing to proxy for.  `*.gov.au` is already on the list.  If you need to add another server to the list, please contact nationalmap@communications.gov.au.
+If you are, for some reason, unable to enable CORS access to your data set, it is possible to use the NationalMap proxy to bypass web browser CORS restrictions.  The way it works is that the web browser (client) makes a request to NationalMap's proxy service, which runs on the same domain as NationalMap itself, and then the NationalMap server makes a request to your data set's server on the client's behalf.  This process will happen automatically and transparently when your server is on the "whitelist" of servers that the NationalMap proxy is willing to proxy for.  `*.gov.au` is already on the list.  If you need to add another server to the list, please contact data@pmc.gov.au.
 
 ## Performance
 
@@ -167,11 +167,11 @@ If the `wms_layer` property does not exist, and the layer cannot be deduced from
 
 `Format=csv-geo-au`
 
-The URL should be a link to the actual CSV file.  Any resource with this format will appear in the NationalMap catalogue.  Please ensure that that CSV file conforms to the [csv-geo-au](https://github.com/NICTA/nationalmap/wiki/csv-geo-au) standard.
+The URL should be a link to the actual CSV file.  Any resource with this format will appear in the NationalMap catalogue.  Please ensure that that CSV file conforms to the [csv-geo-au](https://github.com/TerriaJS/nationalmap/wiki/csv-geo-au) standard.
 
 ## Adding a data set to a state or territory group
 
-The following describe how the state and territory groups in the Data Catalogue are populated.  In many cases, it is possible to add or change data sets at the state level without any Department Of Communications involvement, for example by adding a new data set to the state's CKAN server.  To request changes to how a state or territory group is populated overall, please contact nationalmap@communications.gov.au.
+The following describe how the state and territory groups in the Data Catalogue are populated.  In many cases, it is possible to add or change data sets at the state level without any Department Of the Prime Minister and Cabinet involvement, for example by adding a new data set to the state's CKAN server.  To request changes to how a state or territory group is populated overall, please contact data@pmc.gov.au.
 
 Please also remember that it can take up to 24 hours for a new data set added to a state data server to appear in NationalMap.
 
@@ -209,4 +209,4 @@ The West Australian section provides access to servers that are part of [SLIP](h
 
 ## Adding a data set to National Data Sets or elsewhere
 
-The Department of Communications maintains editorial control over the overall structure of the Data Catalogue, including the curated National Data Sets.  If you would like to add your data set to National Data Sets or elsewhere, please ensure that the data set works well in NationalMap by testing it as described above, and then contact nationalmap@communications.gov.au with your proposal.
+The Department Of the Prime Minister and Cabinet maintains editorial control over the overall structure of the Data Catalogue, including the curated National Data Sets.  If you would like to add your data set to National Data Sets or elsewhere, please ensure that the data set works well in NationalMap by testing it as described above, and then contact data@pmc.gov.au with your proposal.
