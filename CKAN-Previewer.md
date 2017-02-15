@@ -1,1 +1,1 @@
-This content has been migrated to the [TerriaJS documentation](https://github.com/TerriaJS/terriajs/tree/master/Documentation).
+This content has been migrated to the [TerriaJS documentation](http://terria.io/Documentation/guide/deploying/using-as-a-ckan-previewer/).
