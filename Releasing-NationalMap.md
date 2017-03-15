@@ -16,6 +16,7 @@ NationalMap releases should always use an official version of TerriaJS released 
 * Commit and push your changes.  Directly to master is fine.
 * `rm -rf wwwroot/build`
 * Make sure you don't have any changes in your working directory.
+* `gulp lint docs release`
 * `npm publish`
 
 The above will publish a new version to npm and also tag that version on GitHub.
