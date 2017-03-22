@@ -99,7 +99,7 @@ Please note that ***there is currently no support for matching any ASGS regions 
 ### [State/Territory](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/07361C81F0DA2584CA257801000C6500?opendocument) (STE)
 
 Name or code | Field with year | Field without year | Synonyms
----|---|---|---|---
+---|---|---|---
 Full name (New South Wales)   |`ste_name_2011`| `ste_name`|`state`
 1 digit code (3=Queensland) |`ste_code_2011`  |`ste_code` |`ste`
 
@@ -153,7 +153,7 @@ Name *(eg "Warragul - Drouin")*         |`sua_name_2011`| `sua_name`
 ### Australia as a whole (AUS)
 
 Name or code | Field without year | Synonyms
----|---|---|---
+---|---|---
 1 digit code (0=Australia) |`aus_code`  |`aus`
 
 ### ABS structures in the ASGS that are not currently supported by TerriaJS
@@ -161,7 +161,7 @@ Name or code | Field without year | Synonyms
 *Note: As of June 2015, no decisions have been made about future support of these structures.*
 
 Structure | Name or code | With year | Without year | Synonym
----|---|---|---|---|---
+---|---|---|---|---
 [Mesh block](http://www.abs.gov.au/ausstats/abs@.nsf/0/A53A152BBF2992EBCA257801000C64BE?opendocument) | 11 digit code | `mb_code_2011` | `mb_code`| `mb`
 [Section of state](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/3353FBEF62DC7586CA257A9800139A0B?opendocument) | 2 digit code | `sos_code_2011` | `sos_code` | `sos`
 [Section of state range](http://www.abs.gov.au/ausstats/abs@.nsf/Latestproducts/939141C8833A30C6CA257A9800139A20?opendocument) | 3-digit code | `sosr_code_2011` | `sosr_code` | `sosr`
@@ -255,7 +255,7 @@ The field name `suburb` is currently treated as a synonym for `ssc` but may chan
 
 ### Non-ABS structures in the ASGS that are not supported by TerriaJS
 Structure | Name or code | With year | Without year | Without year (Synonym)
----|---|---|---|---|---
+---|---|---|---|---
 [Australian Drainage Divisions](http://www.abs.gov.au/ausstats/abs@.nsf/0/EC3F333AD6AC80B3CA2578D40012CFDA?opendocument) | 3 character code: `D__` | `add_code_2011` | `add_code`
 [Natural Resource Management Regions](http://www.abs.gov.au/ausstats/abs@.nsf/0/EA3811589050F62ACA2578D40012CFFE?opendocument) | 3-digit code | `nrmr_code_2011` | `nrmr_code` | `nrmr`
 [Tourism Regions](http://www.abs.gov.au/ausstats/abs@.nsf/0/FA98FE427F88B97FCA2578D40012D01C?opendocument) | 5 character code: `_R___` | `tr_code_2011` | `tr_code` | `tr`
@@ -263,7 +263,7 @@ Structure | Name or code | With year | Without year | Without year (Synonym)
 ### Country boundaries
 
 Name or code | Field | Synonyms
----|---|---|---|---
+---|---|---
 Two letter country code ([ISO 3166-1 Alpha 2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2))<br/>*(eg AU)* | `cnt2` | `iso2`
 Three letter country code ([ISO 3166-1 Alpha 3](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-3))<br/>*(eg AUS)* | `cnt3` | `iso3`
 
