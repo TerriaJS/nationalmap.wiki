@@ -34,7 +34,7 @@ This step is only necessary if the catalogue changed since last release.
 
 ## Prepare NationalMap
 
-* Update `package.json` to refer to the new version of TerriaJS that you published above.  Verify that both NationalMap and TerriaJS use the same version of terriajs-cesium and react.  Usually you'll update NationalMap to match TerriaJS.
+* Update `package.json` to refer to the new version of TerriaJS that you published above.  Verify that both NationalMap and TerriaJS use the same version of terriajs-cesium and react.  Usually you'll update NationalMap to match TerriaJS.  You can automate this by running `gulp sync-terriajs-dependencies`.
 * Update `CHANGES.md`.  Include relevant changes from both `terriajs` and `NationalMap-Catalog`.
 * If you published a new catalogue to S3, do the following:
   * Copy the existing private client config file from S3: `aws s3 --profile nationalmap cp <packagejson.config.awsS3ClientConfigOverridePath> ./wwwroot/privateconfig.json` where `<packagejson.config.awsS3ClientConfigOverridePath>` is the value of the `awsS3ClientConfigOverridePath` config property in `package.json`.
