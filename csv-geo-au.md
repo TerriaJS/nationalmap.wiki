@@ -253,7 +253,7 @@ Name *(eg "Abbotsford (NSW)")*                         |`ssc_name_2011`|`ssc_nam
 
 The field name `suburb` is currently treated as a synonym for `ssc` but may change.
 
-### Non-ABS structures in the ASGS that are not supported by TerriaJS
+### Non-ABS structures in the ASGS that are supported by TerriaJS
 Structure | Name or code | With year | Without year | Without year (Synonym)
 ---|---|---|---|---
 [Australian Drainage Divisions](http://www.abs.gov.au/ausstats/abs@.nsf/0/EC3F333AD6AC80B3CA2578D40012CFDA?opendocument) | 3 character code: `D__` | `add_code_2011` | `add_code`
