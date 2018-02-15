@@ -36,19 +36,21 @@ This step is only necessary if the catalogue changed since last release.
 
 * Update `package.json` to refer to the new version of TerriaJS that you published above.  Verify that both NationalMap and TerriaJS use the same version of terriajs-cesium and react.  Usually you'll update NationalMap to match TerriaJS.  You can automate this by running `gulp sync-terriajs-dependencies`.
 * Update `CHANGES.md`.  Include relevant changes from both `terriajs` and `NationalMap-Catalog`.
-* If you published a new catalogue to S3, do the following:
-  * Copy the existing private client config file from S3: `aws s3 --profile nationalmap cp <packagejson.config.awsS3ClientConfigOverridePath> ./wwwroot/privateconfig.json` where `<packagejson.config.awsS3ClientConfigOverridePath>` is the value of the `awsS3ClientConfigOverridePath` config property in `package.json`.
-  * Edit `wwwroot/privateconfig.json` with HTTP path to the new catalog file on S3.  Don't forget to include the `/proxy/_60s/` bit on the front.  You can probably just change the date on the end.
-  * Copy the new client config to S3: `aws s3 --profile nationalmap cp ./wwwroot/privateconfig.json s3://nationalmap-apps/nationalmap/privateclientconfig-2016-08-08.json` where `2016-08-08` is today's date.
-  * Change the `awsS3ClientConfigOverridePath` property in `package.json` to the new path above.
-  * `rm wwwroot/privateconfig.json`
+* Copy the existing private client config file from S3: `aws s3 --profile nationalmap cp <packagejson.config.awsS3ClientConfigOverridePath> ./wwwroot/privateconfig.json` where `<packagejson.config.awsS3ClientConfigOverridePath>` is the value of the `awsS3ClientConfigOverridePath` config property in `package.json`.
+* Edit `wwwroot/privateconfig.json` with HTTP path to the new catalog file on S3.  Don't forget to include the `/proxy/_60s/` bit on the front.  You can probably just change the date on the end.
+* Copy the new client config to S3: `aws s3 --profile nationalmap cp ./wwwroot/privateconfig.json s3://nationalmap-apps/nationalmap/privateclientconfig-2016-08-08.json` where `2016-08-08` is today's date.
+* Change the `awsS3ClientConfigOverridePath` property in `package.json` to the new path above.
+* `rm wwwroot/privateconfig.json`
 * Commit and push your changes (directly to master is fine).  Verify that your working directory is clean.
 * Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
 
 ### Prepare Northern Australia Map
 
 * Clone/pull the master branch of [NorthernAustralia](https://github.com/TerriaJS/NorthernAustralia) into a `NorthernAustralia` directory parallel to your NationalMap directory.  For example, if NationalMap is in `~/github/nationalmap` then NorthernAustralia should be in `~/github/NorthernAustralia`.
-* Currently, because NorthernAustralia is on the old UI, no changes generally need to be made.  But if any changes need to be merged from NationalMap or elsewhere, this is the time to do it and then commit and push them.
+* Merge the latest changes from NationalMap into Northern Australia Map. Commit and push these changes.
+* Build the catalog with `gulp build-catalog`.
+* Publish the new catalog to S3: `gzip --keep wwwroot/init/nainvest.json && aws s3 --profile nationalmap cp --content-encoding gzip --content-type "application/json" wwwroot/init/nainvest.json.gz s3://static.nationalmap.nicta.com.au/northernaustralia/init/2016-08-08.json && rm wwwroot/init/nainvest.json.gz`. Replace `2016-08-08` with today's date.
+* Edit `wwwroot/config.json` to refer to the catalog file published above. Generally you will only need to change the date in `initializationUrls`. Commit and push this change.
 * Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
 
 ### Deploy a CloudFormation stack
