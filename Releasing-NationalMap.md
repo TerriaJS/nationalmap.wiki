@@ -18,6 +18,7 @@ NationalMap releases should always use an official version of TerriaJS released 
 * Make sure you don't have any changes in your working directory.
 * `gulp lint docs release`
 * `npm publish`
+* Publish the updated documentation to terria.io: `npm run publish-doc`
 
 The above will publish a new version to npm and also tag that version on GitHub.
 
