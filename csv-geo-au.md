@@ -196,7 +196,7 @@ Name or code | Field with year | Field without year | Synonym
 [5 digit code](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011) *(eg "31000")* |`lga_code_2014`|`lga_code`|`lga`
 Name *(eg "Brisbane")* |`lga_name_2014`|`lga_name`|`adm2` (see note)
 
-Complete lists of 5 codes are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
+Complete lists of 5-digit codes are available [here](http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1270.0.55.003July%202011).
 
 #### Using name fields
 
