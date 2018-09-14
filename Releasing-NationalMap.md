@@ -58,7 +58,7 @@ This step is only necessary if the catalogue changed since last release.
 
 * Back in the `nationalmap` directory, run `npm run deploy`.  This will take awhile.
 * Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console.
-* Visit the new site at `https://nationalmap-2016-08-08.nationalmap.nicta.com.au` where `2016-08-08` is the name of the tag you created above.  Verify everything works.
+* Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Verify everything works.
 * Point `staging.nationalmap.nicta.com.au` at the new stack using the AWS Route53 UI.
 * Remove the old staging CloudFormation stack.
 
@@ -68,4 +68,4 @@ This step is only necessary if the catalogue changed since last release.
 * Get the SHA256 sum of the release package: `sha256sum deploy/packages/nationalmap-2016-08-08.tar.gz`. On a Mac, use `shasum -a 256 deploy/packages/nationalmap-2016-08-08.tar.gz`.
 * Prepare an email to GA.  Use previous emails as a template.
   * If there are any changes to the deployment (e.g. the `user-data` file), don't forget to include details in the email and to attach the file as well.  Usually there aren't any changes.
-  * The URL of the release package will be `https://staging.nationalmap.nicta.com.au/<SHA256SUM>/nationalmap-2016-08-08.tar.gz`.
+  * The URL of the release package will be `https://staging.nm.terria.io/<SHA256SUM>/nationalmap-2016-08-08.tar.gz`.
