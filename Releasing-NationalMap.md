@@ -59,7 +59,7 @@ This step is only necessary if the catalogue changed since last release.
 * Back in the `nationalmap` directory, run `npm run deploy`.  This will take awhile.
 * Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console.
 * Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Verify everything works.
-* Point `staging.nationalmap.nicta.com.au` at the new stack using the AWS Route53 UI.
+* Point `staging.nm.terria.io` at the new stack using the AWS Route53 UI.
 * Remove the old staging CloudFormation stack.
 
 ### Send the release to Geoscience Australia
