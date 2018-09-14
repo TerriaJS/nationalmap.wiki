@@ -47,8 +47,9 @@ This step is only necessary if the catalogue changed since last release.
 
 ### Prepare Northern Australia Map
 
-* Clone/pull the master branch of [NorthernAustralia](https://github.com/TerriaJS/NorthernAustralia) into a `NorthernAustralia` directory parallel to your NationalMap directory.  For example, if NationalMap is in `~/github/nationalmap` then NorthernAustralia should be in `~/github/NorthernAustralia`.
+* Clone/pull the master branch of [NorthernAustralia](https://github.com/TerriaJS/NorthernAustralia).
 * Merge the latest changes from NationalMap into Northern Australia Map. Commit and push these changes.
+* Remove and reinstall your `node_modules`: `rm -rf node_modules && npm install`. If you don't do this, you risk pulling in an old version of the NationalMap catalog when building the Northern Australia map catalog.
 * Build the catalog with `gulp build-catalog`.
 * Publish the new catalog to S3: `gzip --keep wwwroot/init/northernaustralia.json && aws s3 --profile nationalmap cp --content-encoding gzip --content-type "application/json" wwwroot/init/northernaustralia.json.gz s3://static.nationalmap.nicta.com.au/northernaustralia/init/2016-08-08.json && rm wwwroot/init/northernaustralia.json.gz`. Replace `2016-08-08` with today's date.
 * Edit `wwwroot/config.json` to refer to the catalog file published above. Generally you will only need to change the date in `initializationUrls`. Commit and push this change.
