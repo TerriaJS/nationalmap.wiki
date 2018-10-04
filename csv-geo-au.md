@@ -303,7 +303,9 @@ These are included here to support standardisation and future support by TerriaJ
 
 ## Dates and times
 
-An optional `date` field MAY be used to indicate a date (and, optionally) time associated with a row. These formats of ISO8601 are acceptable:
+An optional `date` field MAY be used to indicate a date (and, optionally) time associated with a row. Similarly, `end_date`, `end date`, `end_time`, `end time` store when an event associated with a row ended; alternatively, a specific field may be selected via using `isEndDate` in `tableStyle.columns`. 
+
+These formats of ISO8601 are acceptable:
 
 Format|Example|Description
 ------|-------|-----------
