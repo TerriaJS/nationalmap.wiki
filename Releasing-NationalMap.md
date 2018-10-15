@@ -18,7 +18,7 @@ NationalMap releases should always use an official version of TerriaJS released 
 * Make sure you don't have any changes in your working directory.
 * `gulp lint docs release`
 * `npm publish`
-* Publish the updated documentation to terria.io: `npm run publish-doc`
+* Publish the updated documentation to terria.io: `npm run publish-doc`. This will totally break the docs because GitHub will start hosting them at terria.io/Documentation agains, instead of docs.terria.io. To fix this, go to the Settings for the TerriaJS/Documentation repo and under GitHub Pages -> Custom domain, enter `docs.terria.io` and click Save. We might be able to avoid this extra step by changing `npm run publish-doc` to write a CNAME file in the root of the repo, but I haven't tried it.
 
 The above will publish a new version to npm and also tag that version on GitHub.
 
