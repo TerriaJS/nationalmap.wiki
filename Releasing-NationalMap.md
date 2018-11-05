@@ -6,6 +6,10 @@ You need:
 * Access to the nationalmap account on AWS.
 * Appropriate AWS credentials configured in a `nationalmap` profile so that you can upload files to S3 and deploy a CloudFormation stack.
 
+If you are using macOS:
+
+* Install gnu-tar with `brew install gnu-tar`
+
 ## Release TerriaJS
 
 NationalMap releases should always use an official version of TerriaJS released on npm.  To publish a new version of TerriaJS to npm, you'll need to be listed as a collaborator [here](https://www.npmjs.com/package/terriajs).  Existing collaborators can add new ones.  Then:
