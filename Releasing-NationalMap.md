@@ -57,11 +57,11 @@ This step is only necessary if the catalogue changed since last release.
 * Build the catalog with `gulp build-catalog`.
 * Publish the new catalog to S3: `gzip --keep wwwroot/init/northernaustralia.json && aws s3 --profile nationalmap cp --content-encoding gzip --content-type "application/json" wwwroot/init/northernaustralia.json.gz s3://static.nationalmap.nicta.com.au/northernaustralia/init/2016-08-08.json && rm wwwroot/init/northernaustralia.json.gz`. Replace `2016-08-08` with today's date.
 * Edit `wwwroot/config.json` to refer to the catalog file published above. Generally you will only need to change the date in `initializationUrls`. Commit and push this change.
-* Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
+* Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`. (The most recent annotated tag is used as the subdomain name).  Do not push the tag yet, in case something goes wrong and you need to tag a different commit and re-release.
 
 ### Deploy a CloudFormation stack
 
-* Back in the `nationalmap` directory, run `npm run deploy`.  This will take awhile.
+* Back in the `nationalmap` directory, run `npm run deploy`.  This will do a full rebuild, then build a CloudFormation stack and upload. It will take awhile. You will need your MFA device.
 * Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console.
 * Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Verify everything works.
 * Point `staging.nm.terria.io` at the new stack using the AWS Route53 UI.
