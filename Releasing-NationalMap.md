@@ -50,7 +50,7 @@ This step is only necessary if the catalogue changed since last release.
 * Commit and push your changes (directly to master is fine).  Verify that your working directory is clean.
 * Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
 
-### Prepare Northern Australia Map
+### Prepare Investor Map (formerly Northern Australia Map)
 
 * Clone/pull the master branch of [NorthernAustralia](https://github.com/TerriaJS/NorthernAustralia).
 * Merge the latest changes from NationalMap into Northern Australia Map. Commit and push these changes.
