@@ -1,4 +1,8 @@
-Here is the process that we use at Data61 to release a new version of NationalMap to Geoscience Australia.
+Here is the process that we use at Data61 to release a new version of NationalMap or Investor Map to Geoscience Australia.
+
+* Steps marked "NM only" apply for NationalMap releases.
+* Steps marked "IM only" apply for Investor Map releases.
+* Steps marked "NM and IM" apply to both NationalMap and Investor Map releases.
 
 ## Configure your Amazon Web Services credentials
 
@@ -10,7 +14,7 @@ If you are using macOS:
 
 * Install gnu-tar with `brew install gnu-tar`
 
-## Release TerriaJS
+## Release TerriaJS (NM only)
 
 NationalMap releases should always use an official version of TerriaJS released on npm.  To publish a new version of TerriaJS to npm, you'll need to be listed as a collaborator [here](https://www.npmjs.com/package/terriajs).  Existing collaborators can add new ones.  Then:
 
@@ -26,7 +30,7 @@ NationalMap releases should always use an official version of TerriaJS released 
 
 The above will publish a new version to npm and also tag that version on GitHub.
 
-## Publish the latest catalogue to S3
+## Publish the latest catalogue to S3 (NM only)
 
 This step is only necessary if the catalogue changed since last release.
 
@@ -37,7 +41,7 @@ This step is only necessary if the catalogue changed since last release.
 * Push the tag: `git push origin 2016-08-08`
 * Copy the catalogue to S3 by running `./publish.sh 2016-08-08` where `2016-08-08` is today's date.  If, for some reason, you already have a deployed instance of NationalMap file named after today's date, add `b` to end of it or something like that.
 
-## Prepare NationalMap
+## Prepare NationalMap (NM only)
 
 * Update `package.json` to refer to the new version of TerriaJS that you published above.  Verify that both NationalMap and TerriaJS use the same version of terriajs-cesium and react.  Usually you'll update NationalMap to match TerriaJS.  You can automate this by running `gulp sync-terriajs-dependencies`.
 * Update `CHANGES.md`.  Include relevant changes from both `terriajs` and `NationalMap-Catalog`.
@@ -50,28 +54,70 @@ This step is only necessary if the catalogue changed since last release.
 * Commit and push your changes (directly to master is fine).  Verify that your working directory is clean.
 * Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
 
-### Prepare Investor Map (formerly Northern Australia Map)
+### Prepare Investor Map (formerly Northern Australia Map) (IM only)
 
-* Clone/pull the master branch of [Investor Map](https://github.com/TerriaJS/InvestorMap).
-* Merge the latest changes from NationalMap into Investor Map. Commit and push these changes.
-* Remove and reinstall your `node_modules`: `rm -rf node_modules && npm install`. If you don't do this, you risk pulling in an old version of the NationalMap catalog when building the Investor Map map catalog.
-* Build the catalog with `gulp build-catalog`.
-* Publish the new catalog to S3: `gzip --keep wwwroot/init/northernaustralia.json && aws s3 --profile nationalmap cp --content-encoding gzip --content-type "application/json" wwwroot/init/northernaustralia.json.gz s3://static.nationalmap.nicta.com.au/northernaustralia/init/2016-08-08.json && rm wwwroot/init/northernaustralia.json.gz`. Replace `2016-08-08` with today's date.
-* Edit `wwwroot/config.json` to refer to the catalog file published above. Generally you will only need to change the date in `initializationUrls`. Commit and push this change.
-* Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`. (The most recent annotated tag is used as the subdomain name).  Do not push the tag yet, in case something goes wrong and you need to tag a different commit and re-release.
+```bash
+# Clone/pull the master branch of [Investor Map](https://github.com/TerriaJS/InvestorMap).
 
-### Deploy a CloudFormation stack
+git clone https://github.com/TerriaJS/InvestorMap
+cd InvestorMap
 
-* Back in the `nationalmap` directory, run `npm run deploy`.  This will do a full rebuild, then build a CloudFormation stack and upload. It will take awhile. You will need your MFA device.
+# Merge the latest changes from NationalMap into Investor Map. Commit and push these changes.
+git remote add nm https://github.com/TerriaJS/NationalMap
+git fetch nm
+git merge nm/master
+
+# There may be merge conflicts, particularly in package.json. Resolve these by hand, generally
+# favouring HEAD (InvestorMap). 
+# Then `git add` the files.
+git commit
+git push -u origin master
+
+# Remove and reinstall your `node_modules`
+# If you don't do this, you risk pulling in an old version of the NationalMap catalog when building the Investor Map map catalog.
+rm -rf node_modules && npm install
+
+# Build the catalog
+gulp build-catalog
+
+#Publish the new catalog to S3. Update with today's date.
+DATE=2018-12-17
+gzip --keep wwwroot/init/investormap.json 
+aws s3 --profile nationalmap cp --content-encoding gzip --content-type "application/json" wwwroot/init/investormap.json.gz s3://static.nationalmap.nicta.com.au/investormap/init/${DATE}.json
+rm wwwroot/init/investormap.json.gz
+```
+
+* Edit `wwwroot/config.json` to refer to the catalog file published above. Generally you will only need to change the date in `initializationUrls`. 
+
+```bash
+# Commit and push this change.
+
+git add wwwroot/config.json
+git commit -m 'Update initialization URL'
+git push origin master
+
+# Tag the release. (The most recent annotated tag is used as the subdomain name)
+# Do not push the tag yet, in case something goes wrong and you need to tag a different commit and re-release.
+git tag -a ${DATE} -m "${DATE} release"
+```
+
+### Deploy a CloudFormation stack (NM and IM)
+
+* Run `npm run deploy`.  This will do a full rebuild, then build a CloudFormation stack and upload. It will take awhile. You will need your MFA device.
 * Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console.
-* Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Verify everything works.
-* Point `staging.nm.terria.io` at the new stack using the AWS Route53 UI.
-* Remove the old staging CloudFormation stack.
+* Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` or `https://investormap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Wait 10 minutes before trying. Verify everything works and you are happy to commit to this release.
+* Point `staging.nm.terria.io` or `inv-staging.nm.terria.io` at the new stack using the AWS Route53 UI.
+* Remove the previous staging CloudFormation stack.
 
-### Send the release to Geoscience Australia
+### Send the release to Geoscience Australia (NM and IM)
 
-* Push the tags you previously created for NationalMap and NorthernAustralia to GitHub.  `git push origin 2016-08-08` in each directory.
-* Get the SHA256 sum of the release package: `sha256sum deploy/packages/nationalmap-2016-08-08.tar.gz`. On a Mac, use `shasum -a 256 deploy/packages/nationalmap-2016-08-08.tar.gz`.
+* Push the tags you previously created to GitHub: 
+  * `git push origin ${DATE}`
+* Get the SHA256 sum of the release package: 
+  * Windows: `sha256sum deploy/packages/*.tar.gz`. 
+  * Mac: `shasum -a 256 deploy/packages/*.tar.gz`.
 * Prepare an email to GA.  Use previous emails as a template.
   * If there are any changes to the deployment (e.g. the `user-data` file), don't forget to include details in the email and to attach the file as well.  Usually there aren't any changes.
-  * The URL of the release package will be `https://staging.nm.terria.io/<SHA256SUM>/nationalmap-2016-08-08.tar.gz`.
+  * The URL of the release package will be:
+    * NM: `https://staging.nm.terria.io/<SHA256SUM>/nationalmap-<DATE>.tar.gz`
+    * IM: `https://inv-staging.nm.terria.io/<SHA256SUM>/investormap-<DATE>.tar.gz`
