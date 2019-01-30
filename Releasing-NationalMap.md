@@ -108,6 +108,10 @@ git tag -a ${DATE} -m "${DATE} release"
 * Run `npm run deploy`.  This will do a full rebuild, then build a CloudFormation stack and upload. It will take awhile. You will need your MFA device.
 * Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console (in the NationalMap role).
 * Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` or `https://investormap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Wait 10 minutes before trying. Verify everything works and you are happy to commit to this release.
+* If something is wrong: 
+  * delete the stack
+  * delete the local tag that you hadn't pushed yet
+  * go back and try again. :)
 * Point `staging.nm.terria.io` or `inv-staging.nm.terria.io` at the new stack using the AWS Route53 UI.
 * Remove the previous staging CloudFormation stack.
 
