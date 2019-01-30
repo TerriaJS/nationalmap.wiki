@@ -80,8 +80,9 @@ rm -rf node_modules && npm install
 # Build the catalog
 gulp build-catalog
 
-#Publish the new catalog to S3. Update with today's date.
-DATE=2018-12-17
+#Publish the new catalog to S3. Update with today's date, like 2018-12-17
+DATE=`date "+%Y-%m-%d"`
+echo $DATE
 gzip --keep wwwroot/init/investormap.json 
 aws s3 --profile nationalmap cp --content-encoding gzip --content-type "application/json" wwwroot/init/investormap.json.gz s3://static.nationalmap.nicta.com.au/investormap/init/${DATE}.json
 rm wwwroot/init/investormap.json.gz
