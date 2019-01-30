@@ -93,6 +93,7 @@ rm wwwroot/init/investormap.json.gz
 ```bash
 # Commit and push this change.
 
+git add wwwroot/init/investormap*.json
 git add wwwroot/config.json
 git commit -m 'Update initialization URL'
 git push origin master
