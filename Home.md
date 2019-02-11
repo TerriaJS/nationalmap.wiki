@@ -29,4 +29,4 @@ NationalMap, and other maps using TerriaJS, access data from many data custodian
 #### Developers working on National Map:
 
 * [[Testing]] procedures and test case coverage
-* [Releasing NationalMap](https://github.com/TerriaJS/nationalmap/wiki/Releasing-NationalMap) - Our process for releasing NationalMap to Geoscience Australia for deployment.
+* [Releasing NationalMap and Investor Map](https://github.com/TerriaJS/nationalmap/wiki/Releasing-NationalMap-and-InvestorMap) - Our process for releasing NationalMap and Investor Map to Geoscience Australia for deployment.
