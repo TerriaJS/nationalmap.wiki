@@ -57,10 +57,10 @@ This step is only necessary if the catalogue changed since last release.
 ### Prepare Investor Map (formerly Northern Australia Map) (IM only)
 
 ```bash
-# Clone/pull the master branch of [Investor Map](https://github.com/TerriaJS/InvestorMap).
-
 git clone https://github.com/TerriaJS/InvestorMap
 cd InvestorMap
+
+# Manual steps if it has been more than a week or two since the last release:
 
 # Merge the latest changes from NationalMap into Investor Map. Commit and push these changes.
 git remote add nm https://github.com/TerriaJS/NationalMap
@@ -73,10 +73,21 @@ git merge nm/master
 git commit
 git push -u origin master
 
-# Remove and reinstall your `node_modules`
-# If you don't do this, you risk pulling in an old version of the NationalMap catalog when building the Investor Map map catalog.
-rm -rf node_modules && npm install
+# Make sure we have the latest catalog
+rm -rf node_modules/nationalmap-catalog && npm install
 
+```
+### Publish the Investor Map catalog (IM)
+
+#### Automatic method:
+
+```
+npm run release-catalog
+```
+
+#### Or manually:
+
+```
 # Build the catalog
 gulp build-catalog
 
@@ -105,7 +116,11 @@ git tag -a ${DATE} -m "${DATE} release"
 
 ### Deploy a CloudFormation stack (NM and IM)
 
-* Run `npm run deploy`.  This will do a full rebuild, then build a CloudFormation stack and upload. It will take awhile. You will need your MFA device.
+```bash
+# This will do a full rebuild, then build a CloudFormation stack and upload. It will take awhile. You will need your MFA device.
+npm run deploy
+```
+
 * Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console (in the NationalMap role).
 * Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` or `https://investormap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Wait 10 minutes before trying. Verify everything works and you are happy to commit to this release.
 * If something is wrong: 
