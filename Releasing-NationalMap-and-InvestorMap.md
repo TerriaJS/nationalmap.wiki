@@ -130,6 +130,10 @@ npm run deploy
 * Point `staging.nm.terria.io` or `inv-staging.nm.terria.io` at the new stack using the AWS Route53 UI.
 * Remove the previous staging CloudFormation stack.
 
+### Test Investor Map at /investormap/ (IM only)
+
+Test Investor Map at https://inv-staging.nm.terria.io/investormap/, especially for changes to help pages or token-enabled layers, to find any relative url issues that otherwise would only show up in GA's preprod environment.
+
 ### Send the release to Geoscience Australia (NM and IM)
 
 * Push the tags you previously created to GitHub: 
