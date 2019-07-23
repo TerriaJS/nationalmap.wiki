@@ -24,6 +24,7 @@ NationalMap releases should always use an official version of TerriaJS released 
 * Commit and push your changes.  Directly to master is fine.
 * `rm -rf wwwroot/build`
 * Make sure you don't have any changes in your working directory.
+* Install python dependencies for docs (`pip install -r doc/requirements.txt`) or activate your virtual environment with the dependencies installed.
 * `gulp lint docs release`
 * `npm publish`
 * Publish the updated documentation to terria.io: `npm run publish-doc`. Verify that the documentation at https://docs.terria.io still works. Note that it may take a few minutes for GitHub Pages to actually publish your update.
