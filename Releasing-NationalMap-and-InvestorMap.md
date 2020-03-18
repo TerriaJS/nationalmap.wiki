@@ -25,7 +25,7 @@ NationalMap releases should always use an official version of TerriaJS released 
 * `rm -rf wwwroot/build`
 * Make sure you don't have any changes in your working directory.
 * Install python dependencies for docs (`pip install -r doc/requirements.txt`) or activate your virtual environment with the dependencies installed.
-* `gulp lint docs release` (`gulp lint release` in mobx, docs are fiddly)
+* `gulp lint docs release` (`gulp lint release` in mobx, docs are fiddly and likely out of date for mobx)
 * `npm publish` (`npm publish --tag mobx` for mobx)
 * Publish the updated documentation to terria.io: `npm run publish-doc`. Verify that the documentation at https://docs.terria.io still works. Note that it may take a few minutes for GitHub Pages to actually publish your update.
 
