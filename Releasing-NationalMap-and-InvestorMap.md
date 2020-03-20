@@ -122,6 +122,12 @@ git tag -a ${DATE} -m "${DATE} release"
 npm run deploy
 ```
 
+In case of errors, try this
+```bash
+nvm use 10
+npm run deploy-without-reinstall
+```
+
 * Wait until both the CloudFormation is finished being created and the EC2 instance has finished initializing.  You can check this by logging into the AWS console (in the NationalMap role).
 * Visit the new site at `https://nationalmap-2016-08-08.nm.terria.io` or `https://investormap-2016-08-08.nm.terria.io` where `2016-08-08` is the name of the tag you created above.  Wait 10 minutes before trying. Verify everything works and you are happy to commit to this release.
 * If something is wrong: 
