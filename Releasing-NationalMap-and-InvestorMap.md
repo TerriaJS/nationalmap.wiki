@@ -144,7 +144,7 @@ Test Investor Map at https://inv-staging.nm.terria.io/investormap/, especially f
 ### Send the release to Geoscience Australia (NM and IM)
 
 * Push the tags you previously created to GitHub: 
-  * `git push origin ${DATE}`
+  * `git push origin ${DATE}` (Alternative: `git push origin <tag-name>`)
 * Get the SHA256 sum of the release package: 
   * Windows: `sha256sum deploy/packages/*.tar.gz`. 
   * Mac: `shasum -a 256 deploy/packages/*.tar.gz`.
