@@ -64,11 +64,11 @@ cd InvestorMap
 # Manual steps if it has been more than a week or two since the last release:
 
 # Merge the latest changes from NationalMap into Investor Map. Commit and push
-these changes.
+# these changes.
 # There may be merge conflicts, particularly in package.json.
-# Resolve these by hand, generally favouring HEAD (InvestorMap).
-# In addition to favouring HEAD, make sure any file removals are intended for
-# Investor Map - keeping in mind that IM has custom regionMapping definitions
+# Resolve these by hand, generally favouring HEAD (InvestorMap). Additionally,
+# ensure any file removals are intended for Investor Map - keeping in mind that
+# IM has custom regionMapping definitions
 git remote add nm https://github.com/TerriaJS/NationalMap
 git fetch nm
 git merge nm/master
