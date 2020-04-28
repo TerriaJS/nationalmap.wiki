@@ -64,6 +64,7 @@ cd InvestorMap
 # Manual steps if it has been more than a week or two since the last release:
 
 # Merge the latest changes from NationalMap into Investor Map. Commit and push these changes.
+# Make sure any file removals are intended for Investor Map - IM has custom regionMapping specified
 git remote add nm https://github.com/TerriaJS/NationalMap
 git fetch nm
 git merge nm/master
