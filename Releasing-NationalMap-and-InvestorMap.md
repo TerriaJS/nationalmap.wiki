@@ -25,6 +25,7 @@ To publish a new version of TerriaJS to npm, you'll need to be listed as a colla
 * Checkout and pull the master branch of `terriajs`, run `npm install` if necessary.
 * Bump the version number in `package.json`.  Follow [semver](http://semver.org/).
 * Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
+  * e.g. `git diff HEAD 8.0.0-alpha.46 CHANGES.md`
 * Commit and push your changes and make a PR to master.
 * Get someone to review and merge the PR.
 * Fetch and checkout the merge commit to `master`.
