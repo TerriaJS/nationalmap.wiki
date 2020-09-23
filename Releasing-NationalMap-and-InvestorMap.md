@@ -43,6 +43,7 @@ The above will publish a new version to npm and also tag that version on GitHub.
 * Checkout and pull the mobx branch of `terriajs`, run `npm install` if necessary.
 * Bump the version number in `package.json`.
 * Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
+  * e.g. git diff HEAD 8.0.0-alpha.46 CHANGES.md
 * Commit and push your changes and make a PR to mobx.
 * Get someone to review and merge the PR.
 * Wait for slack notification of successful/failed publish.
