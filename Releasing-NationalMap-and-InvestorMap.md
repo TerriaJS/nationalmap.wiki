@@ -23,6 +23,7 @@ App releases should always use an official version of TerriaJS released on npm. 
 * Checkout and pull the mobx branch of `terriajs`, run `npm install` if necessary.
 * Bump the version number in `package.json`.
 * Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
+  * e.g. git diff HEAD 8.0.0-alpha.46 CHANGES.md
 * Commit and push your changes and make a PR to mobx.
 * Get someone to review and merge the PR.
 * Wait for slack notification of successful/failed publish.
@@ -30,19 +31,20 @@ App releases should always use an official version of TerriaJS released on npm. 
 
 ### Publishing to npm without the GitHub Action (not for standard releases):
 
-This method should only be used to publish versions not at the tip of 
-To publish a new version of TerriaJS to npm, you'll need to be listed as a collaborator [here](https://www.npmjs.com/package/terriajs).  Existing collaborators can add new ones.  Then:
+This method should only be used to publish versions not at the tip of `master` or `next`. To publish a new version of TerriaJS to npm with this method, you'll need to be listed as a collaborator [here](https://www.npmjs.com/package/terriajs).  Existing collaborators can add new ones.  Then:
 
-* Checkout and pull the master branch of `terriajs`, run `npm install` if necessary.
+* Checkout and pull the branch of `terriajs` to be deployed, run `npm install` if necessary.
 * Bump the version number in `package.json`.  Follow [semver](http://semver.org/).
 * Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
-* Commit and push your changes and make a PR to master.
+  * e.g. git diff HEAD 8.0.0-alpha.46 CHANGES.md
+* Commit and push your changes and make a PR to the branch to be deployed.
 * Get someone to review and merge the PR.
-* Fetch and checkout the merge commit to `master`.
+* Fetch and checkout the merge commit made by merging the PR.
 * `rm -rf wwwroot/build`
 * Make sure you don't have any changes in your working directory.
 * `gulp lint release`
-* `npm publish` (`npm publish --tag next` for next)
+* `npm publish --tag off-branch` (for a release not at the tip of `master` or `next` a tag must be set, and it must not be `latest` or `next`. For releases on old versions you could use e.g. 6-5-x or 6-x-x as a tag)
+* Ensure that CHANGES.md on `master` or `next` is also updated to list the release and clearly note the nature and reason for release.
 
 The above will publish a new version to npm and also tag that version on GitHub.
 
