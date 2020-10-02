@@ -18,36 +18,40 @@ If you are using macOS:
 
 App releases should always use an official version of TerriaJS released on npm. The exception to this is droughtmap, which uses custom GitHub tagged versions to support droughtmap's pre-rendering.
 
-### master:
+### master & next using automated GitHub Actions (preferred method):
 
+* Checkout and pull the mobx branch of `terriajs`, run `npm install` if necessary.
+* Bump the version number in `package.json`.
+* Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
+* Commit and push your changes and make a PR to mobx.
+* Get someone to review and merge the PR.
+* Wait for slack notification of successful/failed publish.
+* 😄
+
+### Publishing to npm without the GitHub Action (not for standard releases):
+
+This method should only be used to publish versions not at the tip of 
 To publish a new version of TerriaJS to npm, you'll need to be listed as a collaborator [here](https://www.npmjs.com/package/terriajs).  Existing collaborators can add new ones.  Then:
 
 * Checkout and pull the master branch of `terriajs`, run `npm install` if necessary.
 * Bump the version number in `package.json`.  Follow [semver](http://semver.org/).
 * Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
-  * e.g. `git diff HEAD 8.0.0-alpha.46 CHANGES.md`
 * Commit and push your changes and make a PR to master.
 * Get someone to review and merge the PR.
 * Fetch and checkout the merge commit to `master`.
 * `rm -rf wwwroot/build`
 * Make sure you don't have any changes in your working directory.
-* Install python dependencies for docs (`pip install -r doc/requirements.txt`) or activate your virtual environment with the dependencies installed.
-* `gulp lint docs release` (`gulp lint release` in mobx, docs are fiddly and likely out of date for mobx)
-* `npm publish` (`npm publish --tag mobx` for mobx)
-* Publish the updated documentation to terria.io: `npm run publish-doc`. Verify that the documentation at https://docs.terria.io still works. Note that it may take a few minutes for GitHub Pages to actually publish your update.
+* `gulp lint release`
+* `npm publish` (`npm publish --tag next` for next)
 
 The above will publish a new version to npm and also tag that version on GitHub.
 
-### mobx:
+### Update docs (currently only needed for master, docs for next will start being published soon):
+* Make sure you don't have any changes in your working directory.
+* Install python dependencies for docs (`pip install -r doc/requirements.txt`) or activate your virtual environment with the dependencies installed.
+* `gulp docs`
+* Publish the updated documentation to terria.io: `npm run publish-doc`. Verify that the documentation at https://docs.terria.io still works. Note that it may take a few minutes for GitHub Pages to actually publish your update.
 
-* Checkout and pull the mobx branch of `terriajs`, run `npm install` if necessary.
-* Bump the version number in `package.json`.
-* Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
-  * e.g. git diff HEAD 8.0.0-alpha.46 CHANGES.md
-* Commit and push your changes and make a PR to mobx.
-* Get someone to review and merge the PR.
-* Wait for slack notification of successful/failed publish.
-* 😄 
 
 ## Publish the latest catalogue to S3 (NM only)
 
