@@ -20,7 +20,7 @@ App releases should always use an official version of TerriaJS released on npm. 
 
 ### master & next using automated GitHub Actions (preferred method):
 
-* Checkout and pull the mobx branch of `terriajs`, run `npm install` if necessary.
+* Checkout and pull the relevant branch of `terriajs`, run `npm install` if necessary.
 * Bump the version number in `package.json`.
 * Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
   * e.g. git diff HEAD 8.0.0-alpha.46 CHANGES.md
