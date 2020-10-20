@@ -35,8 +35,9 @@ This method should only be used to publish versions not at the tip of `master` o
 
 * Checkout and pull the branch of `terriajs` to be deployed, run `npm install` if necessary.
 * Bump the version number in `package.json`.  Follow [semver](http://semver.org/).
-* Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
-  * e.g. git diff HEAD 8.0.0-alpha.46 CHANGES.md
+* Review and edit CHANGES.md.  
+  * Ensure that entries for new changes are written in the right section by diffing against the last version.  Make sure the section name matches the version you set in `package.json` above.
+  * e.g. `git diff HEAD 8.0.0-alpha.46 -- CHANGES.md` (where `8.0.0-alpha.46` is the previous published version)
 * Commit and push your changes and make a PR to the branch to be deployed.
 * Get someone to review and merge the PR.
 * Fetch and checkout the merge commit made by merging the PR.
