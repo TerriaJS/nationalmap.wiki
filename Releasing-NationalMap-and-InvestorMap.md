@@ -22,8 +22,9 @@ App releases should always use an official version of TerriaJS released on npm. 
 
 * Checkout and pull `master`/`next` branch of `terriajs`, run `npm install` if necessary.
 * Bump the version number in `package.json`.
-* Review and edit CHANGES.md.  It can be helpful to diff against the last version to verify that all the changes made it into the right section.  Make sure the section name matches the version you set in `package.json` above.
-  * e.g. git diff HEAD 8.0.0-alpha.46 CHANGES.md
+* Review and edit CHANGES.md.  
+  * Ensure that entries for new changes are written in the right section by diffing against the last version.  Make sure the section name matches the version you set in `package.json` above.
+  * e.g. `git diff HEAD 8.0.0-alpha.46 -- CHANGES.md` (where `8.0.0-alpha.46` is the previous published version)
 * Commit and push your changes and make a PR to `master`/`next` branch.
 * Get someone to review and merge the PR.
 * Wait for slack notification of successful/failed publish.
