@@ -25,7 +25,7 @@ App releases should always use an official version of TerriaJS released on npm. 
 * Review and edit CHANGES.md.  
   * Ensure that entries for new changes are written in the right section by diffing against the last version.  Make sure the section name matches the version you set in `package.json` above.
   * e.g. `git diff HEAD 8.0.0-alpha.46 -- CHANGES.md` (where `8.0.0-alpha.46` is the previous published version)
-  * Or using GitHub web interface https://github.com/TerriaJS/terriajs/compare/8.0.0-alpha.46...next (change the first version in the compare URL)
+  * Or using GitHub web interface https://github.com/TerriaJS/terriajs/compare/8.0.0-alpha.46...next (change the version and master/next to match the previous release and branch)
 * Commit and push your changes and make a PR to `master`/`next` branch.
 * Get someone to review and merge the PR.
 * Wait for slack notification of successful/failed publish.
@@ -40,7 +40,7 @@ This method should only be used to publish versions not at the tip of `master` o
 * Review and edit CHANGES.md.  
   * Ensure that entries for new changes are written in the right section by diffing against the last version.  Make sure the section name matches the version you set in `package.json` above.
   * e.g. `git diff HEAD 8.0.0-alpha.46 -- CHANGES.md` (where `8.0.0-alpha.46` is the previous published version)
-  * Or using GitHub web interface https://github.com/TerriaJS/terriajs/compare/8.0.0-alpha.46...next (change the first version in the compare URL)
+  * Or using GitHub web interface https://github.com/TerriaJS/terriajs/compare/8.0.0-alpha.46...next (change the version and master/next to match the previous release and branch)
 * Commit and push your changes and make a PR to the branch to be deployed.
 * Get someone to review and merge the PR.
 * Fetch and checkout the merge commit made by merging the PR.
