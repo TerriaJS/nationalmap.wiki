@@ -14,6 +14,8 @@ If you are using macOS:
 
 * Install gnu-tar with `brew install gnu-tar`
 
+Do SSO with `nationalmap` profile with command `aws sso login --profile nationalmap` then follow on screen instructions.
+
 ## Release TerriaJS (NM only)
 
 App releases should always use an official version of TerriaJS released on npm. The exception to this is droughtmap, which uses custom GitHub tagged versions to support droughtmap's pre-rendering.
