@@ -81,6 +81,11 @@ This step is only necessary if the catalogue changed since last release.
 * Copy the new client config to S3: `aws s3 --profile nationalmap cp ./wwwroot/privateconfig.json s3://nationalmap-apps/nationalmap/privateclientconfig-2016-08-08.json` where `2016-08-08` is today's date.
 * Change the `awsS3ClientConfigOverridePath` property in `package.json` to the new path above.
 * `rm wwwroot/privateconfig.json`
+* If the private server config file needs to be changed, copy the existing file from S3: `aws s3 --profile nationalmap cp <packagejson.config.awsS3ServerConfigOverridePath> ./privateserverconfig.json` where `<packagejson.config.awsS3ServerConfigOverridePath>` is the value of the `awsS3ServerConfigOverridePath` config property in `package.json`.
+* Edit `./privateserverconfig.json`.
+* Copy the new private server config to S3: `aws s3 --profile nationalmap cp ./privateserverconfig.json s3://nationalmap-apps/nationalmap/privateserverconfig-2016-08-08.json` where `2016-08-08` is today's date.
+* Change the `awsS3ServerConfigOverridePath` property in `package.json` to the new path above.
+* `rm ./privateserverconfig.json`
 * You may want to update `awsEc2ImageId` in `package.json` to refer to the latest version, which will make deployments go faster because fewer patches need to be installed. You can obtain the latest AMI ID with: `curl -s https://cloud-images.ubuntu.com/query/bionic/server/released.current.txt | grep ap-southeast-2 | grep amd64 | grep hvm | grep ebs-ssd`
 * Commit and push your changes (directly to master is fine).  Verify that your working directory is clean.
 * Tag the release: `git tag -a 2016-08-08 -m '2016-08-08 release'`.  Do not push the tag yet.
