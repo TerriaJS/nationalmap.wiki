@@ -33,6 +33,7 @@ The CSV format MUST:
 * Use `,` as field delimiter
 * Use `\r\n` (Windows) or `\n` (Linux, OSX) as end of line character
 * Use double quotes around any value containing a comma, and double-double quotes to represent double quotes: `"like ""this"""`
+* MUST NOT contain a column with header name: `id`. Note: uppercase `ID` column is allowed.
 
 It SHOULD be encoded in UTF-8. Headers are not considered to be case-sensitive.
 
