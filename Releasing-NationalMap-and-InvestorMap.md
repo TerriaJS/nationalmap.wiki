@@ -157,13 +157,14 @@ git tag -a ${DATE} -m "${DATE} release"
 
 ```bash
 # This will do a full rebuild, then build a CloudFormation stack and upload. It will take awhile. You will need your MFA device.
+aws sso login nationalmap
 npm run deploy
 ```
 **Note**
 
 Before running the above command, 
 * You most likely need to set this environment variable: `export NODE_OPTIONS=--max_old_space_size=4096`
-* Update `wwwroot/init/nm.json` to the latest catalogue.
+* Ensure that `wwwroot/init/nm.json` exists. Its content can be {}. This requirement is due to legacy. Should not needed in the future.
 
 In case of errors, try this
 ```bash
